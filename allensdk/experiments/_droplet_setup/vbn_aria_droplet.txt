@@ -1,0 +1,48 @@
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1070961372/ecephys_session_1070961372.nwb
+  dir=/data/vbn/sessions/1070961372
+  out=ecephys_session_1070961372.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1064639378/ecephys_session_1064639378.nwb
+  dir=/data/vbn/sessions/1064639378
+  out=ecephys_session_1064639378.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1064415305/ecephys_session_1064415305.nwb
+  dir=/data/vbn/sessions/1064415305
+  out=ecephys_session_1064415305.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1108334384/ecephys_session_1108334384.nwb
+  dir=/data/vbn/sessions/1108334384
+  out=ecephys_session_1108334384.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1062755416/ecephys_session_1062755416.nwb
+  dir=/data/vbn/sessions/1062755416
+  out=ecephys_session_1062755416.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1115356973/ecephys_session_1115356973.nwb
+  dir=/data/vbn/sessions/1115356973
+  out=ecephys_session_1115356973.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1121406444/ecephys_session_1121406444.nwb
+  dir=/data/vbn/sessions/1121406444
+  out=ecephys_session_1121406444.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1043752325/ecephys_session_1043752325.nwb
+  dir=/data/vbn/sessions/1043752325
+  out=ecephys_session_1043752325.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1101263832/ecephys_session_1101263832.nwb
+  dir=/data/vbn/sessions/1101263832
+  out=ecephys_session_1101263832.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1053718935/ecephys_session_1053718935.nwb
+  dir=/data/vbn/sessions/1053718935
+  out=ecephys_session_1053718935.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1077711823/ecephys_session_1077711823.nwb
+  dir=/data/vbn/sessions/1077711823
+  out=ecephys_session_1077711823.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1053925378/ecephys_session_1053925378.nwb
+  dir=/data/vbn/sessions/1053925378
+  out=ecephys_session_1053925378.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1081431006/ecephys_session_1081431006.nwb
+  dir=/data/vbn/sessions/1081431006
+  out=ecephys_session_1081431006.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1118327332/ecephys_session_1118327332.nwb
+  dir=/data/vbn/sessions/1118327332
+  out=ecephys_session_1118327332.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1048196054/ecephys_session_1048196054.nwb
+  dir=/data/vbn/sessions/1048196054
+  out=ecephys_session_1048196054.nwb
+https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1119946360/ecephys_session_1119946360.nwb
+  dir=/data/vbn/sessions/1119946360
+  out=ecephys_session_1119946360.nwb

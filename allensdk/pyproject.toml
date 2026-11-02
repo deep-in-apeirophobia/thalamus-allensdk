@@ -1,0 +1,32 @@
+[project]
+name = "allensdk-research"
+version = "0.1.0"
+description = "Allen Institute Neuropixels analysis environment"
+requires-python = ">=3.11,<3.12"   # allensdk 2.16.2 supports 3.8-3.11 only
+dependencies = [
+    "allensdk==2.16.2",
+    "caveclient",
+    "jupyterlab",
+    "ipykernel",
+    "ipywidgets",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "streamlit==1.40.2",
+    "plotly==5.18.0",
+]
+
+[tool.uv]
+# allensdk 2.16.2 (2023-11-30) pins numpy<1.24, pandas==1.5.3, scipy<1.11.
+# Holding the whole resolution at that date keeps the C-extension ABIs coherent:
+# today's matplotlib/tables/hdmf wheels are built against the numpy 2 ABI.
+exclude-newer = "2023-12-16T00:00:00Z"
+python-downloads = "never"
+
+# Packages let through the cutoff. Keep this list to pure-Python deps that carry
+# no compiled numpy linkage, and note why each one is here.
+[tool.uv.exclude-newer-package]
+caveclient = "2030-01-01T00:00:00Z"  # CAVE API moved on; 2023 versions are v6.x
+packaging = "2030-01-01T00:00:00Z"   # caveclient 8.x needs packaging>=24.1
+
+streamlit = "2025-01-01T00:00:00Z"  # pure Python; permits packaging>=24 required by caveclient

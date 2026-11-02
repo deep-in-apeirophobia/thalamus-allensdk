@@ -1,0 +1,6 @@
+{
+  "batched_partial_corr_max_abs_error": 1.249000902703301e-16,
+  "clock_session": 1043752325,
+  "n_flashes": 4637,
+  "note": "Threshold latency is a descriptive sanity check, not a robust inferential onset estimate."
+}

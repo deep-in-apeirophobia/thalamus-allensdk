@@ -1,0 +1,67 @@
+{
+  "n_sessions": 16,
+  "n_mice": 15,
+  "primary_sessions": 13,
+  "primary_mice": 12,
+  "qc_target_units_all": 11877,
+  "qc_target_units_primary": 9494,
+  "flagged_sessions": [
+    1062755416,
+    1070961372,
+    1101263832
+  ],
+  "all_sessions_completed": true,
+  "blocks": [
+    {
+      "block": 0,
+      "label": "active",
+      "name": "Natural_Images_Lum_Matched_set_ophys_G_2019",
+      "n_sessions": 10
+    },
+    {
+      "block": 0,
+      "label": "active",
+      "name": "Natural_Images_Lum_Matched_set_ophys_H_2019",
+      "n_sessions": 6
+    },
+    {
+      "block": 1,
+      "label": "gray",
+      "name": "spontaneous",
+      "n_sessions": 16
+    },
+    {
+      "block": 2,
+      "label": "other",
+      "name": "gabor_20_deg_250ms",
+      "n_sessions": 16
+    },
+    {
+      "block": 3,
+      "label": "gray",
+      "name": "spontaneous",
+      "n_sessions": 16
+    },
+    {
+      "block": 4,
+      "label": "other",
+      "name": "flash_250ms",
+      "n_sessions": 16
+    },
+    {
+      "block": 5,
+      "label": "passive",
+      "name": "Natural_Images_Lum_Matched_set_ophys_G_2019",
+      "n_sessions": 10
+    },
+    {
+      "block": 5,
+      "label": "passive",
+      "name": "Natural_Images_Lum_Matched_set_ophys_H_2019",
+      "n_sessions": 6
+    }
+  ],
+  "invalid_intervals_total": 0,
+  "null_shifts": 999,
+  "bootstrap_replicates": 2000
+}

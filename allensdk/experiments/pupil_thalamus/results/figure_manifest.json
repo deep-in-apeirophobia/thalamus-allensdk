@@ -1,0 +1,30 @@
+[
+  [
+    "01_region_summary",
+    "Primary analysis excludes all three histology-flagged sessions for every region, giving paired comparisons. Dots are sessions; large markers and bars are equal-session means and bootstrap 95% CIs. Coupling uses active, long spontaneous and passive blocks; significance uses 199 circular shifts and BH FDR within each session, context, mode and signal. Peak lag maximizes absolute population correlation over \u00b110 s; a boundary peak is unresolved. Region-specific n appears in the table below."
+  ],
+  [
+    "02_example",
+    "Example from session 1043752325. Each panel has its own scale; population rates are means across QC-passing units. Gaps remain after long tracking losses. This trace illustrates covariation, not causal influence."
+  ],
+  [
+    "03_distributions",
+    "Boxes show pooled unit medians and quartiles; whiskers are 1.5 IQR. They describe unit heterogeneity and are not independent replicates. The session-based estimates and uncertainty in the main figure support inference. Derivative units are pupil z-score/s before correlation."
+  ],
+  [
+    "04_controls",
+    "Equal-session means with bootstrap 95% CIs. Partial correlation removes intercept, running speed, speed squared and block indicators from both firing and pupil. Stationary analysis selects 1-s bins with mean speed <2 cm/s. The spontaneous analysis uses the approximately 5-minute block 3; the 10-s block 1 is too short for a slow-signal shift null. Tables retain n_bins and n_units for each context."
+  ],
+  [
+    "05_timing",
+    "Curves average population correlations across sessions; shading is \u00b11 SEM. At positive lag, firing at time t is correlated with pupil at t+lag. Lag pairs stay in the same block and exclude tracking gaps and invalid bins. The peak CI summarizes variability of session peaks, not the precision of a single biological delay. A broad or endpoint maximum cannot establish a specific 1-s lead."
+  ],
+  [
+    "06_bursts",
+    "Per unit, burst fraction is the number of spikes in bursts divided by all spikes in eligible bins. Units are averaged within session; markers average sessions with bootstrap 95% CIs. A burst begins after \u2265100 ms silence and contains \u22652 spikes separated by \u22644 ms. Size groups are session thirds. Dilation requires derivative >0.05 z/s; constriction requires <\u22120.05 z/s. Stable bins lie between these thresholds. All eligible blocks are combined here; block-specific results are in the CSV files."
+  ],
+  [
+    "07_flashes",
+    "Active natural-image flashes, excluding omissions. Response is 30\u2013250 ms after display-corrected start_time; baseline is \u2212220\u20130 ms. Pupil and speed are sampled 125 ms before onset. Left panel is descriptive and does not match running. Middle panel regresses baseline-subtracted response on image identity, pupil, speed and speed squared. Right panel compares five-fold prediction error for baseline-subtracted responses with 100-flash blocks assigned cyclically to folds. Additive gain uses a common pupil slope; multiplicative gain scales training-set image tuning by pupil. Negative MSE difference favors multiplicative gain. Dependence and temporal drift limit this exploratory comparison; it is not a definitive gain mechanism test."
+  ]
+]

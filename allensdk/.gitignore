@@ -1,0 +1,5 @@
+.venv/
+.direnv/
+data/
+.ipynb_checkpoints/
+__pycache__/

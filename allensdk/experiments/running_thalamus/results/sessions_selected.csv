@@ -1,0 +1,17 @@
+ecephys_session_id,mouse_id,genotype,sex,age_in_days,session_type,image_set,experience_level,session_number,abnormal_histology,abnormal_activity,n_VIS_higher,n_other_midbrain,n_hippocampus,n_MG,n_VISp,n_post_thal,n_LGd,n_other_thal,n_LP,n_SC_MRN,n_other,thalamus_histology_flag
+1043752325,506940,Vip-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,266,EPHYS_1_images_G_5uL_reward,G,Familiar,1,['Right Cortex'],,251,104,96,92,64,49,41,39,19,9,0,False
+1048196054,524925,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,F,166,EPHYS_1_images_H_3uL_reward,H,Novel,2,,,227,82,174,12,49,69,20,19,23,17,0,False
+1053718935,527749,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,179,EPHYS_1_images_G_3uL_reward,G,Familiar,1,,,234,98,214,100,39,72,25,34,35,12,28,False
+1053925378,532246,Vip-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,145,EPHYS_1_images_H_3uL_reward,H,Novel,2,,,183,40,179,63,67,58,25,9,33,0,0,False
+1062755416,542072,wt/wt,M,126,EPHYS_1_images_G_3uL_reward,G,Familiar,1,['Thalamus'],,336,78,205,129,67,43,29,0,40,37,0,True
+1064415305,536480,Vip-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,169,EPHYS_1_images_G_3uL_reward,G,Familiar,1,,,246,58,121,53,47,157,54,32,40,7,11,False
+1064639378,536480,Vip-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,170,EPHYS_1_images_H_3uL_reward,H,Novel,2,,,209,40,155,94,37,149,32,13,78,13,7,False
+1070961372,544835,wt/wt,M,145,EPHYS_1_images_G_3uL_reward,G,Familiar,1,['Thalamus'],,266,37,232,36,66,23,76,18,37,41,1,True
+1077711823,545996,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,F,172,EPHYS_1_images_G_3uL_reward,G,Familiar,1,['Hippocampus'],,239,164,175,69,85,87,30,42,29,8,9,False
+1081431006,548721,wt/wt,F,171,EPHYS_1_images_H_3uL_reward,H,Novel,2,,,178,47,172,9,50,86,16,32,38,7,0,False
+1101263832,563326,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,154,EPHYS_1_images_G_3uL_reward,G,Familiar,1,"['Thalamus', 'Midbrain']",,233,114,113,97,58,90,24,19,40,28,0,True
+1108334384,570301,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,F,135,EPHYS_1_images_G_3uL_reward,G,Familiar,1,,,348,4,151,11,109,16,60,4,32,0,0,False
+1115356973,570299,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,F,170,EPHYS_1_images_H_3uL_reward,H,Novel,2,,,214,18,123,113,45,55,21,3,47,0,0,False
+1118327332,574082,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,156,EPHYS_1_images_G_3uL_reward,G,Familiar,1,,,252,58,255,0,37,35,19,0,28,41,0,False
+1119946360,578003,wt/wt,M,130,EPHYS_1_images_H_3uL_reward,H,Familiar,1,,,514,52,325,227,106,110,25,2,15,0,0,False
+1121406444,574081,Sst-IRES-Cre/wt;Ai32(RCL-ChR2(H134R)_EYFP)/wt,M,170,EPHYS_1_images_G_3uL_reward,G,Familiar,1,,,278,64,138,52,43,22,41,10,24,2,83,False

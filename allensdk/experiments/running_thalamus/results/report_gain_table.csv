@@ -1,0 +1,9 @@
+Context,Region,Sessions,Mice,Units,Unit-image pairs,Slope [CI],Offset spikes/s [CI],Add − mult MSE [CI]
+active,LGd,13,12,409,2819,"0.92 [0.80, 1.06]; n=13 sessions, 12 mice","1.55 [1.09, 1.97]; n=13 sessions, 12 mice","-2.95 [-5.34, -0.85]; n=13 sessions, 12 mice"
+active,LP,13,12,441,3061,"0.68 [0.52, 0.84]; n=13 sessions, 12 mice","0.44 [-0.10, 0.96]; n=13 sessions, 12 mice","1.35 [-2.90, 5.53]; n=13 sessions, 12 mice"
+active,VIS_higher,13,12,3373,23641,"1.08 [1.00, 1.18]; n=13 sessions, 12 mice","1.00 [0.81, 1.22]; n=13 sessions, 12 mice","-0.23 [-1.04, 0.72]; n=13 sessions, 12 mice"
+active,VISp,13,12,778,5566,"1.24 [1.15, 1.32]; n=13 sessions, 12 mice","1.06 [0.52, 1.62]; n=13 sessions, 12 mice","0.31 [-3.03, 3.13]; n=13 sessions, 12 mice"
+passive,LGd,12,11,393,3062,"0.84 [0.71, 0.97]; n=12 sessions, 11 mice","1.31 [0.84, 1.78]; n=12 sessions, 11 mice","-0.81 [-6.12, 4.50]; n=12 sessions, 11 mice"
+passive,LP,13,12,441,3114,"0.66 [0.54, 0.80]; n=13 sessions, 12 mice","0.15 [-0.36, 0.70]; n=13 sessions, 12 mice","3.81 [1.36, 6.73]; n=13 sessions, 12 mice"
+passive,VIS_higher,13,12,3373,25061,"1.08 [0.99, 1.18]; n=13 sessions, 12 mice","1.13 [0.88, 1.40]; n=13 sessions, 12 mice","-0.69 [-1.45, -0.04]; n=13 sessions, 12 mice"
+passive,VISp,13,12,778,5759,"1.28 [1.23, 1.33]; n=13 sessions, 12 mice","1.39 [0.60, 2.17]; n=13 sessions, 12 mice","0.35 [-2.25, 2.64]; n=13 sessions, 12 mice"

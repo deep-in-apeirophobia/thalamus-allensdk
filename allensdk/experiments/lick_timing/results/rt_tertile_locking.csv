@@ -1,0 +1,10 @@
+region,tertile,n_sessions,rt_median_ms,lick_half_rise_ms,lo,hi,change_frame_ms
+SC_MRN,fast,10,353.2,-335.0,-355.0,-65.0,18.2
+SC_MRN,mid,10,406.8,-385.0,-505.0,-55.0,21.8
+SC_MRN,slow,10,499.4,-555.0,-615.0,-45.0,-55.6
+post_thal,fast,12,331.4,-285.0,-415.0,-45.0,46.4
+post_thal,mid,12,385.4,-335.0,-495.0,-45.0,50.4
+post_thal,slow,12,471.9,-475.0,-595.0,-415.0,-3.1
+VIS_higher,fast,15,333.6,,-345.0,-305.0,
+VIS_higher,mid,15,387.2,,-424.7,-415.2,
+VIS_higher,slow,15,481.0,,,,

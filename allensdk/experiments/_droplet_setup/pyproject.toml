@@ -1,0 +1,15 @@
+[project]
+name = "allen-vbn-droplet"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "allensdk==2.16.2",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "pyarrow",
+    "statsmodels",
+]
+
+[tool.uv]
+exclude-newer = "2023-12-16T00:00:00Z"

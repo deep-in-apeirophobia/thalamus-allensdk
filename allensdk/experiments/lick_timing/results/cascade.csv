@@ -1,0 +1,33 @@
+stage,region,label,median_ms,lo_ms,hi_ms,reference_ms
+Stimulus,,Change flash on screen,0.0,0.0,0.0,
+"Visual onset (PSTH, 10 units)",LGd,LGd,31.0,28.0,36.0,38.0
+"Visual onset (PSTH, 10 units)",VISp,VISp,34.0,33.0,37.0,45.0
+"Visual onset (PSTH, 10 units)",VIS_higher,Higher visual,37.0,35.0,39.0,49.0
+"Visual onset (PSTH, 10 units)",LP,LP,39.5,35.0,53.5,
+"Visual onset (PSTH, 10 units)",SC_MRN,SC/MRN,62.0,39.0,93.0,64.0
+Change signal (change − repeat PSTH),LP,LP,55.0,41.0,71.0,
+Change signal (change − repeat PSTH),LGd,LGd,53.0,43.0,59.0,
+Change signal (change − repeat PSTH),VISp,VISp,45.0,39.0,51.0,
+Change signal (change − repeat PSTH),VIS_higher,Higher visual,43.0,41.0,43.0,
+Change vs repeat decodable (10 units),LGd,LGd,60.0,50.0,60.0,60.0
+Change vs repeat decodable (10 units),LP,LP,50.0,0.0,60.0,52.0
+Change vs repeat decodable (10 units),VISp,VISp,50.0,50.0,60.0,60.0
+Change vs repeat decodable (10 units),VIS_higher,Higher visual,50.0,50.0,60.0,62.0
+Change vs repeat decodable (10 units),SC_MRN,SC/MRN,70.0,60.0,70.0,64.0
+Change vs repeat decodable (10 units),post_thal,Posterior thal.,60.0,50.0,60.0,
+Hit vs miss above pre-change level (10 units),LGd,LGd,50.0,30.0,90.0,
+Hit vs miss above pre-change level (10 units),VISp,VISp,60.0,50.0,90.0,
+Hit vs miss above pre-change level (10 units),VIS_higher,Higher visual,60.0,50.0,70.0,
+Hit vs miss above pre-change level (10 units),LP,LP,80.0,60.0,180.0,
+Hit vs miss above pre-change level (10 units),post_thal,Posterior thal.,80.0,60.0,125.2,
+Hit vs miss above pre-change level (10 units),SC_MRN,SC/MRN,90.0,60.0,130.0,
+Hit vs miss above pre-change level (10 units),SC_MRN,"SC/MRN, half-rise",130.0,100.0,170.0,123.0
+No change: lick vs no-lick flash (from that flash),SC_MRN,SC/MRN,60.0,60.0,100.0,
+No change: lick vs no-lick flash (from that flash),post_thal,Posterior thal.,70.0,60.0,115.2,
+No change: lick vs no-lick flash (from that flash),LP,LP,70.0,40.0,125.2,
+No change: lick vs no-lick flash (from that flash),VIS_higher,Higher visual,80.0,60.0,150.0,
+No change: lick vs no-lick flash (from that flash),LGd,LGd,60.0,30.0,190.0,
+No change: lick vs no-lick flash (from that flash),VISp,VISp,120.0,40.0,250.0,
+No change: lick vs no-lick flash (from that flash),,First lick after that flash,360.3994891797271,325.34356348287474,380.3512782499183,
+Behaviour (hits),,First lick,387.4336074918574,342.19400405208944,416.41605327913567,424.0
+Behaviour (hits),,Reward delivery,390.02421275108645,357.1188161072314,423.3583532400189,
