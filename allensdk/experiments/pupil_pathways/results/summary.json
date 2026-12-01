@@ -1,0 +1,68 @@
+{
+  "n_sessions": 16,
+  "n_mice": 15,
+  "n_unflagged_sessions": 13,
+  "n_unflagged_mice": 12,
+  "n_main_stationary_sessions": 7,
+  "n_main_stationary_mice": 7,
+  "n_main_running_sessions": 12,
+  "n_main_running_mice": 11,
+  "pair_screens": {
+    "LGd-LP": {
+      "n_pairs": 13559,
+      "n_sharp_forward": 1,
+      "n_sharp_reverse": 2,
+      "n_broad_forward": 51,
+      "n_broad_reverse": 39
+    },
+    "LGd-VIS_higher": {
+      "n_pairs": 109656,
+      "n_sharp_forward": 14,
+      "n_sharp_reverse": 0,
+      "n_broad_forward": 274,
+      "n_broad_reverse": 143
+    },
+    "LGd-VISp": {
+      "n_pairs": 25927,
+      "n_sharp_forward": 4,
+      "n_sharp_reverse": 1,
+      "n_broad_forward": 142,
+      "n_broad_reverse": 70
+    },
+    "LP-VIS_higher": {
+      "n_pairs": 106688,
+      "n_sharp_forward": 0,
+      "n_sharp_reverse": 0,
+      "n_broad_forward": 115,
+      "n_broad_reverse": 73
+    },
+    "LP-VISp": {
+      "n_pairs": 24311,
+      "n_sharp_forward": 0,
+      "n_sharp_reverse": 0,
+      "n_broad_forward": 17,
+      "n_broad_reverse": 24
+    },
+    "SC_MRN-LP": {
+      "n_pairs": 3922,
+      "n_sharp_forward": 8,
+      "n_sharp_reverse": 1,
+      "n_broad_forward": 20,
+      "n_broad_reverse": 4
+    },
+    "VISp-VIS_higher": {
+      "n_pairs": 220408,
+      "n_sharp_forward": 8,
+      "n_sharp_reverse": 1,
+      "n_broad_forward": 817,
+      "n_broad_reverse": 379
+    }
+  },
+  "n_units": {
+    "LGd": 409,
+    "LP": 441,
+    "VISp": 778,
+    "VIS_higher": 3373,
+    "SC_MRN": 116
+  }
+}

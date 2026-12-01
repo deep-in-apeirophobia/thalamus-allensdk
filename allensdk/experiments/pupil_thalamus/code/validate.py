@@ -1,28 +1,104 @@
-"""Numerical checks and stimulus-clock sanity checks on the actual cache."""
+"""Two checks behind the pupil analysis.
+
+1. The batched partial correlation in analyze.MaskedCorrelation equals an explicit
+   least-squares calculation on random data.
+2. Stimulus clock: in one session, the first LGd PSTH bin above baseline + 3 SD should fall
+   about 30-40 ms after the display-corrected start_time. Around 80 ms would mean the
+   uncorrected clock.
+
+Writes results/validation.json and results/clock_sanity_psth.csv.
+"""
+
 import os
-os.environ['OMP_NUM_THREADS']='2';os.environ['OPENBLAS_NUM_THREADS']='2'
-import sys,json
-from pathlib import Path
-import numpy as np,pandas as pd
-sys.path.insert(0,'/root/allen')
-from vbn_cache import load_session
-P=Path(__file__).resolve().parents[1];R=P/'results'
-rng=np.random.default_rng(3);n=200;u=5;k=8
-z=np.column_stack([np.ones(n),rng.normal(size=n)]);y=rng.normal(size=(n,u));x=rng.normal(size=(n,k));m=(rng.uniform(size=(n,k))>.1).astype(float);xx=x*m
-gram=np.einsum('nk,np,nq->kpq',m,z,z,optimize=True);inv=np.linalg.pinv(gram);zy=np.stack([(m*z[:,h,None]).T@y for h in range(z.shape[1])],axis=1);vy=m.T@(y*y)-np.einsum('kpu,kpq,kqu->ku',zy,inv,zy,optimize=True);zx=xx.T@z;cov=xx.T@y-np.einsum('kp,kpq,kqu->ku',zx,inv,zy,optimize=True);vx=(xx*xx).sum(0)-np.einsum('kp,kpq,kq->k',zx,inv,zx,optimize=True);bat=cov/np.sqrt(vx[:,None]*vy)
-ref=[]
-for i in range(k):
- ok=m[:,i].astype(bool);zz=z[ok];yy=y[ok]-zz@np.linalg.lstsq(zz,y[ok],rcond=None)[0];xxx=x[ok,i]-zz@np.linalg.lstsq(zz,x[ok,i],rcond=None)[0];ref.append((yy*xxx[:,None]).sum(0)/np.sqrt((yy*yy).sum(0)*(xxx*xxx).sum()))
-err=float(np.max(abs(bat-np.array(ref))));assert err<1e-10
-# First session: look for the first rising deflection, rather than peak latency.
-sid=1043752325;s=load_session(sid);stim=s.stim[(s.stim.stimulus_block==0)&~s.stim.omitted.fillna(True)];on=stim.start_time.to_numpy();edges=np.arange(-.05,.151,.005);rows=[]
-for g in ['LGd','LP','VISp']:
- ids=s.units.index[s.units.group==g];counts=np.zeros(len(edges)-1)
- for unit in ids:
-  sp=s.spikes(unit)
-  counts+=(np.searchsorted(sp,on[:,None]+edges[None,1:])-np.searchsorted(sp,on[:,None]+edges[None,:-1])).sum(0)
- rate=counts/(len(ids)*len(on)*.005);base=rate[edges[:-1]<0].mean();sd=rate[edges[:-1]<0].std();post=np.flatnonzero((edges[:-1]>=0)&(rate>base+3*sd));onset=float(edges[post[0]]+.0025) if len(post) else None
- for time,r in zip((edges[:-1]+edges[1:])/2,rate):rows.append(dict(session=sid,group=g,time_s=time,rate_hz=r,n_units=len(ids),n_flashes=len(on)))
- print(g,'first above baseline+3SD',onset,flush=True)
-pd.DataFrame(rows).to_csv(R/'clock_sanity_psth.csv',index=False)
-(R/'validation.json').write_text(json.dumps(dict(batched_partial_corr_max_abs_error=err,clock_session=sid,n_flashes=len(on),note='Threshold latency is a descriptive sanity check, not a robust inferential onset estimate.'),indent=2))
+
+os.environ["OMP_NUM_THREADS"] = "2"
+os.environ["OPENBLAS_NUM_THREADS"] = "2"
+
+import json  # noqa: E402
+import sys  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+import numpy as np  # noqa: E402
+import pandas as pd  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from analyze import OUT, MaskedCorrelation  # noqa: E402
+from vbn_cache import load_session  # noqa: E402
+
+CLOCK_SESSION = 1043752325
+PSTH_BIN_S = 0.005
+
+
+def batched_correlation_error():
+    """Largest absolute difference between MaskedCorrelation and explicit lstsq residuals."""
+    rng = np.random.default_rng(3)
+    n, n_units, k = 200, 5, 8
+    nuisance = np.column_stack([np.ones(n), rng.normal(size=n)])
+    y = rng.normal(size=(n, n_units))
+    x = rng.normal(size=(n, k))
+    mask = (rng.uniform(size=(n, k)) > 0.1).astype(float)
+    batched = MaskedCorrelation(y, nuisance, mask)(x * mask)
+
+    reference = []
+    for i in range(k):
+        rows = mask[:, i].astype(bool)
+        z = nuisance[rows]
+        y_res = y[rows] - z @ np.linalg.lstsq(z, y[rows], rcond=None)[0]
+        x_res = x[rows, i] - z @ np.linalg.lstsq(z, x[rows, i], rcond=None)[0]
+        reference.append(
+            (y_res * x_res[:, None]).sum(0) / np.sqrt((y_res * y_res).sum(0) * (x_res * x_res).sum())
+        )
+    return float(np.max(abs(batched - np.array(reference))))
+
+
+def clock_check():
+    """PSTH around active-block flashes for LGd, LP and VISp; prints the first threshold crossing.
+
+    Returns the PSTH rows and the number of flashes.
+    """
+    s = load_session(CLOCK_SESSION)
+    stim = s.stim[(s.stim.stimulus_block == 0) & ~s.stim.omitted.fillna(True)]
+    onset = stim.start_time.to_numpy()
+    edges = np.arange(-0.05, 0.151, PSTH_BIN_S)
+    centers = (edges[:-1] + edges[1:]) / 2
+    rows = []
+    for g in ["LGd", "LP", "VISp"]:
+        ids = s.units.index[s.units.group == g]
+        counts = np.zeros(len(edges) - 1)
+        for unit in ids:
+            spikes = s.spikes(unit)
+            upper = np.searchsorted(spikes, onset[:, None] + edges[None, 1:])
+            lower = np.searchsorted(spikes, onset[:, None] + edges[None, :-1])
+            counts += (upper - lower).sum(0)
+        rate = counts / (len(ids) * len(onset) * PSTH_BIN_S)
+        before = edges[:-1] < 0
+        baseline, sd = rate[before].mean(), rate[before].std()
+        above = np.flatnonzero(~before & (rate > baseline + 3 * sd))
+        onset_s = float(edges[above[0]] + PSTH_BIN_S / 2) if len(above) else None
+        for time, r in zip(centers, rate):
+            rows.append(
+                dict(
+                    session=CLOCK_SESSION,
+                    group=g,
+                    time_s=time,
+                    rate_hz=r,
+                    n_units=len(ids),
+                    n_flashes=len(onset),
+                )
+            )
+        print(g, "first above baseline+3SD", onset_s, flush=True)
+    return rows, len(onset)
+
+
+if __name__ == "__main__":
+    error = batched_correlation_error()
+    assert error < 1e-10, error
+    psth, n_flashes = clock_check()
+    pd.DataFrame(psth).to_csv(OUT / "clock_sanity_psth.csv", index=False)
+    validation = dict(
+        batched_partial_corr_max_abs_error=error,
+        clock_session=CLOCK_SESSION,
+        n_flashes=n_flashes,
+        note="Threshold latency is a descriptive sanity check, not a robust inferential onset estimate.",
+    )
+    (OUT / "validation.json").write_text(json.dumps(validation, indent=2))

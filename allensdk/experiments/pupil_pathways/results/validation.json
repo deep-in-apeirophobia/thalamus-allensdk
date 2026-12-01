@@ -1,0 +1,35 @@
+{
+  "brute_force_max_error": {
+    "jitter_25ms": {
+      "raw": 0.0,
+      "expected": 1.1444091896350983e-07
+    },
+    "jitter_5ms": {
+      "raw": 0.0,
+      "expected": 9.536743172944284e-08
+    }
+  },
+  "monte_carlo_jitter_max_abs_z": {
+    "jitter_25ms": 2.823357105255127,
+    "jitter_5ms": 2.9471418857574463
+  },
+  "window_sum_max_error": 6.103515659106051e-06,
+  "recovery": {
+    "injected_efficacy": 0.05,
+    "expected_sharp_recovery": 0.018,
+    "connected_sharp_estimate": 0.018919648602604866,
+    "connected_sharp_se": 0.0016312818343464431,
+    "connected_passes_sharp_screen": true,
+    "connected_passes_broad_screen": true,
+    "unconnected_sharp_estimate": -0.00037274157512001693,
+    "unconnected_passes_sharp_screen": false,
+    "unconnected_passes_broad_screen": false
+  },
+  "shift_predictor": {
+    "relative_fast_coupling": 0.2739412188529968,
+    "relative_after_shift_predictor": -0.009270942769944668,
+    "se_relative": 0.02034987509250641
+  },
+  "spike_types_hand_built": true,
+  "bursts_match_pupil_thalamus": true
+}

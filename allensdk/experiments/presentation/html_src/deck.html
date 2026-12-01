@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thalamus, choice and arousal in Visual Behavior Neuropixels</title>
+<style>
+:root {
+  --ink: #16202B; --text: #1A1F26; --muted: #5B6573; --soft: #B8C2CF; --line: #D5DAE1; --card: #F1F3F6; --gray: #8A8984;
+  --lgd: #2A78D6; --lp: #EB6834; --visp: #1BAF7A; --vish: #EDA100; --scmrn: #008300; --thal: #6250D6; --mg: #E87BA4;
+  --head: Cambria, "Noto Serif", "DejaVu Serif", Georgia, serif;
+  --body: Calibri, Carlito, "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0b0f14; font-family: var(--body); color: var(--text); overflow: hidden; }
+
+/* ---------- slide canvas: 1600 x 900, scaled to fit ---------- */
+.stage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.canvas { width: 1600px; height: 900px; position: relative; flex: none; transform-origin: center center; }
+.slide { position: absolute; inset: 0; width: 1600px; height: 900px; background: #fff; display: none; flex-direction: column; padding: 46px 72px 0; overflow: hidden; }
+.slide.active { display: flex; }
+.slide aside.notes { display: none; }
+
+.slide h1 { font-family: var(--head); font-weight: 700; font-size: 50px; line-height: 1.1; color: var(--ink); margin: 0 0 26px; }
+.slide .main { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 24px; }
+.slide .main.center { justify-content: center; }
+.slide footer { height: 58px; flex: none; display: flex; justify-content: space-between; align-items: center; font-size: 15px; color: var(--gray); }
+.slide p, .slide li { font-size: 26px; line-height: 1.35; margin: 0; }
+.slide ul { margin: 0; padding-left: 28px; display: flex; flex-direction: column; gap: 10px; }
+.slide b, .slide strong { color: var(--ink); }
+
+/* dark title and section slides */
+.slide.dark { background: var(--ink); color: #fff; justify-content: center; padding: 0 96px; }
+.slide.dark h1 { color: #fff; font-size: 64px; margin: 0 0 30px; max-width: 1380px; }
+.slide.dark .kicker { color: var(--soft); font-size: 24px; font-weight: 700; margin-bottom: 14px; }
+.slide.dark .sub { color: var(--soft); font-size: 29px; line-height: 1.4; max-width: 1100px; }
+.slide.dark footer { position: absolute; left: 96px; right: 72px; bottom: 0; color: var(--soft); }
+
+/* building blocks */
+.row { display: flex; gap: 28px; min-height: 0; }
+.grow { flex: 1; min-width: 0; min-height: 0; }
+.card { background: var(--card); border-radius: 12px; padding: 24px 28px; }
+.card h3 { font-size: 26px; margin: 0 0 8px; color: var(--ink); }
+.card p, .card li { font-size: 23px; }
+.cards { display: grid; gap: 24px; }
+.cards.c3 { grid-template-columns: repeat(3, 1fr); }
+.cards.c4 { grid-template-columns: repeat(4, 1fr); }
+.cards.c2 { grid-template-columns: repeat(2, 1fr); }
+.badge { width: 44px; height: 44px; border-radius: 50%; color: #fff; font-weight: 700; font-size: 22px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.step-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.step-head h3 { margin: 0; }
+.chip { display: inline-flex; align-items: center; justify-content: center; height: 34px; padding: 0 16px; border-radius: 17px; color: #fff; font-weight: 700; font-size: 17px; white-space: nowrap; }
+.stat .v { font-family: var(--head); font-weight: 700; font-size: 52px; line-height: 1.05; }
+.stat .l { font-size: 20px; color: var(--muted); margin-top: 6px; line-height: 1.3; }
+.stats { display: grid; gap: 28px; }
+.stats.s3 { grid-template-columns: repeat(3, 1fr); }
+.stats.s4 { grid-template-columns: repeat(4, 1fr); }
+.small { font-size: 20px !important; color: var(--muted); }
+.label { font-size: 21px; color: var(--muted); }
+.ital { font-style: italic; color: var(--muted); }
+.c-lgd { color: var(--lgd); } .c-lp { color: var(--lp); } .c-visp { color: var(--visp); } .c-vish { color: var(--vish); }
+.c-sc { color: var(--scmrn); } .c-thal { color: var(--thal); } .c-ink { color: var(--ink); }
+.b-lgd { background: var(--lgd); } .b-lp { background: var(--lp); } .b-visp { background: var(--visp); } .b-vish { background: var(--vish); }
+.b-sc { background: var(--scmrn); } .b-thal { background: var(--thal); } .b-mg { background: var(--mg); } .b-ink { background: var(--ink); } .b-gray { background: var(--gray); }
+
+/* figures: click to enlarge */
+.figbox { flex: 1; min-height: 0; min-width: 0; display: flex; align-items: center; justify-content: center; }
+.figbox img { max-width: 100%; max-height: 100%; cursor: zoom-in; display: block; }
+
+/* tables */
+table.t { border-collapse: collapse; width: 100%; font-size: 22px; }
+table.t th { background: var(--ink); color: #fff; text-align: left; padding: 10px 14px; font-size: 21px; }
+table.t td { border: 1px solid var(--line); padding: 9px 14px; vertical-align: middle; line-height: 1.3; }
+table.t td.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.t td.reg { color: #fff; font-weight: 700; }
+
+/* task diagram */
+.seq { display: flex; height: 64px; }
+.seq div { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 24px; }
+.seq .img { width: 64px; background: var(--ink); }
+.seq .gap { width: 104px; background: var(--card); border: 1px solid var(--line); }
+.seq .chg { width: 64px; background: var(--lgd); }
+.blocks { display: flex; height: 54px; gap: 5px; }
+.blocks div { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 17px; text-align: center; line-height: 1.1; }
+
+.flow { display: flex; align-items: stretch; gap: 0; }
+.flow .card { flex: 1; padding: 18px 20px; }
+.flow .arrow { width: 44px; flex: none; display: flex; align-items: center; justify-content: center; color: var(--line); font-size: 34px; }
+.rules { display: grid; grid-template-columns: 44px 270px 1fr; gap: 18px 18px; align-items: center; }
+.rules p { font-size: 25px; }
+
+.timeline { display: grid; grid-template-columns: 175px 1fr; gap: 20px 18px; align-items: center; }
+.timeline .v { font-family: var(--head); font-weight: 700; font-size: 34px; }
+.timeline p { font-size: 22px; }
+
+/* ---------- overlays (audience) ---------- */
+#zoom { position: fixed; inset: 0; background: rgba(11, 15, 20, .94); display: none; align-items: center; justify-content: center; z-index: 50; cursor: zoom-out; padding: 2vh 2vw; }
+#zoom.on { display: flex; }
+#zoom img { max-width: 100%; max-height: 100%; background: #fff; }
+#black { position: fixed; inset: 0; background: #000; display: none; z-index: 60; }
+#black.on { display: block; }
+#hint { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); background: rgba(22, 32, 43, .92); color: #fff; padding: 10px 18px; border-radius: 8px; font-size: 15px; z-index: 70; transition: opacity .4s; pointer-events: none; }
+#help { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; z-index: 80; background: rgba(11, 15, 20, .7); }
+#help.on { display: flex; }
+#help .box { background: #fff; border-radius: 12px; padding: 28px 36px; font-size: 18px; min-width: 460px; }
+#help table td { padding: 4px 14px 4px 0; }
+#help kbd { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 7px; font-family: var(--body); }
+
+/* ---------- presenter view ---------- */
+body.presenter { background: #10161d; color: #e8ecf1; overflow: hidden; }
+.pv { position: absolute; inset: 0; display: grid; grid-template-columns: 1.55fr 1fr; grid-template-rows: auto 1fr; gap: 14px; padding: 14px; }
+.pv-bar { grid-column: 1 / 3; display: flex; align-items: center; gap: 18px; font-size: 18px; }
+.pv-bar .count { font-weight: 700; font-size: 22px; }
+.pv-bar .timer { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 30px; font-weight: 700; color: #fff; }
+.pv-bar .clock { font-family: ui-monospace, "DejaVu Sans Mono", monospace; color: var(--soft); }
+.pv-bar .sec { color: var(--soft); }
+.pv-bar button { background: #22303f; color: #e8ecf1; border: 1px solid #33465a; border-radius: 6px; padding: 6px 12px; font-size: 16px; cursor: pointer; font-family: var(--body); }
+.pv-bar button:hover { background: #2c3e51; }
+.pv-bar .spacer { flex: 1; }
+.pv-bar .link { color: #7fb0f0; font-size: 15px; }
+.pv-left { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.pv-right { display: flex; flex-direction: column; gap: 14px; min-height: 0; }
+.pv-label { font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+.pv-screen { position: relative; flex: 1; min-height: 0; background: #0b0f14; border-radius: 8px; overflow: hidden; }
+.pv-screen.next { flex: none; aspect-ratio: 16 / 9; }
+.pv-screen .canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.pv-screen .slide { display: flex; }
+.pv-screen .end { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--soft); font-size: 20px; }
+.pv-notes { flex: 1; min-height: 0; overflow-y: auto; background: #18212b; border-radius: 8px; padding: 18px 22px; line-height: 1.5; }
+.pv-notes p { margin: 0 0 .8em; }
+.pv-status { font-size: 14px; color: var(--soft); }
+.pv-status.warn { color: #f0a868; }
+
+/* ---------- print: one slide per page ---------- */
+@media print {
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { background: #fff; overflow: visible; height: auto; }
+  .stage { position: static; display: block; }
+  .canvas { transform: none !important; width: auto; height: auto; }
+  .slide { position: relative; display: flex !important; page-break-after: always; break-after: page; }
+  #zoom, #black, #hint, #help { display: none !important; }
+}
+</style>
+</head>
+<body>
+<div class="stage" id="stage"><div class="canvas" id="canvas">
+
+<!-- =================================================================== -->
+<section class="slide dark" data-section="Opening">
+  <h1>Thalamus, choice and arousal in Visual Behavior Neuropixels</h1>
+  <div class="sub">Three experiments on 16 sessions: lick timing, pupil size and running speed<br>Atrin Hojjat · November 2026</div>
+  <div style="display:flex; gap:12px; margin-top:56px; flex-wrap:wrap">
+    <span class="chip b-lgd">LGd</span><span class="chip b-lp">LP</span><span class="chip b-visp">VISp</span><span class="chip b-vish">Higher visual</span><span class="chip b-sc">SC/MRN</span><span class="chip b-thal">Post. thalamus</span><span class="chip b-mg">MG</span>
+  </div>
+  <aside class="notes">
+    <p>This talk presents three analyses of the Allen Visual Behavior Neuropixels dataset. Each one asks how thalamic activity relates to one behavioural or state variable: the decision to lick, pupil size, and running speed.</p>
+    <p>The coloured labels are the region colours used in every figure. Blue is LGd, orange is LP, green is primary visual cortex, yellow is the higher visual areas, dark green is the deep superior colliculus with the midbrain reticular nucleus, and purple is posterior thalamus.</p>
+    <p>All results are correlational. None of the experiments manipulates activity.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Opening">
+  <h1>Three questions and short answers</h1>
+  <div class="main center">
+    <div class="cards c3" style="min-height:560px">
+      <div class="card" style="display:flex; flex-direction:column; gap:18px">
+        <div class="step-head" style="align-items:flex-start"><span class="badge b-sc">1</span><h3 style="font-size:24px">When does the decision to lick appear, relative to the image, visual cortex and thalamus?</h3></div>
+        <div class="stat"><div class="v c-sc">≈250 ms</div><div class="l">SC/MRN choice signal (half-rise 130 ms) precedes the first lick (387 ms)</div></div>
+        <p>Visual onset 31–40 ms, change signal 43–55 ms. The choice signal is largest in SC/MRN and appears even without an image change.</p>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; gap:18px">
+        <div class="step-head" style="align-items:flex-start"><span class="badge b-lgd">2</span><h3 style="font-size:24px">Does thalamic activity track pupil size, and how does it compare with visual cortex?</h3></div>
+        <div class="stat"><div class="v c-lgd">r = 0.14</div><div class="l">LGd vs pupil within the active block (VISp 0.08); 0.20 pooled over blocks</div></div>
+        <p>LGd couples more strongly than VISp. LGd burst spikes are more frequent when the pupil is small. Pupil does not scale flash responses.</p>
+      </div>
+      <div class="card" style="display:flex; flex-direction:column; gap:18px">
+        <div class="step-head" style="align-items:flex-start"><span class="badge b-lp">3</span><h3 style="font-size:24px">Is running speed recorded, and does it map onto thalamic firing?</h3></div>
+        <div class="stat"><div class="v c-lp">57%</div><div class="l">of LGd units fire more when running; LP: 27% more, 35% less</div></div>
+        <p>Mice run 80% of task time. LGd firing rises with running and survives pupil adjustment. LP units split in both directions.</p>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>These are the three questions and the one-line answers. The rest of the talk shows how each answer was obtained.</p>
+    <p>Experiment 1: after an image change, LGd and V1 respond at about 31 to 34 ms, and a change-specific signal follows at 43 to 55 ms. Information about whether the mouse will lick is largest in SC/MRN, where it reaches half its maximum at about 130 ms, roughly 250 ms before the median first lick at 387 ms.</p>
+    <p>Experiment 2: LGd firing correlates with pupil size more strongly than V1 firing. The headline value of 0.20 pools all task blocks. Within the active block alone LGd is 0.14 and V1 0.08, so the comparison holds, but the pooled number is inflated by differences between blocks.</p>
+    <p>Experiment 3: the mice run most of the time. LGd units mostly increase firing with running; LP has as many units that decrease as units that increase.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Opening">
+  <h1>Dataset and task</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="grow" style="display:flex; flex-direction:column; gap:18px">
+        <h3 style="font-size:26px; margin:0">Change-detection task (active block)</h3>
+        <div>
+          <div class="seq"><div class="img">A</div><div class="gap"></div><div class="img">A</div><div class="gap"></div><div class="img">A</div><div class="gap"></div><div class="chg">B</div><div class="gap"></div></div>
+          <div style="display:flex; gap:150px; margin-top:8px"><span class="small">Each image 250 ms, then 500 ms gray</span><span class="small c-lgd" style="font-weight:700; color:var(--lgd)!important">image change</span></div>
+        </div>
+        <ul>
+          <li>Lick in the response window after a change → water reward (hit); no lick → miss</li>
+          <li>Catch trials: sham change, a lick is a false alarm</li>
+          <li>3–5% of repeated flashes are omitted</li>
+        </ul>
+        <h3 style="font-size:26px; margin:14px 0 0">One session, in order</h3>
+        <div class="blocks">
+          <div class="b-ink" style="flex:3">Active task ~60 min</div><div class="b-gray" style="flex:1">Gray 5 min</div><div class="b-gray" style="flex:.9">Gabors</div><div class="b-gray" style="flex:.9">Flashes</div><div class="b-thal" style="flex:2.6">Passive replay</div>
+        </div>
+        <span class="small">Not to scale. Passive replay repeats the active images with the lick spout retracted.</span>
+      </div>
+      <div class="card" style="width:420px; flex:none; display:flex; flex-direction:column; justify-content:space-around">
+        <div class="stat"><div class="v c-ink" style="font-size:64px">16</div><div class="l">sessions (15 mice), chosen for ≥15 good units in LGd and LP and ≥20 in VISp</div></div>
+        <div class="stat"><div class="v c-ink">~60 Hz</div><div class="l">pupil area and wheel speed, recorded in every session</div></div>
+        <div class="stat"><div class="v c-ink">3</div><div class="l">sessions with thalamic histology flags, excluded from thalamic results</div></div>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>The dataset is Visual Behavior Neuropixels from the Allen Institute (Bennett et al., Cell 2026). Head-fixed mice on a running wheel watch natural images flashed for 250 ms with 500 ms of gray screen between flashes. When the image identity changes, a lick within the response window earns water.</p>
+    <p>Each session continues after the task: a short gray screen, receptive-field mapping with Gabors, full-field flashes, and a passive replay of the same image sequence with the lick spout withdrawn. The active and passive blocks are useful because the visual input is the same and only engagement differs.</p>
+    <p>I selected the 16 sessions with the best thalamic coverage: at least 15 good units in both LGd and LP and at least 20 in V1. Three of them have histology flags for the thalamic probe, so thalamic results exclude them. Including them changes the results by a few milliseconds or a few hundredths of a correlation.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Opening">
+  <h1>What was recorded, and what was not</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="grow">
+        <p class="label" style="margin-bottom:14px">Units after QC, primary sample (13 sessions, 12 mice)</p>
+        <div style="display:grid; grid-template-columns: 200px 1fr 90px; gap:14px 20px; align-items:center">
+          <span class="chip b-lgd">LGd</span><p>First-order visual thalamus</p><p style="text-align:right"><b>409</b></p>
+          <span class="chip b-lp">LP</span><p>Higher-order visual thalamus (mouse pulvinar)</p><p style="text-align:right"><b>441</b></p>
+          <span class="chip b-mg">MG</span><p>Auditory thalamus (MGv, MGd, MGm)</p><p style="text-align:right"><b>895</b></p>
+          <span class="chip b-thal">Post. thalamus</span><p>Posterior and multisensory: SGN, PIL, POL, PoT, PP</p><p style="text-align:right"><b>965</b></p>
+          <span class="chip b-visp">VISp</span><p>Primary visual cortex</p><p style="text-align:right"><b>778</b></p>
+          <span class="chip b-vish">Higher visual</span><p>VISl, VISal, VISpm, VISam, …</p><p style="text-align:right"><b>3373</b></p>
+          <span class="chip b-sc">SC/MRN</span><p>Deep superior colliculus + midbrain reticular nucleus; premotor stand-in (9 sessions)</p><p style="text-align:right"><b>116</b></p>
+        </div>
+      </div>
+      <div class="card" style="width:400px; flex:none">
+        <h3 style="font-size:27px; margin-bottom:16px">Not recorded</h3>
+        <ul>
+          <li><b>Motor thalamus (VAL, VM)</b></li>
+          <li><b>Somatosensory relay (VPM, VPL)</b></li>
+          <li>The question about 'mobility thalamus' cannot be answered with this dataset.</li>
+          <li>SC/MRN is the closest premotor structure that was recorded.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>These are the region groups used in all three experiments, with the number of units that pass quality control in the primary sample.</p>
+    <p>The original question asked about motor thalamus. VAL and VM contain essentially no units anywhere in this dataset, and VPM and VPL are also missing. So the analyses use the thalamic nuclei that were recorded and treat SC/MRN as the premotor comparison.</p>
+    <p>SC/MRN is the weakest group statistically: it is present in only 9 or 10 of the 16 sessions and has 116 units in the primary sample. Its confidence intervals are the widest in every experiment.</p>
+    <p>Quality control is the standard Allen set: quality good, amplitude cutoff below 0.1, presence ratio above 0.9, ISI violations below 0.5.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Opening">
+  <h1>Shared pipeline and statistics</h1>
+  <div class="main center" style="gap:40px">
+    <div class="flow">
+      <div class="card"><h3>Allen S3</h3><p class="small">16 NWB files, ~2.7 GB each</p></div><div class="arrow">➜</div>
+      <div class="card"><h3>Cloud droplet</h3><p class="small">Downloaded next to the bucket; blake2b hash check</p></div><div class="arrow">➜</div>
+      <div class="card"><h3>Local cache</h3><p class="small">Spikes, pupil, running, licks, trials per session</p></div><div class="arrow">➜</div>
+      <div class="card"><h3>3 analyses</h3><p class="small">Run in parallel, one session at a time</p></div><div class="arrow">➜</div>
+      <div class="card"><h3>Reports</h3><p class="small">HTML + code + CSV per experiment</p></div>
+    </div>
+    <div class="rules">
+      <span class="badge b-ink">1</span><p><b>Replication unit</b></p><p>Sessions (or mice), not units. Units in a session are averaged first.</p>
+      <span class="badge b-ink">2</span><p><b>Uncertainty</b></p><p>95% percentile bootstrap CIs, resampling sessions or mice.</p>
+      <span class="badge b-ink">3</span><p><b>Significance per unit</b></p><p>Circular-shift nulls preserve autocorrelation; Benjamini–Hochberg FDR.</p>
+      <span class="badge b-ink">4</span><p><b>Clock</b></p><p>Flash onsets use display-corrected start_time (≈45 ms after the trial clock); LGd responds 23–38 ms later.</p>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>The files were downloaded to a cloud machine in the same region as the Allen S3 bucket, where the transfer took minutes instead of hours. The whole run cost about 0.43 US dollars. Every file was checked against the hash in the Allen manifest, then converted to a compact per-session cache.</p>
+    <p>Four rules are shared by all three experiments. First, the unit of replication is the session or the mouse. Thousands of units from 13 sessions are not thousands of independent samples. Second, every number comes with a 95% bootstrap interval over sessions. Third, when a single unit is tested, the null distribution comes from circularly shifting the behavioural trace, which keeps its slow autocorrelation, followed by false-discovery-rate correction. Fourth, the timing check: start_time is the display-corrected flash onset, and LGd responds 23 to 38 ms after it, which confirms that the clock is right.</p>
+  </aside>
+</section>
+
+<!-- =================================================================== -->
+<section class="slide dark" data-section="Exp 1 · Lick timing">
+  <div class="kicker">Experiment 1</div>
+  <h1>When does the mouse decide to lick?</h1>
+  <div class="sub">Compare the time of the image change, the visual responses, thalamic activity and the first lick. 15 sessions, 14 mice.</div>
+  <footer><span></span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>The first experiment follows a single trial from the image change to the lick and asks where along that path the decision becomes visible.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 1 · Lick timing">
+  <h1>How the lick experiment works</h1>
+  <div class="main center" style="gap:34px">
+    <div class="cards c4">
+      <div class="card"><div class="step-head"><span class="badge b-sc">1</span><h3>Responses</h3></div><p>Align spikes to the change flash in 2 ms bins. Population PSTH per region, hits and misses separately. Onset = first 10 ms above baseline + 3 SD.</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-sc">2</span><h3>Change signal</h3></div><p>Change-flash response minus the response to the preceding repeated flash on the same trial.</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-sc">3</span><h3>Decoding</h3></div><p>10 random units per region, causal 50 ms windows. Change vs repeat, and hit vs miss. Shuffle null, 99th percentile.</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-sc">4</span><h3>Lick side</h3></div><p>Lick-aligned activity after subtracting the predicted flash response. No-change licks: 6,210 spontaneous licks. Reaction-time tertiles.</p></div>
+    </div>
+    <div>
+      <p class="label" style="margin-bottom:10px">Behaviour on engaged trials (median across 15 sessions)</p>
+      <div class="stats s4">
+        <div class="stat"><div class="v c-ink">0.83</div><div class="l">hit rate (CI 0.81–0.88)</div></div>
+        <div class="stat"><div class="v c-ink">0.12</div><div class="l">false-alarm rate (0.10–0.24)</div></div>
+        <div class="stat"><div class="v c-ink">2.03</div><div class="l">d′ (1.60–2.38)</div></div>
+        <div class="stat"><div class="v c-ink">387 ms</div><div class="l">median first lick after change (342–416)</div></div>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>The analysis has four parts.</p>
+    <p>One: change-aligned population responses per region, split by hit and miss. Latency is measured two ways, onset and half-maximum. Because onset depends on how many units are averaged, I also report it with exactly 10 random units per region.</p>
+    <p>Two: the change signal. Each change flash is compared with the repeated flash just before it in the same trial. Their difference is what is specific to the change.</p>
+    <p>Three: decoding. A regularised linear classifier, equivalent to shrinkage LDA, reads 10 units in causal 50 ms windows. It answers two questions: was this the change flash or the repeat, and will the mouse lick on this change or not. The null comes from shuffled labels.</p>
+    <p>Four: the lick side. Activity is aligned to the first lick after subtracting what the flash alone would predict. Spontaneous licks without any change give a test that does not depend on a change. Reaction time is split into tertiles.</p>
+    <p>One session was excluded because the mouse never engaged: 13 hits against 278 misses. The behaviour is typical for this task, with d-prime around 2.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 1 · Lick timing">
+  <h1>Visual areas respond first; SC/MRN follows</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="figbox"><img src="@lick_timing/figs/fig2_psth_hit_miss.png" alt="Change-aligned population PSTHs per region, hits vs misses vs preceding flash"></div>
+      <div class="card" style="width:430px; flex:none; display:flex; flex-direction:column; gap:20px">
+        <div><h3>Onset with 10 units</h3><p>LGd 31 ms · VISp 34 · higher visual 37 · LP 40 · SC/MRN 62</p></div>
+        <div><h3>Hit vs miss</h3><p>Cortex responds more on hits. SC/MRN and posterior thalamus respond on hits and barely on misses. The mean LGd and LP responses do not differ.</p></div>
+        <div><h3>Change signal</h3><p>Starts at 43–55 ms in all visual regions. LP reaches half of its peak first (45 ms), because it barely responds to the repeated image.</p></div>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Solid lines are hits, dashed lines misses, and gray lines the response to the preceding repeated flash.</p>
+    <p>The order of visual onsets matches the anatomy: LGd and V1 first at about 31 and 34 ms, then the higher visual areas and LP, then SC/MRN at about 62 ms. These are onsets, the first departure from baseline, so they are earlier than the half-maximum latencies in Bennett et al. My half-max values (LGd 41, VISp 39 ms) are close to theirs.</p>
+    <p>The difference between hits and misses depends on the region. In cortex the response is simply larger on hits. In SC/MRN and posterior thalamus the difference is almost all-or-none. In the mean LGd and LP responses there is no stable difference in the first 300 ms.</p>
+    <p>LP is interesting here. Its response to the repeated image is about half of its change response, so its change signal becomes large fastest, even though it does not start first.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 1 · Lick timing">
+  <h1>Choice information grows largest in SC/MRN</h1>
+  <div class="main">
+    <div class="figbox"><img src="@lick_timing/figs/fig4_decoding.png" alt="Decoding accuracy over time: change vs repeat and hit vs miss"></div>
+    <div class="stats s3">
+      <div class="stat"><div class="v c-ink" style="font-size:44px">50–70 ms</div><div class="l">change vs repeat decodable in every region (10 units)</div></div>
+      <div class="stat"><div class="v c-lgd" style="font-size:44px">50–60 ms</div><div class="l">hit vs miss rises in LGd and cortex, then stays near 0.6</div></div>
+      <div class="stat"><div class="v c-sc" style="font-size:44px">0.74 at 200 ms</div><div class="l">hit vs miss in SC/MRN; half-rise 130 ms (100–170)</div></div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Left panel: can 10 units tell the change flash from the repeat? Every region can, within 50 to 70 ms. With 10 ms steps and 50 ms windows, the visual regions cannot be ordered against each other.</p>
+    <p>Right panel: can the same 10 units tell whether the mouse will lick on this change? Hit-versus-miss decoding is slightly above chance even before the change, at 0.51 to 0.55, which reflects slow state differences between hit and miss trials. Relative to that baseline, the information rises at 50 to 60 ms in LGd and visual cortex and then stays near 0.6. In SC/MRN it keeps growing and reaches 0.74 at 200 ms, with a half-rise at 130 ms. That is well before the earliest licks at about 270 ms and matches the 123 ms midbrain lick-decoding latency in Bennett et al.</p>
+    <p>The second rise after 350 ms in all regions coincides with licking and reward.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 1 · Lick timing">
+  <h1>SC/MRN predicts licks without any change</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="figbox"><img src="@lick_timing/figs/fig5b_flash_lick.png" alt="Repeated flashes followed by a lick vs flashes with no lick"></div>
+      <div class="card" style="width:420px; flex:none; display:flex; flex-direction:column; gap:20px">
+        <div><h3>Test</h3><p>3,650 repeated flashes followed by a lick vs 11,824 flashes with no lick. No image change on either.</p></div>
+        <div><h3>Result</h3><p>SC/MRN decoding rises at 60 ms and reaches 0.68 at 150 ms. Posterior thalamus 0.59. LGd, LP, VISp ≤ 0.56.</p></div>
+        <div><h3>Reading</h3><p>The signal is a larger response to whichever flash the mouse acts on, not a change detector and not a slow motor ramp.</p></div>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>This is the cleanest test in the experiment. Catch-trial false alarms are too rare, only 66 in total, but spontaneous licks during repeated images are common: 6,210 of them, most aborting the trial. They come about 350 ms after a flash, close to the hit reaction time, so they behave like false alarms to repeated flashes.</p>
+    <p>I compared repeated flashes that were followed by a lick with repeated flashes that were not. Nothing changes on screen in either case. SC/MRN and posterior thalamus still respond more strongly to the flashes the mouse will lick to, from 60 to 70 ms after the flash. The visual regions carry little of this.</p>
+    <p>So the SC/MRN signal does not need an image change. It looks like a flash-evoked response that is larger when a lick follows. Figure 7 in the report supports this: aligned to the change, the reaction-time tertiles overlap; aligned to the lick, the rise moves earlier for slow trials. That comparison has wide intervals, so I treat it as supporting, not decisive.</p>
+    <p>Pre-flash accuracy is slightly above chance in every region, so licks are more likely in some brain states than others.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 1 · Lick timing">
+  <h1>From change to lick: the measured cascade</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="figbox"><img src="@lick_timing/figs/fig8_cascade.png" alt="Timeline of measured events from change to lick"></div>
+      <div class="timeline" style="width:560px; flex:none; align-content:center">
+        <span class="v c-lgd">31–40 ms</span><p>Visual onset: LGd, VISp, then higher visual, LP</p>
+        <span class="v c-visp">43–55 ms</span><p>Change-specific signal in all visual regions</p>
+        <span class="v c-vish">50–60 ms</span><p>Hit/miss information in LGd and cortex</p>
+        <span class="v c-sc">62 ms</span><p>SC/MRN visual onset</p>
+        <span class="v c-sc">130 ms</span><p>SC/MRN choice signal at half-rise</p>
+        <span class="v c-ink">387 ms</span><p>First lick; reward ≈10 ms later</p>
+      </div>
+    </div>
+    <p class="small" style="margin-top:-10px">Click the figure to enlarge it.</p>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>This figure collects every latency from the experiment on one time axis. The open diamonds are the reference values from Bennett et al.</p>
+    <p>Read from top to bottom: the image appears, LGd and V1 respond at about 31 and 34 ms, a change-specific signal appears at 43 to 55 ms, hit-or-miss information is present in LGd and cortex from 50 to 60 ms, SC/MRN responds at about 62 ms, and its choice signal reaches half its rise at about 130 ms. The first lick comes at 387 ms.</p>
+    <p>Two points of disagreement with the dataset paper. First, they report LP as the earliest region for change decoding, at about 51 ms. Here LP's change decoding is at 50 ms, tied with cortex. At this resolution, with 10 units and 50 ms windows, the regions cannot be ordered. LP's change signal does reach half-maximum first in the PSTHs. Second, my median lick is 387 ms against their 424 ms, probably because of session selection, the trial filters, and the lick sensor leading the frame clock by about 9 ms.</p>
+    <p>Visual latency does not predict reaction time: slow-minus-fast onset differences are within plus or minus 4 ms in every region.</p>
+  </aside>
+</section>
+
+<!-- =================================================================== -->
+<section class="slide dark" data-section="Exp 2 · Pupil">
+  <div class="kicker">Experiment 2</div>
+  <h1>Does thalamic activity track pupil size?</h1>
+  <div class="sub">Pupil size as an index of arousal, compared across thalamus and visual cortex. 13 sessions, 12 mice.</div>
+  <footer><span></span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Pupil size is a standard readout of arousal and noradrenergic tone. The second experiment asks which thalamic nuclei follow it, how closely, and whether the thalamic firing mode changes with it.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 2 · Pupil">
+  <h1>How the pupil experiment works</h1>
+  <div class="main center" style="gap:30px">
+    <div class="cards c4">
+      <div class="card"><div class="step-head"><span class="badge b-lgd">1</span><h3>Clean pupil</h3></div><p>Drop blinks and outliers (&gt;6 robust SD), bridge gaps ≤0.5 s, 1 Hz low-pass, z-score per session</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-lgd">2</span><h3>Bin</h3></div><p>Spike counts and pupil in 1-s bins; active, spontaneous and passive blocks</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-lgd">3</span><h3>Correlate</h3></div><p>Pearson r per unit with pupil and with its derivative (dilation)</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-lgd">4</span><h3>Test</h3></div><p>199 circular shifts per unit, then BH FDR</p></div>
+    </div>
+    <h3 style="font-size:26px; margin:0">Controls and follow-ups</h3>
+    <div style="display:grid; grid-template-columns: 150px 1fr 150px 1fr; gap:22px 18px">
+      <p class="c-lgd"><b style="color:var(--lgd)">Running</b></p><p>Stationary bins only (&lt;2 cm/s), and partial r after regressing out speed, speed² and block</p>
+      <p><b style="color:var(--lgd)">Timing</b></p><p>Population correlation at lags of ±10 s; peak lag per session</p>
+      <p><b style="color:var(--lgd)">Bursts</b></p><p>Lu et al. 1992 rule: ≥100 ms silence, then spikes ≤4 ms apart. LGd and LP only</p>
+      <p><b style="color:var(--lgd)">Flash gain</b></p><p>Does pupil add an offset to, or scale, image responses? Cross-validated models</p>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>The pupil trace is cleaned first: blinks and implausible values are removed, short gaps are interpolated, and the trace is low-pass filtered at 1 Hz and z-scored per session. Pupil area is an image measure, not a calibrated diameter.</p>
+    <p>Spikes and pupil are both averaged in 1-second bins. For each unit I compute the correlation with pupil size and with its derivative, which separates dilation from constriction.</p>
+    <p>Significance per unit uses a circular-shift null: the pupil trace is rotated in time within each block, which keeps its slow structure but breaks its alignment with the spikes.</p>
+    <p>Running is the main confound, because running dilates the pupil and also changes thalamic firing. Two controls address it: restricting to stationary bins, and partial correlation with speed regressed out.</p>
+    <p>Bursts use the classic criterion from cat LGN: at least 100 ms of silence followed by spikes less than 4 ms apart. That approximates T-type calcium bursts from spike times alone.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 2 · Pupil">
+  <h1>LGd tracks pupil more strongly than V1</h1>
+  <div class="main">
+    <div class="figbox"><img src="@pupil_thalamus/results/01_region_summary.png" alt="Per-region pupil coupling: session median r, significant fractions, peak lag"></div>
+    <div class="stats s4">
+      <div class="stat"><div class="v c-lgd">0.20</div><div class="l">LGd, pooled over blocks (0.15–0.25)</div></div>
+      <div class="stat"><div class="v c-lp">0.18</div><div class="l">LP, pooled (0.15–0.21)</div></div>
+      <div class="stat"><div class="v c-visp">0.13</div><div class="l">VISp, pooled (0.08–0.19)</div></div>
+      <div class="stat"><div class="v c-lgd">40%</div><div class="l">LGd units significantly positive (FDR &lt; 0.05)</div></div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Each dot is a session. The large markers are means across sessions with bootstrap intervals.</p>
+    <p>Pooled across the active, spontaneous and passive blocks, the median unit correlation is 0.20 in LGd and 0.18 in LP, against 0.13 in V1 and 0.08 in the higher visual areas. The paired difference LGd minus V1 is 0.067, with an interval from 0.001 to 0.127, so it is only just above zero. About 40% of LGd units are significantly positively coupled.</p>
+    <p>SC/MRN is the exception: its mean is slightly negative and its interval includes zero.</p>
+    <p>These pooled values need a caveat, on the next slide.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 2 · Pupil">
+  <h1>Pooled r overstates coupling within a block</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="figbox"><img src="@pupil_thalamus/results/04_controls.png" alt="Raw, stationary and running-adjusted pupil coupling per block"></div>
+      <div style="width:640px; flex:none">
+        <table class="t">
+          <tr><th>Mean r</th><th>Pooled</th><th>Active</th><th>Passive</th><th>Gray</th></tr>
+          <tr><td>LGd</td><td class="num">0.20</td><td class="num"><b>0.14</b></td><td class="num">0.12</td><td class="num">0.03</td></tr>
+          <tr><td>LP</td><td class="num">0.18</td><td class="num"><b>0.07</b></td><td class="num">0.08</td><td class="num">0.05</td></tr>
+          <tr><td>VISp</td><td class="num">0.13</td><td class="num"><b>0.08</b></td><td class="num">0.05</td><td class="num">0.00</td></tr>
+          <tr><td>LGd, running-adjusted</td><td class="num">0.08</td><td class="num">0.12</td><td class="num">0.04</td><td class="num">0.00</td></tr>
+          <tr><td>LP, running-adjusted</td><td class="num">0.07</td><td class="num">0.08</td><td class="num">0.04</td><td class="num">0.01</td></tr>
+        </table>
+      </div>
+    </div>
+    <ul>
+      <li>Pupil size and firing both differ between blocks, so pooling adds between-block covariation to the headline r.</li>
+      <li>Within the active block, LGd (0.14) still exceeds VISp (0.08). LP does not (0.07).</li>
+      <li>Regressing out running barely changes active-block LGd (0.14 → 0.12). The larger pooled drop (0.20 → 0.08) comes mostly from the block terms in the regression.</li>
+    </ul>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>This slide corrects how the first summary of this experiment was phrased.</p>
+    <p>The headline correlations pool all three blocks. Pupil size and firing rates both differ between the active task, the gray screen and the passive replay, so part of the pooled correlation is simply 'both were higher in one block than another'. The table gives the same statistic computed within each block.</p>
+    <p>Within the active block, LGd is 0.14 against 0.08 in V1, so LGd still couples more strongly than V1. LP drops to 0.07, the same as V1. So the statement that holds within blocks is about LGd, not about visual thalamus in general.</p>
+    <p>The first summary also said that much of the coupling runs through running, because the running-adjusted pooled value falls from 0.20 to 0.08. That adjustment also removes block indicators. Within the active block alone, removing running changes LGd only from 0.14 to 0.12. In the passive block the drop is larger, 0.12 to 0.04. So running explains part of the coupling in passive viewing and little of it during the task.</p>
+    <p>These within-block values were computed from the experiment's own summary table, results/session_coupling_summary.csv.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 2 · Pupil">
+  <h1>Firing leads pupil by about one second</h1>
+  <div class="main">
+    <div class="figbox"><img src="@pupil_thalamus/results/05_timing.png" alt="Population correlation with pupil at lags of ±10 s"></div>
+    <div class="stats s3">
+      <div class="stat"><div class="v c-lp">1.3 s</div><div class="l">LP peak lag (1.0–1.7), the tightest thalamic estimate</div></div>
+      <div class="stat"><div class="v c-vish">1.5 s</div><div class="l">higher visual areas (1.2–2.0)</div></div>
+      <div class="stat"><div class="v c-lgd">1.1 s</div><div class="l">LGd, wide interval (−0.4 to 2.8)</div></div>
+    </div>
+    <p class="ital" style="font-size:21px">1-s bins: most peaks sit at the first positive lag bin. This is a coarse lead, not a measured delay, and not evidence that thalamus drives the pupil.</p>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>At a positive lag, firing now is correlated with pupil size later. In the active and passive blocks all four regions peak at about one second, which is the first positive bin. In the spontaneous gray-screen block LP's curve is broader and peaks highest.</p>
+    <p>Across sessions LP's peak lag is 1.3 s with a fairly tight interval, the higher visual areas 1.5 s, and LGd 1.1 s with a wide interval.</p>
+    <p>The pupil is a slow, filtered readout of arousal, so most neural arousal signals are expected to lead it by about a second. The result is consistent with that. It does not show that LP causes dilation, and it does not order the regions, because they all peak at the same bin. Finer bins would be needed to measure delays.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 2 · Pupil">
+  <h1>Small pupil, more burst spikes in LGd</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="figbox"><img src="@pupil_thalamus/results/06_bursts.png" alt="Burst-spike fraction by pupil size and by pupil phase"></div>
+      <div class="card" style="width:480px; flex:none; display:flex; flex-direction:column; gap:16px">
+        <div><h3>Burst fraction, large minus small pupil</h3><p>LGd −1.5 pp (−2.0 to −1.1); 3.4% → 1.9%<br>LP −1.2 pp (−1.7 to −0.8)</p></div>
+        <div><h3>Constriction minus dilation</h3><p>LGd +0.9 pp (0.45 to 1.45); LP +0.2 pp</p></div>
+        <p>Same direction as Crombie et al. 2024 in an independent mouse dLGN dataset.</p>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-size:26px; margin:0 0 10px">Flash responses</h3>
+      <ul>
+        <li>Pupil slope of the flash-evoked response: every region's interval includes zero (e.g. LGd 0.08, −0.50 to 0.59 spikes/s per z).</li>
+        <li>Additive and multiplicative gain models predict held-out flashes equally well.</li>
+        <li>Bursts are detected but not typed: the analysis keeps only the fraction of burst spikes, not per-burst events.</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Thalamic relay cells fire in two modes. In tonic mode they fire single spikes. When hyperpolarised, T-type calcium channels de-inactivate and the cell fires a burst. Low arousal favours bursting.</p>
+    <p>The data agree. In LGd, 3.4% of spikes are in bursts when the pupil is in its smallest third, against 1.9% in its largest third. Bursts are also slightly more common while the pupil is constricting than while it dilates. LP shows the size effect but only a small phase effect.</p>
+    <p>The flash-response analysis is a null result: pupil size does not measurably scale the response to individual image flashes in any region.</p>
+    <p>One limitation matters for the next step. The burst detection only counts burst spikes. It does not keep individual bursts, so it cannot describe burst types: how many spikes, how the intervals evolve, how long the silence before and after is. That is the follow-up I propose at the end.</p>
+  </aside>
+</section>
+
+<!-- =================================================================== -->
+<section class="slide dark" data-section="Exp 3 · Running">
+  <div class="kicker">Experiment 3</div>
+  <h1>Does running speed map onto thalamic firing?</h1>
+  <div class="sub">Wheel speed against firing in each region, with pupil as a covariate. 16 sessions for behaviour, 13 for neural results.</div>
+  <footer><span></span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>The third experiment asks whether locomotion, measured as wheel speed, is reflected in thalamic firing, and whether that survives controlling for arousal.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 3 · Running">
+  <h1>How the running experiment works</h1>
+  <div class="main center" style="gap:34px">
+    <div class="cards c4">
+      <div class="card"><div class="step-head"><span class="badge b-lp">1</span><h3>Speed</h3></div><p>Forward wheel speed at 60 Hz, 1-s bins. Running ≥5 cm/s, stationary &lt;1 cm/s</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-lp">2</span><h3>Coupling</h3></div><p>Per-unit correlation with speed; modulation index (run − still)/(run + still)</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-lp">3</span><h3>Test</h3></div><p>999 circular shifts within block, BH FDR per session and block</p></div>
+      <div class="card"><div class="step-head"><span class="badge b-lp">4</span><h3>Controls</h3></div><p>Partial r with pupil regressed out; onsets and offsets of running bouts</p></div>
+    </div>
+    <div>
+      <h3 style="font-size:26px; margin:0 0 12px">Behaviour (16 sessions, 15 mice)</h3>
+      <div class="stats s3">
+        <div class="stat"><div class="v c-lp">80%</div><div class="l">of active-task time spent running (65–91%)</div></div>
+        <div class="stat"><div class="v c-lp">−16.7 cm/s</div><div class="l">speed in seconds with a lick vs without (−22.9 to −10.7)</div></div>
+        <div class="stat"><div class="v c-lp">+5.6 pp</div><div class="l">running fraction when engaged vs disengaged (0.9–11.4)</div></div>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Wheel speed is recorded at 60 Hz in every session. Backward wheel movement is set to zero, so this is forward speed. Firing and speed are binned at 1 second.</p>
+    <p>Each unit gets two measures. The correlation uses all speeds. The modulation index compares the running and stationary extremes only. Significance again comes from circular shifts and FDR correction.</p>
+    <p>Two controls: partial correlation with pupil area regressed out, to separate running from general arousal, and alignment to the start and end of running bouts.</p>
+    <p>Behaviourally these mice run most of the time, 80% of the active task. They slow down when they lick, by about 17 cm/s, so running and licking are linked, and the direction of that link is not established. The large running fraction also means stationary samples are scarce in some sessions.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 3 · Running">
+  <h1>LGd rises with running; LP splits both ways</h1>
+  <div class="main">
+    <div class="figbox"><img src="@running_thalamus/results/main_summary.png" alt="Running modulation index, fraction of significant units by sign, and activity around run onset"></div>
+    <div class="stats s4">
+      <div class="stat"><div class="v c-lgd">+0.13</div><div class="l">LGd modulation index (0.08–0.19)</div></div>
+      <div class="stat"><div class="v c-lgd">57% / 9%</div><div class="l">LGd units positive / negative</div></div>
+      <div class="stat"><div class="v c-lp">27% / 35%</div><div class="l">LP units positive / negative; net index 0.00</div></div>
+      <div class="stat"><div class="v c-visp">+0.10</div><div class="l">VISp index (0.04–0.16), weaker than LGd</div></div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Left: the running modulation index per region. LGd shows the clearest increase, +0.13, and V1 follows with +0.10. LP's mean is zero.</p>
+    <p>Middle: the fractions of significantly positive and negative units. This explains LP. It is not unmodulated: 27% of its units increase with running and 35% decrease, so the averages cancel. Posterior thalamus leans negative, 44% of units. SC/MRN has both signs and the largest absolute correlations.</p>
+    <p>Right: population activity around the moment speed crosses 5 cm/s. Most regions increase around the crossing, with LGd and V1 staying elevated during the run.</p>
+    <p>The LGd result agrees with earlier reports of locomotion effects in mouse dLGN, for example Erisken et al. 2014.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 3 · Running">
+  <h1>LGd running signal survives pupil control</h1>
+  <div class="main">
+    <div class="figbox"><img src="@running_thalamus/results/pupil_adjustment.png" alt="Raw vs pupil-adjusted running coupling per region"></div>
+    <div class="stats s4">
+      <div class="stat"><div class="v c-lgd">0.086</div><div class="l">LGd partial r after pupil (0.053–0.115)</div></div>
+      <div class="stat"><div class="v c-lgd">87%</div><div class="l">of LGd's absolute coupling retained</div></div>
+      <div class="stat"><div class="v c-lp">105%</div><div class="l">of LP's absolute coupling retained; its mean stays near zero</div></div>
+      <div class="stat"><div class="v c-sc">0.31</div><div class="l">SC/MRN median |r|, the largest of any region</div></div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Running and pupil dilation go together, so a running correlation could be an arousal correlation. Here both firing and speed have pupil area regressed out.</p>
+    <p>LGd keeps most of its coupling: partial correlation 0.086, and 87% of its absolute coupling magnitude remains.</p>
+    <p>One correction to the earlier summary, which said LP's coupling goes to zero. LP's mean correlation was already near zero before adjustment, because positive and negative units cancel. Its absolute coupling is fully retained, 105%. So LP's running coupling is as strong as before; it is mixed in sign.</p>
+    <p>Together with experiment 2, this suggests that in LGd running and pupil each carry some independent signal. The two experiments use different statistics, so I would not compare the percentages directly.</p>
+    <p>SC/MRN has the strongest coupling of all, a median absolute correlation of 0.31, but from only 9 sessions.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Exp 3 · Running">
+  <h1>Activity rises before speed crosses 5 cm/s</h1>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="figbox" style="flex:none; width:640px"><img src="@running_thalamus/results/onset_traces.png" alt="Population firing and wheel speed around locomotion onsets"></div>
+      <div class="grow" style="display:flex; flex-direction:column; gap:20px">
+        <p class="label">First 10% population change, relative to the 5 cm/s crossing (985 onsets, 12 sessions)</p>
+        <table class="t">
+          <tr><th>Region</th><th>Crossing (s)</th><th>95% CI</th></tr>
+          <tr><td>VISp</td><td class="num">−0.75</td><td>−1.65 to −0.55</td></tr>
+          <tr><td>Higher visual</td><td class="num">−0.75</td><td>−1.05 to −0.55</td></tr>
+          <tr><td>LGd</td><td class="num">−0.55</td><td>−0.85 to −0.35</td></tr>
+          <tr><td>LP</td><td class="num">−0.55</td><td>−0.75 to −0.25</td></tr>
+          <tr><td>SC/MRN (8 sessions)</td><td class="num">−0.55</td><td>−1.95 to −0.35</td></tr>
+          <tr><td>Posterior thalamus</td><td class="num">−0.35</td><td>−0.85 to −0.25</td></tr>
+          <tr><td>Hippocampus</td><td class="num">−0.15</td><td>−0.55 to −0.15</td></tr>
+        </table>
+        <ul>
+          <li>The wheel starts to accelerate before the 5 cm/s crossing, so these leads are not leads over movement onset.</li>
+          <li>SC/MRN's active-block trace rises from about −1.5 s, but from 4 sessions.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Each panel shows population firing aligned to the moment speed crosses 5 cm/s, after at least 2 seconds of standing still. The bottom-right panel is the wheel speed itself on the same bouts.</p>
+    <p>Almost every region crosses a 10% change about half a second before the threshold crossing: V1 and higher visual areas at about −0.75 s, LGd, LP and SC/MRN at about −0.55 s.</p>
+    <p>Another correction to the earlier summary, which said SC/MRN ramps 1 to 1.5 s before running and LGd and cortex rise right at onset. The table in the report shows that LGd and cortex also cross about 0.5 to 0.75 s early. The earlier SC/MRN rise is visible in the active-block trace, but that trace has 4 sessions and the interval runs to −1.95 s.</p>
+    <p>The wheel trace shows why these are not motor-command latencies: speed is already rising before it reaches 5 cm/s. The report treats these times as descriptive.</p>
+  </aside>
+</section>
+
+<!-- =================================================================== -->
+<section class="slide" data-section="Synthesis">
+  <h1>Two groups of regions, two kinds of signal</h1>
+  <div class="main">
+    <table class="t">
+      <tr><th style="width:190px">Region</th><th>Lick decision (Exp 1)</th><th>Pupil (Exp 2)</th><th>Running (Exp 3)</th></tr>
+      <tr><td class="reg b-lgd">LGd</td><td>Onset 31 ms; hit/miss decodable from the population pattern, no mean difference</td><td>Strongest within-block coupling (0.14 active); more bursts with small pupil</td><td>Increases (57% units +); survives pupil adjustment</td></tr>
+      <tr><td class="reg b-lp">LP</td><td>Change signal reaches half-max first (45 ms); little lick signal</td><td>0.07 within active block; peak lag 1.3 s</td><td>Mixed: 27% +, 35% −; net zero</td></tr>
+      <tr><td class="reg b-visp">VISp</td><td>Onset 34 ms; larger response on hits from 55 ms</td><td>0.08 within active block</td><td>Increases, weaker than LGd</td></tr>
+      <tr><td class="reg b-sc">SC/MRN</td><td>Largest choice signal (0.74); also before spontaneous licks</td><td>No positive coupling (−0.10, CI includes 0)</td><td>Strongest |r| (0.31), both signs</td></tr>
+      <tr><td class="reg b-thal">Post. thal.</td><td>Choice signal like SC/MRN, smaller (0.59)</td><td>Weak (0.10 pooled)</td><td>Leans negative (44% −)</td></tr>
+    </table>
+    <div class="card"><p><b>Interpretation:</b> LGd and the visual areas follow the stimulus and the animal's state. SC/MRN and posterior thalamus carry the choice to act. LP is the least uniform region: strong change signal, mixed running signs.</p></div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>This table puts the three experiments side by side, one row per region.</p>
+    <p>A pattern emerges. LGd and visual cortex respond first and most reliably to the image, and their activity follows arousal and locomotion. SC/MRN and posterior thalamus respond later and weakly to the image, but they carry most of the information about whether the mouse will act, including before spontaneous licks.</p>
+    <p>LP does not fit either group cleanly. It has the fastest-growing change signal, a mixed-sign running signal, and an arousal signal that is weak within blocks.</p>
+    <p>This division is an interpretation of correlations across three separate analyses, not a tested model.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Synthesis">
+  <h1>Limits on what these data can show</h1>
+  <div class="main">
+    <div class="cards c2" style="flex:1">
+      <div class="card"><h3>Correlational</h3><p>No manipulation. Running, licking, pupil, reward and time all covary.</p></div>
+      <div class="card"><h3>No motor thalamus</h3><p>VAL/VM and VPM/VPL were not recorded. SC/MRN is a stand-in, present in 8–10 sessions.</p></div>
+      <div class="card"><h3>Coarse time for state</h3><p>Pupil and running use 1-s bins; they cannot resolve delays shorter than a second.</p></div>
+      <div class="card"><h3>Pooling across blocks</h3><p>Pooled pupil correlations include between-block differences; within-block values are lower.</p></div>
+      <div class="card"><h3>Spike sorting</h3><p>Late burst spikes can be missed, and the ISI-violation QC may drop the burstiest units.</p></div>
+      <div class="card"><h3>Session selection</h3><p>Sessions were picked for thalamic coverage, not for behaviour or SC/MRN.</p></div>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>These are the limits that apply across the three experiments.</p>
+    <p>Everything is correlational. In particular, running, licking, pupil and reward are all linked, and regression can only remove linear relations with the measured covariates.</p>
+    <p>Motor thalamus is missing from the dataset. SC/MRN is the best available substitute and has the fewest sessions.</p>
+    <p>The state analyses use 1-second bins, so they can say that firing leads the pupil by about a second, not by how much exactly.</p>
+    <p>Spike sorting can lose the later, smaller spikes of a burst, and the ISI-violation criterion may remove the units that burst most. Both would make burst fractions conservative.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Synthesis">
+  <h1>Proposed next steps</h1>
+  <div class="main center">
+    <div style="display:grid; grid-template-columns: 44px 300px 1fr; gap:48px 24px; align-items:start">
+      <span class="badge b-lgd">1</span><p><b>Burst types</b></p><p>Keep every burst as an event: pre-burst silence, trigger (spontaneous, flash on, flash off), spikes per burst, ISI progression, post-burst silence, inter-burst interval. Set thresholds per region from ISI return maps. Pilot on Visual Coding session 715093703, then rerun on the 16 VBN sessions.</p>
+      <span class="badge b-sc">2</span><p><b>SC/MRN decision signal</b></p><p>Test change-locked vs lick-locked timing with more SC/MRN sessions; the current tertile comparison has overlapping intervals.</p>
+      <span class="badge b-lp">3</span><p><b>Finer state timing</b></p><p>Repeat the pupil and running lags with 100 ms bins and within-block statistics only.</p>
+      <span class="badge b-lp">4</span><p><b>LP subdivisions</b></p><p>Split LP by CCF position into colliculus-recipient and cortex-recipient parts and repeat the change and running analyses.</p>
+    </div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>The first next step is the one I care most about. Detecting bursts is not enough; the question is what kind of bursts these are. That means keeping each burst as an event with its features: how long the cell was silent before it, what triggered it, how many spikes it has, how the intervals between its spikes change, and how it ends. With those features bursts can be classified and the classes compared against pupil, running and the task. The thresholds should be set per region from ISI return maps rather than taken from cat LGN. Spike times for the 16 sessions are not stored locally, so the plan is a pilot on a local Visual Coding session with LGd and LP, then a rerun on the cloud machine.</p>
+    <p>The second is to settle whether the SC/MRN signal is locked to the stimulus or to the lick, using more sessions with SC/MRN coverage.</p>
+    <p>The third is to measure the pupil and running lags properly, with finer bins and within-block statistics.</p>
+    <p>The fourth is to split LP into its subdivisions, since its mixed signs may come from mixing two populations.</p>
+  </aside>
+</section>
+
+<!-- =================================================================== -->
+<section class="slide" data-section="Backup">
+  <h1>Backup: statistical details</h1>
+  <div class="main center">
+    <table class="t" style="font-size:23px">
+      <tr><th style="width:230px"></th><th>Lick timing</th><th>Pupil</th><th>Running</th></tr>
+      <tr><td><b>Sessions (mice)</b></td><td>15 (14); thalamus 12 (11)</td><td>13 (12)</td><td>13 (12); behaviour 16 (15)</td></tr>
+      <tr><td><b>Time base</b></td><td>2 ms PSTH bins; 50 ms decoding windows, 10 ms steps</td><td>1-s bins; pupil low-passed at 1 Hz</td><td>1-s bins; 100 ms for onset traces</td></tr>
+      <tr><td><b>Main statistic</b></td><td>Onset, half-max, decoding accuracy</td><td>Pearson r per unit, session median</td><td>Pearson r, modulation index</td></tr>
+      <tr><td><b>Null</b></td><td>Label shuffle, 25 reruns, 99th percentile</td><td>199 circular shifts per unit, BH FDR</td><td>999 circular shifts per unit, BH FDR</td></tr>
+      <tr><td><b>CI</b></td><td>Session bootstrap, 5,000 (medians) or 2,000 (curves)</td><td>Session bootstrap, 3,000</td><td>Mouse-cluster bootstrap, 2,000</td></tr>
+      <tr><td><b>Classifier</b></td><td>Ridge least squares (≈ shrinkage LDA), 5-fold CV, classes balanced</td><td>—</td><td>—</td></tr>
+    </table>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Reference slide for questions about methods. The full methods sections are in each experiment's report.html.</p>
+  </aside>
+</section>
+
+<section class="slide" data-section="Backup">
+  <h1>Backup: where everything is</h1>
+  <div class="main center" style="gap:26px">
+    <div class="card" style="display:grid; grid-template-columns:220px 1fr; align-items:center"><h3>Experiment 1</h3><div><code style="font-size:23px">allensdk/experiments/lick_timing/</code><p class="small">report.html · code/analyze.py, decode.py, flash_lick.py, figures.py · results/*.csv</p></div></div>
+    <div class="card" style="display:grid; grid-template-columns:220px 1fr; align-items:center"><h3>Experiment 2</h3><div><code style="font-size:23px">allensdk/experiments/pupil_thalamus/</code><p class="small">report.html · code/analyze.py (rewritten for readability; same outputs) · results/</p></div></div>
+    <div class="card" style="display:grid; grid-template-columns:220px 1fr; align-items:center"><h3>Experiment 3</h3><div><code style="font-size:23px">allensdk/experiments/running_thalamus/</code><p class="small">report.html · code/analyze.py, transition_speed.py, report.py · results/</p></div></div>
+    <div class="card" style="display:grid; grid-template-columns:220px 1fr; align-items:center"><h3>Shared</h3><div><code style="font-size:23px">allensdk/experiments/COMMON_BRIEF.md</code><p class="small">Region groups, QC, timing rules · _droplet_setup/ has the download and extraction scripts</p></div></div>
+  </div>
+  <footer><span>Thalamus in VBN · three experiments · Atrin Hojjat</span><span class="pagenum"></span></footer>
+  <aside class="notes">
+    <p>Reference slide. Every figure in the talk was generated from the data by the scripts in these folders; the CSV tables behind each figure are in results/.</p>
+  </aside>
+</section>
+
+</div></div>
+
+<div id="zoom"><img alt=""></div>
+<div id="black"></div>
+<div id="hint">Press <b>P</b> for presenter view · <b>?</b> for keys</div>
+<div id="help"><div class="box">
+  <h3 style="margin:0 0 12px">Keys</h3>
+  <table>
+    <tr><td><kbd>→</kbd> <kbd>Space</kbd> <kbd>PgDn</kbd></td><td>Next slide</td></tr>
+    <tr><td><kbd>←</kbd> <kbd>PgUp</kbd></td><td>Previous slide</td></tr>
+    <tr><td><kbd>Home</kbd> <kbd>End</kbd></td><td>First / last slide</td></tr>
+    <tr><td>number + <kbd>Enter</kbd></td><td>Go to slide</td></tr>
+    <tr><td><kbd>P</kbd></td><td>Open presenter view</td></tr>
+    <tr><td><kbd>F</kbd></td><td>Fullscreen</td></tr>
+    <tr><td><kbd>B</kbd></td><td>Black screen</td></tr>
+    <tr><td>click figure, <kbd>Esc</kbd></td><td>Enlarge figure / close</td></tr>
+  </table>
+  <p style="margin:14px 0 0; color:var(--muted); font-size:15px">Navigation, enlarged figures and black screen are mirrored between the two windows.</p>
+</div></div>
+
+<script>
+(() => {
+  "use strict";
+  const slides = Array.from(document.querySelectorAll("section.slide"));
+  const N = slides.length;
+  const isPresenter = new URLSearchParams(location.search).has("presenter");
+  let index = 0;
+  let peer = null;               // the other window, when we know it
+  let channel = null;            // BroadcastChannel fallback (works over http, not always on file://)
+  try { channel = new BroadcastChannel("vbn-thalamus-deck"); } catch (e) { }
+
+  slides.forEach((s, i) => { const n = s.querySelector(".pagenum"); if (n) n.textContent = (i + 1) + " / " + N; });
+
+  // ---------- messaging between audience and presenter windows ----------
+  function send(msg) {
+    msg.from = isPresenter ? "presenter" : "audience";
+    if (peer && !peer.closed) { try { peer.postMessage(msg, "*"); } catch (e) { } }
+    if (channel) channel.postMessage(msg);
+  }
+  function receive(msg) {
+    if (!msg || msg.from === (isPresenter ? "presenter" : "audience")) return;
+    if (msg.type === "go") go(msg.index, false);
+    if (msg.type === "zoom") setZoom(msg.slide, msg.fig, false);
+    if (msg.type === "black") setBlack(msg.on, false);
+    if (msg.type === "hello" && !isPresenter) send({ type: "go", index });
+    if (isPresenter) setStatus(true);
+  }
+  window.addEventListener("message", e => { if (!peer && e.source && e.source !== window) peer = e.source; receive(e.data); });
+  if (channel) channel.onmessage = e => receive(e.data);
+
+  // ---------- navigation ----------
+  function clamp(i) { return Math.max(0, Math.min(N - 1, i | 0)); }
+  function go(i, broadcast = true) {
+    index = clamp(i);
+    if (history.replaceState) history.replaceState(null, "", location.pathname + location.search + "#" + (index + 1));
+    render();
+    if (broadcast) send({ type: "go", index });
+  }
+  function startIndex() { const h = parseInt(location.hash.slice(1), 10); return isNaN(h) ? 0 : clamp(h - 1); }
+
+  // ---------- zoom and black screen ----------
+  const zoom = document.getElementById("zoom"), zoomImg = zoom.querySelector("img");
+  const black = document.getElementById("black");
+  let zoomState = null, blackOn = false;
+  function setZoom(slide, fig, broadcast = true) {
+    zoomState = slide == null ? null : { slide, fig };
+    if (!isPresenter) {
+      if (zoomState) { zoomImg.src = slides[slide].querySelectorAll(".figbox img")[fig].src; zoom.classList.add("on"); }
+      else zoom.classList.remove("on");
+    } else renderPresenterZoom();
+    if (broadcast) send({ type: "zoom", slide: zoomState ? slide : null, fig });
+  }
+  function setBlack(on, broadcast = true) {
+    blackOn = on;
+    if (!isPresenter) black.classList.toggle("on", on); else renderPresenterBlack();
+    if (broadcast) send({ type: "black", on });
+  }
+  function figureClick(e) {
+    const img = e.target.closest(".figbox img"); if (!img) return;
+    const sec = img.closest("section.slide");
+    const si = sec.dataset.src != null ? +sec.dataset.src : slides.indexOf(sec);
+    const fi = Array.from(sec.querySelectorAll(".figbox img")).indexOf(img);
+    setZoom(si, fi);
+  }
+
+  // ---------- keyboard ----------
+  let typed = "";
+  function onKey(e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const k = e.key;
+    if (/^[0-9]$/.test(k)) { typed += k; showHint("Go to slide " + typed + " (Enter)"); return; }
+    if (k === "Enter" && typed) { go(parseInt(typed, 10) - 1); typed = ""; hideHint(); return; }
+    typed = "";
+    if (k === "Escape") { if (zoomState) setZoom(null); document.getElementById("help").classList.remove("on"); return; }
+    if (["ArrowRight", "ArrowDown", "PageDown", " "].includes(k)) { e.preventDefault(); if (zoomState) setZoom(null); go(index + 1); }
+    else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(k)) { e.preventDefault(); if (zoomState) setZoom(null); go(index - 1); }
+    else if (k === "Home") go(0);
+    else if (k === "End") go(N - 1);
+    else if (k === "b" || k === "B" || k === ".") setBlack(!blackOn);
+    else if ((k === "f" || k === "F") && !isPresenter) toggleFullscreen();
+    else if ((k === "p" || k === "P") && !isPresenter) openPresenter();
+    else if (k === "?" && !isPresenter) document.getElementById("help").classList.toggle("on");
+  }
+  document.addEventListener("keydown", onKey);
+  function toggleFullscreen() { if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => { }); else document.exitFullscreen(); }
+
+  // ---------- hint ----------
+  const hint = document.getElementById("hint"); let hintTimer = null;
+  function showHint(t, ms = 2500) { if (!hint) return; hint.innerHTML = t; hint.style.opacity = 1; clearTimeout(hintTimer); hintTimer = setTimeout(hideHint, ms); }
+  function hideHint() { if (hint) hint.style.opacity = 0; }
+
+  // =====================================================================
+  // Audience view
+  // =====================================================================
+  const canvas = document.getElementById("canvas");
+  function fitAudience() {
+    const s = Math.min(window.innerWidth / 1600, window.innerHeight / 900);
+    canvas.style.transform = "scale(" + s + ")";
+  }
+  function openPresenter() {
+    const url = location.href.split("#")[0].split("?")[0] + "?presenter#" + (index + 1);
+    const w = window.open(url, "vbn-presenter", "width=1280,height=800");
+    if (!w) { showHint("The browser blocked the presenter window. Allow pop-ups for this file and press P again.", 6000); return; }
+    peer = w;
+    // the presenter announces itself; we answer with the current slide
+  }
+
+  // =====================================================================
+  // Presenter view
+  // =====================================================================
+  let pv = {};
+  function buildPresenter() {
+    document.body.classList.add("presenter");
+    document.getElementById("stage").style.display = "none";
+    ["hint", "help", "zoom", "black"].forEach(id => document.getElementById(id).style.display = "none");
+    const root = document.createElement("div");
+    root.className = "pv";
+    root.innerHTML = `
+      <div class="pv-bar">
+        <span class="count" id="pv-count"></span><span class="sec" id="pv-sec"></span>
+        <button id="pv-prev" title="Previous (←)">◀ Prev</button><button id="pv-next" title="Next (→)">Next ▶</button>
+        <span class="spacer"></span>
+        <span class="timer" id="pv-timer">00:00</span>
+        <button id="pv-pause">Pause</button><button id="pv-reset">Reset</button>
+        <span class="clock" id="pv-clock"></span>
+        <button id="pv-smaller" title="Smaller notes">A−</button><button id="pv-larger" title="Larger notes">A+</button>
+        <button id="pv-black" title="Black screen (B)">Black</button>
+        <button id="pv-audience" title="Open or refocus the audience window">Audience window</button>
+      </div>
+      <div class="pv-left">
+        <div class="pv-label">Current slide <span class="pv-status" id="pv-status"></span></div>
+        <div class="pv-screen" id="pv-cur"></div>
+      </div>
+      <div class="pv-right">
+        <div class="pv-label">Next</div>
+        <div class="pv-screen next" id="pv-nextscr"></div>
+        <div class="pv-label">Notes</div>
+        <div class="pv-notes" id="pv-notes"></div>
+      </div>`;
+    document.body.appendChild(root);
+    pv = {
+      count: root.querySelector("#pv-count"), sec: root.querySelector("#pv-sec"), cur: root.querySelector("#pv-cur"),
+      next: root.querySelector("#pv-nextscr"), notes: root.querySelector("#pv-notes"), timer: root.querySelector("#pv-timer"),
+      clock: root.querySelector("#pv-clock"), status: root.querySelector("#pv-status"), pause: root.querySelector("#pv-pause"),
+      black: root.querySelector("#pv-black"),
+    };
+    root.querySelector("#pv-prev").onclick = () => go(index - 1);
+    root.querySelector("#pv-next").onclick = () => go(index + 1);
+    root.querySelector("#pv-pause").onclick = toggleTimer;
+    root.querySelector("#pv-reset").onclick = resetTimer;
+    root.querySelector("#pv-black").onclick = () => setBlack(!blackOn);
+    root.querySelector("#pv-audience").onclick = openAudience;
+    let notesSize = parseFloat(localStorage.getItem("vbn-notes-size") || "21");
+    const applyNotes = () => { pv.notes.style.fontSize = notesSize + "px"; localStorage.setItem("vbn-notes-size", notesSize); };
+    root.querySelector("#pv-smaller").onclick = () => { notesSize = Math.max(14, notesSize - 2); applyNotes(); };
+    root.querySelector("#pv-larger").onclick = () => { notesSize = Math.min(40, notesSize + 2); applyNotes(); };
+    applyNotes();
+    pv.cur.addEventListener("click", figureClick);
+    if (window.opener) peer = window.opener;
+    setStatus(false);
+    send({ type: "hello" });
+    setInterval(tick, 500);
+  }
+  function setStatus(connected) {
+    if (!pv.status) return;
+    const ok = connected || (peer && !peer.closed);
+    pv.status.textContent = ok ? "· audience window connected" : "· no audience window (press “Audience window”)";
+    pv.status.classList.toggle("warn", !ok);
+  }
+  function openAudience() {
+    if (peer && !peer.closed) { peer.focus(); return; }
+    const w = window.open(location.href.split("#")[0].split("?")[0] + "#" + (index + 1), "vbn-audience");
+    if (w) { peer = w; setTimeout(() => send({ type: "go", index }), 800); }
+  }
+  function mount(container, i) {
+    container.innerHTML = "";
+    if (i >= N) { container.innerHTML = '<div class="end">End of presentation</div>'; return; }
+    const c = document.createElement("div"); c.className = "canvas";
+    const clone = slides[i].cloneNode(true);
+    clone.dataset.src = i; clone.classList.add("active");
+    c.appendChild(clone); container.appendChild(c);
+    fitInto(container);
+  }
+  function fitInto(container) {
+    const c = container.querySelector(".canvas"); if (!c) return;
+    const s = Math.min(container.clientWidth / 1600, container.clientHeight / 900);
+    c.style.transform = "translate(" + (container.clientWidth - 1600 * s) / 2 + "px," + (container.clientHeight - 900 * s) / 2 + "px) scale(" + s + ")";
+  }
+  function renderPresenterZoom() {
+    pv.cur.querySelectorAll(".figbox img").forEach((img, fi) => {
+      img.style.outline = zoomState && zoomState.slide === index && zoomState.fig === fi ? "6px solid #EDA100" : "";
+    });
+    if (pv.status) pv.status.textContent = zoomState ? "· figure enlarged on audience screen (Esc to close)" : "";
+    if (!zoomState) setStatus(false);
+  }
+  function renderPresenterBlack() { if (pv.black) pv.black.textContent = blackOn ? "Unblack" : "Black"; pv.cur.style.opacity = blackOn ? .35 : 1; }
+
+  // timer
+  let elapsed = 0, running = true, last = Date.now();
+  function tick() {
+    const now = Date.now(); if (running) elapsed += now - last; last = now;
+    const t = Math.floor(elapsed / 1000), mm = String(Math.floor(t / 60)).padStart(2, "0"), ss = String(t % 60).padStart(2, "0");
+    pv.timer.textContent = mm + ":" + ss;
+    pv.clock.textContent = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+  }
+  function toggleTimer() { running = !running; pv.pause.textContent = running ? "Pause" : "Resume"; }
+  function resetTimer() { elapsed = 0; last = Date.now(); }
+
+  // =====================================================================
+  function render() {
+    if (!isPresenter) {
+      slides.forEach((s, i) => s.classList.toggle("active", i === index));
+      return;
+    }
+    mount(pv.cur, index);
+    mount(pv.next, index + 1);
+    pv.count.textContent = "Slide " + (index + 1) + " / " + N;
+    pv.sec.textContent = slides[index].dataset.section || "";
+    const notes = slides[index].querySelector("aside.notes");
+    pv.notes.innerHTML = notes && notes.innerHTML.trim() ? notes.innerHTML : "<p><i>No notes for this slide.</i></p>";
+    pv.notes.scrollTop = 0;
+    renderPresenterZoom(); renderPresenterBlack();
+  }
+
+  if (isPresenter) {
+    document.title = "Presenter · " + document.title;
+    buildPresenter();
+    window.addEventListener("resize", () => { fitInto(pv.cur); fitInto(pv.next); });
+  } else {
+    fitAudience();
+    window.addEventListener("resize", fitAudience);
+    canvas.addEventListener("click", figureClick);
+    zoom.addEventListener("click", () => setZoom(null));
+    setTimeout(hideHint, 4000);
+  }
+  window.addEventListener("hashchange", () => { const i = startIndex(); if (i !== index) go(i); });
+  go(startIndex(), false);
+})();
+</script>
+</body>
+</html>
