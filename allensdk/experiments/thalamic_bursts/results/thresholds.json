@@ -1,0 +1,45 @@
+{
+ "LGd": {
+  "threshold_s": 0.0036654441487894247,
+  "method": "half_height",
+  "peak_ms": 2.6607250597988084,
+  "peak": 533999.5730159935,
+  "background": 212707.73190913862,
+  "peak_to_background": 2.5104850125716145,
+  "n": 23416191
+ },
+ "LP": {
+  "threshold_s": 0.00448588559682892,
+  "method": "half_height",
+  "peak_ms": 3.349654391578276,
+  "peak": 350695.3852731936,
+  "background": 174500.70989899882,
+  "peak_to_background": 2.009707499047863,
+  "n": 23607813
+ },
+ "MG": {
+  "threshold_s": 0.004,
+  "method": "no_peak",
+  "peak": 1106691.986290813,
+  "background": 782884.9809482228,
+  "n": 93634505
+ },
+ "post_thal": {
+  "threshold_s": 0.006301059310554896,
+  "method": "half_height",
+  "peak_ms": 3.349654391578276,
+  "peak": 928527.1822293358,
+  "background": 502865.59498123906,
+  "peak_to_background": 1.8464718833349045,
+  "n": 67977431
+ },
+ "other_thal": {
+  "threshold_s": 0.005244339987807597,
+  "method": "half_height",
+  "peak_ms": 3.349654391578276,
+  "peak": 298328.7307643319,
+  "background": 163909.37555425128,
+  "peak_to_background": 1.8200833830008096,
+  "n": 22955606
+ }
+}

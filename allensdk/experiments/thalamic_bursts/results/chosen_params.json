@@ -1,0 +1,19 @@
+{
+ "kmeans_k": 4,
+ "gmm_k": 9,
+ "leiden_resolution": 0.1,
+ "hdbscan_min_cluster_size": 100,
+ "hdbscan_min_samples": 5,
+ "ae_k": 6,
+ "features": [
+  "log_n",
+  "log_isi1",
+  "isi_prog",
+  "log_pre",
+  "log_post",
+  "log_ibi",
+  "log_rate"
+ ],
+ "n_fit": 148213,
+ "n_sessions": 62
+}

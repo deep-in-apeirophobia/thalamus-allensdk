@@ -1,0 +1,498 @@
+[
+ {
+  "session": 1044385384,
+  "probe": "probeB",
+  "probe_id": 1044506933,
+  "n_thal_good": 186,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1044385384/probe_probeB_lfp.nwb",
+  "hash": "00de1a8aa448540c7474c0b17ccdb9d5b2b95a027381ee20aa4d87c93b9bbf8cd59adbe1adff8d2e9d01d19848825040b8f7aed6560991fc52075779e7819686"
+ },
+ {
+  "session": 1046166369,
+  "probe": "probeF",
+  "probe_id": 1046469930,
+  "n_thal_good": 165,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1046166369/probe_probeF_lfp.nwb",
+  "hash": "6cbea3a6a7070950becb2b53c88500701f7a5b11aa64c85d318895b81f085a20c1de728e384b1e1dea27c916dc2102e61b44d30fffccd80380e740079cb1ab65"
+ },
+ {
+  "session": 1047969464,
+  "probe": "probeE",
+  "probe_id": 1048089915,
+  "n_thal_good": 161,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1047969464/probe_probeE_lfp.nwb",
+  "hash": "2860d0556c0e5f0d7f50315be4420561642c8b175816ffacb3c3dad9a2d650cdcbed81286f3b17d624221c7081d04656c553d52a9665b50fdaf2f2a5bbce882d"
+ },
+ {
+  "session": 1049273528,
+  "probe": "probeE",
+  "probe_id": 1049417651,
+  "n_thal_good": 173,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1049273528/probe_probeE_lfp.nwb",
+  "hash": "4368e81cfe1678c72b5ff1fbf78be31640215ee57223c2e58052dbeedbcf9aab974acecdb02dec5ee1c3a80cbc80633e9ea1def11c6191122caeedcd150888fe"
+ },
+ {
+  "session": 1051155866,
+  "probe": "probeE",
+  "probe_id": 1051284116,
+  "n_thal_good": 129,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1051155866/probe_probeE_lfp.nwb",
+  "hash": "70108947065a92ec4dd7829ed5b3589436ef2232e5831fbe27b6582e116bdc9ced981fbb0f74a3c56cc398f0a1c40afbca0a0c467df6b960910dbed8b5ea4a33"
+ },
+ {
+  "session": 1052342277,
+  "probe": "probeE",
+  "probe_id": 1052445241,
+  "n_thal_good": 115,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1052342277/probe_probeE_lfp.nwb",
+  "hash": "e65d14fe6fe2ad5a727175acb99964b9e4cb9f83d6c67677a753a13ba8af4201c88c3289cdac7acdec17ffc651a0822546b1ba987f3fef5cb757c630ea489883"
+ },
+ {
+  "session": 1053709239,
+  "probe": "probeF",
+  "probe_id": 1053852970,
+  "n_thal_good": 186,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1053709239/probe_probeF_lfp.nwb",
+  "hash": "2a37bf32ce76a1ae4eea78f85f85cf78c042671fc207d3009a8a93ae1f17737bcf3b9f93314a036f529d049df53416c19d2fab6a5952ca4082a0e1947388eb50"
+ },
+ {
+  "session": 1053718935,
+  "probe": "probeF",
+  "probe_id": 1053896362,
+  "n_thal_good": 265,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1053718935/probe_probeF_lfp.nwb",
+  "hash": "4396f6d7e3bfd6e4252bbbe3b21db9ea34d8e38d363e39dae132166121a1521673d923daaa49b42dd07274b7c75c0db6ad5991c1f3d7db977ce7606eea04a4bb"
+ },
+ {
+  "session": 1047977240,
+  "probe": "probeE",
+  "probe_id": 1053960998,
+  "n_thal_good": 135,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1047977240/probe_probeE_lfp.nwb",
+  "hash": "c610ec76504c6b6faa310d45f64d4d11cfe49a22280a28b3d683e5cd1486975e6acc8ccae56932cf6fa549a0f6f6e02aae586f197d5cf1b2ff98250444f7680a"
+ },
+ {
+  "session": 1055240613,
+  "probe": "probeE",
+  "probe_id": 1055324731,
+  "n_thal_good": 185,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1055240613/probe_probeE_lfp.nwb",
+  "hash": "0c4ac4cf199ef4f4a7e41119c94ccdcc80bc8ef45c4b36939e808b145b90ad149a1db88108f1a57e94276e3bf5394943d3b757d58565e88f208fbf1595ece558"
+ },
+ {
+  "session": 1055221968,
+  "probe": "probeF",
+  "probe_id": 1055328910,
+  "n_thal_good": 145,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1055221968/probe_probeF_lfp.nwb",
+  "hash": "a19845a154d577de81ab0ac32b2f08257b7181d8ff2f4eb9d55e34c5a6b393478af0c708a9bb606f1a4e0c5a357ae88b46939474c4ffe6f01a27f48f7377432e"
+ },
+ {
+  "session": 1059908979,
+  "probe": "probeF",
+  "probe_id": 1060006029,
+  "n_thal_good": 129,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1059908979/probe_probeF_lfp.nwb",
+  "hash": "65292aabcbf842d01806485828d11d1f81e6bb9b003c4feac4f466102f870d74f32d0ed5234393cf0bcee2d2701d231d1ecf333a2657019444e3834c953ad579"
+ },
+ {
+  "session": 1061238668,
+  "probe": "probeF",
+  "probe_id": 1061366251,
+  "n_thal_good": 160,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1061238668/probe_probeF_lfp.nwb",
+  "hash": "bf007b2ae8e4fb1dc0f353c906a62f604e9e0ae6dda45519e1b3802c9d24ff7b1ca9b2ccddfd7dbce54ebad03dcd8326074f313d338d4b9ecbf8a9be45fa5ff8"
+ },
+ {
+  "session": 1062755779,
+  "probe": "probeF",
+  "probe_id": 1062886501,
+  "n_thal_good": 255,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1062755779/probe_probeF_lfp.nwb",
+  "hash": "04a20eac90334ce8d18b13f30708cfcefbdc3bc5566a2745bf3b74f5e6664d20495e6afb6428b974e2ec2fb7aff31ed6e02f688422f1b1e640cad1f07f1f5b9c"
+ },
+ {
+  "session": 1064400234,
+  "probe": "probeF",
+  "probe_id": 1064551939,
+  "n_thal_good": 172,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1064400234/probe_probeF_lfp.nwb",
+  "hash": "54d8bcee72c6faaa200d23e7d88e9f22b50d54b9e74dd5f291512f4589c346b72a2828da8f2e52ecd6802a6a008faa3afb026ad7114defb858fa08cbf4e35ab4"
+ },
+ {
+  "session": 1064639378,
+  "probe": "probeB",
+  "probe_id": 1064737597,
+  "n_thal_good": 265,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1064639378/probe_probeB_lfp.nwb",
+  "hash": "494639b8fe0ca24778013e1c418e83321fcd0845b715d9fb040c92d7f2d549440f610d56d62b6841c21e863b75a21349617f0b68f7be4be4fdee1110ab6da75d"
+ },
+ {
+  "session": 1065437523,
+  "probe": "probeF",
+  "probe_id": 1065756919,
+  "n_thal_good": 124,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1065437523/probe_probeF_lfp.nwb",
+  "hash": "6da1d4f804d80974a10428fbd0582916764918b5405e4939d3876bcd442d7f1e28fab6c72243668e02b697c6fc00fdd6b3c3452063cea830bfa6f1527b101406"
+ },
+ {
+  "session": 1065449881,
+  "probe": "probeF",
+  "probe_id": 1065764274,
+  "n_thal_good": 226,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1065449881/probe_probeF_lfp.nwb",
+  "hash": "e199696a139595e3ea47462f34b5493344b1864663097ca2252b1108445d42370e5f0756c80754da30ed728857a33e813d8b259ca7b5e47be65c406187918374"
+ },
+ {
+  "session": 1067781390,
+  "probe": "probeE",
+  "probe_id": 1067936794,
+  "n_thal_good": 132,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1067781390/probe_probeE_lfp.nwb",
+  "hash": "cd91d44bffe2875679280144b73ec506a47b5d4364a9d22cb4a3a6b74076aaf353ab1294325f6332170b83bc02b439de487d3428d18699605006a3f179c83e1d"
+ },
+ {
+  "session": 1069192277,
+  "probe": "probeF",
+  "probe_id": 1069334777,
+  "n_thal_good": 170,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1069192277/probe_probeF_lfp.nwb",
+  "hash": "5736d62ddb6f3637cf158778fde96bfd494e91d7fd1fb9fb391d2397ed14d752293cc079d8f6c0a6a4bb5407778c15c567965507f95cc5e66365b71506dda7c6"
+ },
+ {
+  "session": 1071300149,
+  "probe": "probeE",
+  "probe_id": 1071558294,
+  "n_thal_good": 113,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1071300149/probe_probeE_lfp.nwb",
+  "hash": "a0d3b87de53e5ca048d0e82ea370272210a6736bc48f61b1d4ed84883607c0307ce01fd77db47860bcc2f027dbda902c43b537bf434585c97d8adc2470a70422"
+ },
+ {
+  "session": 1072341440,
+  "probe": "probeF",
+  "probe_id": 1072443083,
+  "n_thal_good": 170,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1072341440/probe_probeF_lfp.nwb",
+  "hash": "223ea7be5ea85173cd75d30c8ccf64e3d554792b514311b3d17e2ee160531a5d8f764c013e797123ddf70522aee181df531cee32b5fb0183286792e68e436cb5"
+ },
+ {
+  "session": 1076487758,
+  "probe": "probeB",
+  "probe_id": 1076569083,
+  "n_thal_good": 162,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1076487758/probe_probeB_lfp.nwb",
+  "hash": "0526bc970689d36c7e9e3f1c4564c6195ab1f40d83d7d98ac82392a2428c5bc8f73f03629c19b7694a3f45acd3c099334dec3bd3d15e4be374c0ab91c42dce36"
+ },
+ {
+  "session": 1077711823,
+  "probe": "probeE",
+  "probe_id": 1077819726,
+  "n_thal_good": 278,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1077711823/probe_probeE_lfp.nwb",
+  "hash": "dfa7f6412ddfdecb68e68a4be40c686f6a19ca63167fb21a39d88f1635d4976aafe780c2f0d574dd716a04151855a07883667b1a7d0f989ce1ad4b87448d3bc4"
+ },
+ {
+  "session": 1079275221,
+  "probe": "probeF",
+  "probe_id": 1079403264,
+  "n_thal_good": 185,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1079275221/probe_probeF_lfp.nwb",
+  "hash": "019045ed6c694129e87e06eaa89cae3ff2fa272a0c492c4bb6a92d08c2f3be13eedf4b52563b6575950960a4fc5fd56301b37ecb1aa8ebd293e24281e865c853"
+ },
+ {
+  "session": 1081090969,
+  "probe": "probeB",
+  "probe_id": 1081293773,
+  "n_thal_good": 233,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1081090969/probe_probeB_lfp.nwb",
+  "hash": "d874295df2bdb7bc1b731fc1c573858d0906ec49e377ca37029bd183fad124dad133e2ee37289de4a062e3889393cc6e4d5dc25bd977c0048c941d383066324a"
+ },
+ {
+  "session": 1081079981,
+  "probe": "probeD",
+  "probe_id": 1081297301,
+  "n_thal_good": 99,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1081079981/probe_probeD_lfp.nwb",
+  "hash": "af592cdf15dbb79635596bbb6e32011acff9a09fa751835ce4c6b0c91ce6b38bc9b2d5bda6149008ccf863af157f9329d49f05e199f01ea26e78989ea4bf3044"
+ },
+ {
+  "session": 1084427055,
+  "probe": "probeE",
+  "probe_id": 1084850288,
+  "n_thal_good": 177,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1084427055/probe_probeE_lfp.nwb",
+  "hash": "747d0d81c59da37d37fa6aef86efc60b1c8e4ff79d18dcd98e3b939bdb5c61e2fa3d946d286c7733db0fab2160d6561c820c55a153330f3e7a0bceb749bce944"
+ },
+ {
+  "session": 1086200042,
+  "probe": "probeE",
+  "probe_id": 1086333922,
+  "n_thal_good": 128,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1086200042/probe_probeE_lfp.nwb",
+  "hash": "67b67d4464fb7b5d15336c62c31a689740133cb1016b0171554f29558f4b161020990f6b05c469cb9aa02c3aaae5b0332957cbec5a3524791cc4c3d2bd3fc056"
+ },
+ {
+  "session": 1086433081,
+  "probe": "probeF",
+  "probe_id": 1086761107,
+  "n_thal_good": 129,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1086433081/probe_probeF_lfp.nwb",
+  "hash": "e6b3570adae967a399e39f5b4801c00a3a5f473c766b4bd737002fa9296390b126d4da79b95263da3094a852c37edf696210b96f16838858e12dc12b7b1d755c"
+ },
+ {
+  "session": 1087720624,
+  "probe": "probeE",
+  "probe_id": 1087871849,
+  "n_thal_good": 193,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1087720624/probe_probeE_lfp.nwb",
+  "hash": "26c2542ddee68d3c09379b76c8a9d8d879562f01a171d203984bd9aa25e7de0a6d2d3dab11871488564a110b6cf550c1a54e06b0534265f83d6a05e177c303f0"
+ },
+ {
+  "session": 1089296550,
+  "probe": "probeE",
+  "probe_id": 1089448867,
+  "n_thal_good": 159,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1089296550/probe_probeE_lfp.nwb",
+  "hash": "ba57954d86cd136dd14a6e58fdd09e336c5379a42ba7a752e0db881f9ad082441614973ca89f6acd142fbec16defea920108194e348a5553a17e60854262fbc8"
+ },
+ {
+  "session": 1090800639,
+  "probe": "probeE",
+  "probe_id": 1090923210,
+  "n_thal_good": 218,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1090800639/probe_probeE_lfp.nwb",
+  "hash": "b3bc6b54451b6f486cc78dc598091805bd4c4a87f12a0823746afd25bc4889c468b5264c2b83cd51b0c1e7fbbff772ae3305888344cfc8485b874e20f05fc274"
+ },
+ {
+  "session": 1091039376,
+  "probe": "probeF",
+  "probe_id": 1091170746,
+  "n_thal_good": 209,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1091039376/probe_probeF_lfp.nwb",
+  "hash": "72e97a2fca75b77af64a1972bfc85be74d6cbbd0ae62144fbd730ed4e4fa8f0fae196a2a6748915b08d11feff9ee145036a55638c9abcb72bc0bc3896748eeca"
+ },
+ {
+  "session": 1092283837,
+  "probe": "probeF",
+  "probe_id": 1092379052,
+  "n_thal_good": 237,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1092283837/probe_probeF_lfp.nwb",
+  "hash": "3200d0e9db0a4e5e44f9a566961fc9f794bdbc6d24cc33b66b3399af5949f74f8f1a83d33e39cd2ad253505f7c60a87684598940e38fadad8782982328f033d5"
+ },
+ {
+  "session": 1093638203,
+  "probe": "probeF",
+  "probe_id": 1093744092,
+  "n_thal_good": 32,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1093638203/probe_probeF_lfp.nwb",
+  "hash": "f58e3098374d18d861f84bff862aae87d61079a80ef64d4ffce37d3afd4d4a391c7df2165a1b70bb0e5e4a943bbbdec6dd7825d29118e3b24130480403c54bc1"
+ },
+ {
+  "session": 1093864136,
+  "probe": "probeD",
+  "probe_id": 1094073087,
+  "n_thal_good": 195,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1093864136/probe_probeD_lfp.nwb",
+  "hash": "5f39ecfedd253cfc2dc328f853c12062eb2253f205d3224bc9b31feb57652fecff2b49b6b1ecd807b0e0a0347295f913de95613e7add19a09e04eadf08ebe975"
+ },
+ {
+  "session": 1095138995,
+  "probe": "probeF",
+  "probe_id": 1095249414,
+  "n_thal_good": 128,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1095138995/probe_probeF_lfp.nwb",
+  "hash": "277bdf3a22056aa9995e82c5fc6414562082cc1e46bb9a2372e8d7a21a25bc882a4075a9009b1cd559a7330e198f1df7820ff334711cb576ca394f3d7e9c565a"
+ },
+ {
+  "session": 1096620314,
+  "probe": "probeF",
+  "probe_id": 1096815113,
+  "n_thal_good": 215,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1096620314/probe_probeF_lfp.nwb",
+  "hash": "0cd9b624bd3c2703c191ad76f760baa5fdbcff2a2b1126cba5fd8c3ad7b5b021d5cd4b8bfdde5447a076cca4653b04e4f84910e60fe3a58aa4d169d5dd732f47"
+ },
+ {
+  "session": 1098119201,
+  "probe": "probeB",
+  "probe_id": 1098236049,
+  "n_thal_good": 254,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1098119201/probe_probeB_lfp.nwb",
+  "hash": "b184e56c30210b16628c253f15a217ac0c052f516732b463dc355c570d9e9fdf1c4140e8dc6058557523dc819df3f5a58284ba12f3b156e6085be4d6896b813b"
+ },
+ {
+  "session": 1101268690,
+  "probe": "probeF",
+  "probe_id": 1101408953,
+  "n_thal_good": 234,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1101268690/probe_probeF_lfp.nwb",
+  "hash": "38d98cd58b9539904313fd2f536912ef81e7cadd97b546c6341fc729a00a7fc3ec960e11e9b0082dca170e037f8063409c0107488eba432d2835be2299a88de6"
+ },
+ {
+  "session": 1104297538,
+  "probe": "probeF",
+  "probe_id": 1104418700,
+  "n_thal_good": 184,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1104297538/probe_probeF_lfp.nwb",
+  "hash": "cebc66b8191c3a2f6e84f4e15f55148290599b5b2b6d391a64545a6760085f347c809e8113a0f45336d1387f9eec1e27a55cbb2e45abd7608a85fd7f03f47635"
+ },
+ {
+  "session": 1107172157,
+  "probe": "probeE",
+  "probe_id": 1107314097,
+  "n_thal_good": 124,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1107172157/probe_probeE_lfp.nwb",
+  "hash": "d2e09bfe74608f0541e31a3af1949e2b207eadd2b9e6e5547f8b35026b0985b5e3968cdcb4a27d125631cac76d9c48dedf482daeb9bea5da56fe876df7c838d8"
+ },
+ {
+  "session": 1108334384,
+  "probe": "probeF",
+  "probe_id": 1108501213,
+  "n_thal_good": 111,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1108334384/probe_probeF_lfp.nwb",
+  "hash": "9bd3130167a5df08f1c75c691854e342c74b9431326e9e64b6a59782fbdcb1e2e1bb683ae1250f8b71faa3062bd74ea977a2760a64d798d8a2a33cf4b11a9aea"
+ },
+ {
+  "session": 1108335514,
+  "probe": "probeE",
+  "probe_id": 1108501241,
+  "n_thal_good": 160,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1108335514/probe_probeE_lfp.nwb",
+  "hash": "fd5178c900367e5c543f4df85eb565bc2a3e019757333efb27b5c22eecf2f4d2dbf3f9f5ba8e67e665f3792fff03f854898e42878e668a29d199d14dc89ad587"
+ },
+ {
+  "session": 1109680280,
+  "probe": "probeD",
+  "probe_id": 1109814400,
+  "n_thal_good": 136,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1109680280/probe_probeD_lfp.nwb",
+  "hash": "efa062665d0c64e568145b6a105a8c5b76b88a994ac6cf09c7b1f9ca665162a253d9bb1169c35cb0a05ad7a29e29bbf40d8dd8109c832a9f5b0c432eccff51c3"
+ },
+ {
+  "session": 1111013640,
+  "probe": "probeD",
+  "probe_id": 1111143680,
+  "n_thal_good": 123,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1111013640/probe_probeD_lfp.nwb",
+  "hash": "61023fad3727ef5bd15bdb4cb6f5a31a30f0114d46cce2912ef4221333f8af49ce83b903af6cf64549a43c32ceef3841d8d46f892633f7a84e2887137682808b"
+ },
+ {
+  "session": 1112302803,
+  "probe": "probeF",
+  "probe_id": 1112456767,
+  "n_thal_good": 133,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1112302803/probe_probeF_lfp.nwb",
+  "hash": "f27ed7871b2e53ff99990363cbb6f090d915e81968e551254c6d31dac606ef391efefb81e91b1aadd1526a819c73353292dca7347a045eaf4502a0272be2033c"
+ },
+ {
+  "session": 1115086689,
+  "probe": "probeE",
+  "probe_id": 1115176997,
+  "n_thal_good": 87,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1115086689/probe_probeE_lfp.nwb",
+  "hash": "a26e0f56e8c06ada28b31ce951ed1917cb32a5be1f37c852d635114a95adaa4b5534c623ab10c5f04b44811e2386984aee296f12b211ab4cf986e2fe27cea959"
+ },
+ {
+  "session": 1115356973,
+  "probe": "probeD",
+  "probe_id": 1115508515,
+  "n_thal_good": 107,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1115356973/probe_probeD_lfp.nwb",
+  "hash": "a1cc5245eaa0e791b61de38b39a0d833f3aec1b24dd66e08eefd362e858c93db6bcbee33a108c17fb28110a10c19e490f2e4689b54cec5c43bdfd948bd2f47dd"
+ },
+ {
+  "session": 1116941914,
+  "probe": "probeE",
+  "probe_id": 1117053587,
+  "n_thal_good": 102,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1116941914/probe_probeE_lfp.nwb",
+  "hash": "5b0b8bc9182b943aaa1dee1ce0835767a4fadf64faa05b0890f873b4c857ac2e235910579143ee6724d4d0acc49f8ce22c92e61b49091f428849887e4508202b"
+ },
+ {
+  "session": 1118327332,
+  "probe": "probeE",
+  "probe_id": 1118435312,
+  "n_thal_good": 119,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1118327332/probe_probeE_lfp.nwb",
+  "hash": "ba324815d0ff7b9f7a02cc9790c61f8ae21aad365288aea526d10d34b4b73cf69c50a311bcba2c9ac555d2f2ad5a7952a0d61ceb1feb13be3fb6f5ff7e6f59f2"
+ },
+ {
+  "session": 1118324999,
+  "probe": "probeF",
+  "probe_id": 1118438798,
+  "n_thal_good": 105,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1118324999/probe_probeF_lfp.nwb",
+  "hash": "f8ede1644805b4dec370240ae1ac4d17bcc0083247c7e9a3fe13a65be6c9b0d5611509bc4524a97885bf3111f075361c25462a4ef3d8a57b60eac6c027b742a8"
+ },
+ {
+  "session": 1119946360,
+  "probe": "probeF",
+  "probe_id": 1120165518,
+  "n_thal_good": 193,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1119946360/probe_probeF_lfp.nwb",
+  "hash": "694690857004f216302b7709b652122c87d1d16ffcfec582103936e76078a03d915426324528eac1ba82f0b2ae47835b89928b2a8341719268d5b0d0fd4193df"
+ },
+ {
+  "session": 1121406444,
+  "probe": "probeE",
+  "probe_id": 1121524856,
+  "n_thal_good": 144,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1121406444/probe_probeE_lfp.nwb",
+  "hash": "0bb0248cd40636e6e5288fabdc7bb79f585d7ca843d12333ef9a9260e7621cbf7c162f3fe9e55548d3188c3c9f06e542936349cf2140d24fdae02748c4fe89dc"
+ },
+ {
+  "session": 1122903357,
+  "probe": "probeF",
+  "probe_id": 1123021159,
+  "n_thal_good": 136,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1122903357/probe_probeF_lfp.nwb",
+  "hash": "8bbb4a015194e5e1ea62aaa0ba1be9d6d2ee8feed3dd478a34a208fef1ebf082a9b025b876db5bc6adfba152c569e2829b7909e68d946e8ed23a7cd6be74b212"
+ },
+ {
+  "session": 1124507277,
+  "probe": "probeF",
+  "probe_id": 1124616649,
+  "n_thal_good": 150,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1124507277/probe_probeF_lfp.nwb",
+  "hash": "bfee54621aa392e5d293d733237ec29330156a59c5173ea6914bebc020796266d1f77e435f78c6df9bc85b63b078586ab8866a33aa28548de7d336bfef85d7e0"
+ },
+ {
+  "session": 1125713722,
+  "probe": "probeE",
+  "probe_id": 1125850599,
+  "n_thal_good": 108,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1125713722/probe_probeE_lfp.nwb",
+  "hash": "242bedadcff2696179fb28f916b83a6164a9e164bacbc3e69e48d21b3dd57f55824d5dde5c70713e87558458c5c475a7eba9dcfc4778dd6b3de50b9a1246cf3e"
+ },
+ {
+  "session": 1128520325,
+  "probe": "probeF",
+  "probe_id": 1128640882,
+  "n_thal_good": 120,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1128520325/probe_probeF_lfp.nwb",
+  "hash": "a56c9822c76e38c0ba9396918c63e57613bdaadf14d72f3a6af00794ca129d593cae1cfde0426c30e43a51a7aac9057746c9af418bc3db14b01f8b8feda87cfc"
+ },
+ {
+  "session": 1130113579,
+  "probe": "probeE",
+  "probe_id": 1130277635,
+  "n_thal_good": 210,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1130113579/probe_probeE_lfp.nwb",
+  "hash": "29b7fb46501c95a0a9bb338f4375d8577fea48d0ede390ee38f3e94d361a1008e9bada57d623db800f57a903afb5e20018937cd532412102b131c4ba6e594e8c"
+ },
+ {
+  "session": 1139846596,
+  "probe": "probeE",
+  "probe_id": 1140043051,
+  "n_thal_good": 93,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1139846596/probe_probeE_lfp.nwb",
+  "hash": "eb76fe1b540a85ae6b51b00e262b6aac0959cad556acd0a9556399c27c67cea18bf6860f32916294430da4ceb3d041460001b0d57a97bfc0fca97de342d51d3a"
+ },
+ {
+  "session": 1043752325,
+  "probe": "probeF",
+  "probe_id": 1158270880,
+  "n_thal_good": 221,
+  "url": "https://visual-behavior-neuropixels-data.s3.us-west-2.amazonaws.com/visual-behavior-neuropixels/behavior_ecephys_sessions/1043752325/probe_probeF_lfp.nwb",
+  "hash": "21693e3eae7b9bdd3717ecc2e5337921792d5d279ec41dc14d08d168381b1d4b76d21a149ebe373001107b675e3bf716943639eb969650b3ca1916be2d6835f6"
+ }
+]

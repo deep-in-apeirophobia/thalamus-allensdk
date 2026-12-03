@@ -1,8 +1,16 @@
-# Allen experiment explorer
+# AllenSDK workspace
+
+This folder holds the thalamus experiments on Visual Behavior Neuropixels, notes on the Allen datasets, and a local explorer app.
+
+- [`experiments/`](experiments): the experiment index, with the data each experiment needs. Start with [thalamic burst types](experiments/thalamic_bursts) and [pupil and thalamocortical pathways](experiments/pupil_pathways).
+- [`DATASETS.md`](DATASETS.md): how to load the Allen Neuropixels releases, their gotchas and real download sizes.
+- [`scripts/`](scripts): `vbn_extract.py` and `vbn_cache.py` build and load the compact per-session VBN cache that the experiments use.
+
+## Explorer app
 
 A local Streamlit UI for the AllenSDK notebooks in this directory. It supports Visual Coding Neuropixels, Visual Behavior Neuropixels, and Visual Behavior Ophys.
 
-## Run
+### Run
 
 From this directory, enter the existing Nix environment and start the app:
 
@@ -16,7 +24,7 @@ Open http://localhost:8501. If direnv already activated the flake, skip `nix dev
 
 The app starts with a small, deterministic synthetic demo. Click **Load experiment** to try the controls without downloading Allen data.
 
-## Explore a recording
+### Explore a recording
 
 1. Choose a dataset and its cache directory, then click **Browse experiments**. Existing metadata is reused. A new cache may need a metadata download.
 2. Filter the experiment table, choose an ID, and click **Load experiment**. The `cached` column identifies locally available recording files. Enable **Download missing recording files** to fetch a new recording, which can be several GB.
@@ -29,7 +37,7 @@ If the recording flags invalid time intervals, the interface lists them. Explora
 
 Spike rates count all spikes in the half-open selected interval and divide by elapsed seconds. Raster display is capped at 2,000 spikes per unit. Population plots average the selected samples; they do not represent the entire recorded brain. Calcium traces are limited to 5,000 displayed frames, while sample summaries use all frames in the window. Selection is capped at 200 samples to keep the browser responsive.
 
-## 3D brain
+### 3D brain
 
 Neuropixels units with valid Allen CCF coordinates can be displayed in a rotatable 3D view, colored by firing rate over the chosen time window. Use the time controls to compare activity across windows. These positions come from each unit's peak channel, not a reconstructed cell body.
 
@@ -37,7 +45,7 @@ Click **Download Allen brain outline** to fetch the Allen CCF 2017 root structur
 
 Allen's [reference-space API](https://allensdk.readthedocs.io/en/stable/allensdk.api.queries.reference_space_api.html) documents the structure mesh, and the [reference-space example](https://allensdk.readthedocs.io/en/v2.16.1/_static/examples/nb/reference_space.html) describes atlas axes.
 
-## Validation
+### Validation
 
 ```bash
 nix develop --command python -m unittest discover -s tests -v

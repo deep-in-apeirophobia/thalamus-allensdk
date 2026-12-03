@@ -1,0 +1,525 @@
+{"stage": "setup", "start": "2026-12-01T17:41:42Z", "end": "2026-12-01T17:42:15Z", "seconds": 33, "host": "thalamic-bursts-20261201", "status": "ok", "level": "pipeline"}
+{"stage": "hash", "start": "2026-12-01T17:44:11+00:00", "end": "2026-12-01T17:44:24+00:00", "seconds": 13.73, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1044385384", "bytes": 2654582250}
+{"stage": "hash", "start": "2026-12-01T17:44:11+00:00", "end": "2026-12-01T17:44:25+00:00", "seconds": 14.63, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1043752325", "bytes": 2759138245}
+{"stage": "hash", "start": "2026-12-01T17:44:11+00:00", "end": "2026-12-01T17:44:30+00:00", "seconds": 18.93, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1047969464", "bytes": 3202771845}
+{"stage": "extract", "start": "2026-12-01T17:44:24+00:00", "end": "2026-12-01T17:45:05+00:00", "seconds": 40.88, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1044385384"}
+{"stage": "hash", "start": "2026-12-01T17:45:23+00:00", "end": "2026-12-01T17:45:42+00:00", "seconds": 18.29, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1047977240", "bytes": 2607775995}
+{"stage": "extract", "start": "2026-12-01T17:44:25+00:00", "end": "2026-12-01T17:45:46+00:00", "seconds": 80.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1043752325"}
+{"stage": "extract", "start": "2026-12-01T17:44:30+00:00", "end": "2026-12-01T17:46:10+00:00", "seconds": 99.79, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1047969464"}
+{"stage": "extract", "start": "2026-12-01T17:45:42+00:00", "end": "2026-12-01T17:46:40+00:00", "seconds": 58.78, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1047977240"}
+{"stage": "hash", "start": "2026-12-01T17:47:24+00:00", "end": "2026-12-01T17:47:39+00:00", "seconds": 15.08, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1044597824", "bytes": 2720605556}
+{"stage": "hash", "start": "2026-12-01T17:47:24+00:00", "end": "2026-12-01T17:47:40+00:00", "seconds": 16.28, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1049273528", "bytes": 2978453213}
+{"stage": "hash", "start": "2026-12-01T17:47:24+00:00", "end": "2026-12-01T17:47:49+00:00", "seconds": 25.64, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1046166369", "bytes": 4354046401}
+{"stage": "extract", "start": "2026-12-01T17:47:39+00:00", "end": "2026-12-01T17:49:33+00:00", "seconds": 113.57, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1044597824"}
+{"stage": "hash", "start": "2026-12-01T17:49:32+00:00", "end": "2026-12-01T17:49:50+00:00", "seconds": 18.17, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1051155866", "bytes": 3028602600}
+{"stage": "hash", "start": "2026-12-01T17:49:45+00:00", "end": "2026-12-01T17:49:58+00:00", "seconds": 12.89, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1052342277", "bytes": 2400594176}
+{"stage": "hash", "start": "2026-12-01T17:49:45+00:00", "end": "2026-12-01T17:49:59+00:00", "seconds": 13.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1052331749", "bytes": 2611346517}
+{"stage": "extract", "start": "2026-12-01T17:49:50+00:00", "end": "2026-12-01T17:51:14+00:00", "seconds": 83.85, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1051155866"}
+{"stage": "extract", "start": "2026-12-01T17:49:58+00:00", "end": "2026-12-01T17:51:30+00:00", "seconds": 92.85, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1052342277"}
+{"stage": "extract", "start": "2026-12-01T17:49:59+00:00", "end": "2026-12-01T17:51:35+00:00", "seconds": 96.17, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1052331749"}
+{"stage": "hash", "start": "2026-12-01T17:51:31+00:00", "end": "2026-12-01T17:51:52+00:00", "seconds": 21.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1053709239", "bytes": 3708085199}
+{"stage": "hash", "start": "2026-12-01T17:51:43+00:00", "end": "2026-12-01T17:52:05+00:00", "seconds": 22.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1053718935", "bytes": 3318917376}
+{"stage": "hash", "start": "2026-12-01T17:51:45+00:00", "end": "2026-12-01T17:52:07+00:00", "seconds": 21.67, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1055221968", "bytes": 3367102864}
+{"stage": "extract", "start": "2026-12-01T17:52:05+00:00", "end": "2026-12-01T17:55:16+00:00", "seconds": 190.32, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1053718935"}
+{"stage": "hash", "start": "2026-12-01T17:54:56+00:00", "end": "2026-12-01T17:55:23+00:00", "seconds": 27.12, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1055240613", "bytes": 2986818795}
+{"stage": "extract", "start": "2026-12-01T17:52:07+00:00", "end": "2026-12-01T17:55:24+00:00", "seconds": 197.19, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1055221968"}
+{"stage": "hash", "start": "2026-12-01T17:55:36+00:00", "end": "2026-12-01T17:55:55+00:00", "seconds": 18.8, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1059908979", "bytes": 2508351580}
+{"stage": "hash", "start": "2026-12-01T17:55:36+00:00", "end": "2026-12-01T17:55:59+00:00", "seconds": 22.82, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1061238668", "bytes": 3253879036}
+{"stage": "extract", "start": "2026-12-01T17:55:23+00:00", "end": "2026-12-01T17:56:24+00:00", "seconds": 61.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1055240613"}
+{"stage": "hash", "start": "2026-12-01T17:56:41+00:00", "end": "2026-12-01T17:57:08+00:00", "seconds": 26.21, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1062755416", "bytes": 3380704451}
+{"stage": "extract", "start": "2026-12-01T17:55:55+00:00", "end": "2026-12-01T17:57:11+00:00", "seconds": 75.88, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1059908979"}
+{"stage": "extract", "start": "2026-12-01T17:55:59+00:00", "end": "2026-12-01T17:57:35+00:00", "seconds": 96.14, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1061238668"}
+{"stage": "extract", "start": "2026-12-01T17:57:08+00:00", "end": "2026-12-01T17:58:16+00:00", "seconds": 68.47, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1062755416"}
+{"stage": "hash", "start": "2026-12-01T17:59:08+00:00", "end": "2026-12-01T17:59:28+00:00", "seconds": 20.42, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1049273528", "bytes": 2978453213}
+{"stage": "hash", "start": "2026-12-01T17:59:08+00:00", "end": "2026-12-01T17:59:32+00:00", "seconds": 24.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1053709239", "bytes": 3708085199}
+{"stage": "hash", "start": "2026-12-01T17:59:08+00:00", "end": "2026-12-01T17:59:38+00:00", "seconds": 30.3, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1046166369", "bytes": 4354046401}
+{"stage": "extract", "start": "2026-12-01T17:59:28+00:00", "end": "2026-12-01T18:02:05+00:00", "seconds": 156.93, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1049273528"}
+{"stage": "hash", "start": "2026-12-01T18:01:53+00:00", "end": "2026-12-01T18:02:08+00:00", "seconds": 15.49, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1062755779", "bytes": 3415115950}
+{"stage": "extract", "start": "2026-12-01T17:59:32+00:00", "end": "2026-12-01T18:02:19+00:00", "seconds": 167.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1053709239"}
+{"stage": "hash", "start": "2026-12-01T18:02:16+00:00", "end": "2026-12-01T18:02:28+00:00", "seconds": 11.28, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1064400234", "bytes": 2707162707}
+{"stage": "hash", "start": "2026-12-01T18:02:29+00:00", "end": "2026-12-01T18:02:41+00:00", "seconds": 11.81, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1064639378", "bytes": 3358358586}
+{"stage": "extract", "start": "2026-12-01T18:02:08+00:00", "end": "2026-12-01T18:02:54+00:00", "seconds": 45.8, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1062755779"}
+{"stage": "extract", "start": "2026-12-01T18:02:28+00:00", "end": "2026-12-01T18:03:14+00:00", "seconds": 45.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1064400234"}
+{"stage": "hash", "start": "2026-12-01T18:03:07+00:00", "end": "2026-12-01T18:03:19+00:00", "seconds": 12.35, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1065437523", "bytes": 3197525603}
+{"stage": "extract", "start": "2026-12-01T18:02:41+00:00", "end": "2026-12-01T18:03:35+00:00", "seconds": 54.23, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1064639378"}
+{"stage": "hash", "start": "2026-12-01T18:03:26+00:00", "end": "2026-12-01T18:03:41+00:00", "seconds": 14.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1065449881", "bytes": 3803774188}
+{"stage": "hash", "start": "2026-12-01T18:03:47+00:00", "end": "2026-12-01T18:03:57+00:00", "seconds": 10.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1067781390", "bytes": 2821654909}
+{"stage": "extract", "start": "2026-12-01T18:03:19+00:00", "end": "2026-12-01T18:04:08+00:00", "seconds": 48.49, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1065437523"}
+{"stage": "hash", "start": "2026-12-01T18:04:18+00:00", "end": "2026-12-01T18:04:25+00:00", "seconds": 7.14, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1067790400", "bytes": 1774455342}
+{"stage": "extract", "start": "2026-12-01T18:03:57+00:00", "end": "2026-12-01T18:04:55+00:00", "seconds": 57.56, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1067781390"}
+{"stage": "hash", "start": "2026-12-01T18:04:59+00:00", "end": "2026-12-01T18:05:09+00:00", "seconds": 9.71, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1069192277", "bytes": 2126166453}
+{"stage": "extract", "start": "2026-12-01T18:04:25+00:00", "end": "2026-12-01T18:05:09+00:00", "seconds": 44.33, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1067790400"}
+{"stage": "hash", "start": "2026-12-01T18:05:05+00:00", "end": "2026-12-01T18:05:17+00:00", "seconds": 11.67, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1070961372", "bytes": 2946358810}
+{"stage": "hash", "start": "2026-12-01T18:05:20+00:00", "end": "2026-12-01T18:05:28+00:00", "seconds": 7.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1071300149", "bytes": 2175703926}
+{"stage": "extract", "start": "2026-12-01T18:05:09+00:00", "end": "2026-12-01T18:05:41+00:00", "seconds": 32.42, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1069192277"}
+{"stage": "extract", "start": "2026-12-01T18:05:17+00:00", "end": "2026-12-01T18:06:00+00:00", "seconds": 43.4, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1070961372"}
+{"stage": "extract", "start": "2026-12-01T18:05:28+00:00", "end": "2026-12-01T18:06:03+00:00", "seconds": 35.23, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1071300149"}
+{"stage": "hash", "start": "2026-12-01T18:05:51+00:00", "end": "2026-12-01T18:06:03+00:00", "seconds": 12.39, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1072341440", "bytes": 2831522119}
+{"stage": "hash", "start": "2026-12-01T18:06:13+00:00", "end": "2026-12-01T18:06:21+00:00", "seconds": 7.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1076487758", "bytes": 2315774387}
+{"stage": "hash", "start": "2026-12-01T18:06:12+00:00", "end": "2026-12-01T18:06:21+00:00", "seconds": 8.95, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1072572100", "bytes": 2606469405}
+{"stage": "extract", "start": "2026-12-01T18:06:03+00:00", "end": "2026-12-01T18:06:42+00:00", "seconds": 38.11, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1072341440"}
+{"stage": "extract", "start": "2026-12-01T18:06:21+00:00", "end": "2026-12-01T18:06:58+00:00", "seconds": 36.61, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1076487758"}
+{"stage": "extract", "start": "2026-12-01T18:06:21+00:00", "end": "2026-12-01T18:07:05+00:00", "seconds": 44.04, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1072572100"}
+{"stage": "hash", "start": "2026-12-01T18:06:52+00:00", "end": "2026-12-01T18:07:06+00:00", "seconds": 13.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1077711823", "bytes": 3262850651}
+{"stage": "hash", "start": "2026-12-01T18:07:10+00:00", "end": "2026-12-01T18:07:20+00:00", "seconds": 10.41, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1077712208", "bytes": 2945574270}
+{"stage": "hash", "start": "2026-12-01T18:07:16+00:00", "end": "2026-12-01T18:07:29+00:00", "seconds": 13.33, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1079018622", "bytes": 3688710840}
+{"stage": "extract", "start": "2026-12-01T18:07:06+00:00", "end": "2026-12-01T18:07:48+00:00", "seconds": 41.88, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1077711823"}
+{"stage": "extract", "start": "2026-12-01T18:07:20+00:00", "end": "2026-12-01T18:08:10+00:00", "seconds": 49.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1077712208"}
+{"stage": "hash", "start": "2026-12-01T18:08:01+00:00", "end": "2026-12-01T18:08:11+00:00", "seconds": 10.48, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1079275221", "bytes": 2448256609}
+{"stage": "extract", "start": "2026-12-01T18:07:29+00:00", "end": "2026-12-01T18:08:31+00:00", "seconds": 62.22, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1079018622"}
+{"stage": "hash", "start": "2026-12-01T18:08:21+00:00", "end": "2026-12-01T18:08:34+00:00", "seconds": 12.42, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1081079981", "bytes": 3077862447}
+{"stage": "extract", "start": "2026-12-01T18:08:11+00:00", "end": "2026-12-01T18:08:51+00:00", "seconds": 39.89, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1079275221"}
+{"stage": "hash", "start": "2026-12-01T18:08:43+00:00", "end": "2026-12-01T18:08:54+00:00", "seconds": 10.69, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1081090969", "bytes": 3042127856}
+{"stage": "hash", "start": "2026-12-01T18:09:05+00:00", "end": "2026-12-01T18:09:15+00:00", "seconds": 10.38, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1084427055", "bytes": 2452569414}
+{"stage": "extract", "start": "2026-12-01T18:08:34+00:00", "end": "2026-12-01T18:09:17+00:00", "seconds": 43.67, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1081079981"}
+{"stage": "hash", "start": "2026-12-01T18:09:29+00:00", "end": "2026-12-01T18:09:37+00:00", "seconds": 8.18, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1084939136", "bytes": 2305233314}
+{"stage": "extract", "start": "2026-12-01T18:08:54+00:00", "end": "2026-12-01T18:09:43+00:00", "seconds": 49.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1081090969"}
+{"stage": "extract", "start": "2026-12-01T18:09:15+00:00", "end": "2026-12-01T18:09:54+00:00", "seconds": 38.92, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1084427055"}
+{"stage": "hash", "start": "2026-12-01T18:09:55+00:00", "end": "2026-12-01T18:10:04+00:00", "seconds": 8.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1086200042", "bytes": 2075031494}
+{"stage": "extract", "start": "2026-12-01T18:09:37+00:00", "end": "2026-12-01T18:10:14+00:00", "seconds": 36.44, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1084939136"}
+{"stage": "hash", "start": "2026-12-01T18:10:05+00:00", "end": "2026-12-01T18:10:15+00:00", "seconds": 9.38, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1086433081", "bytes": 2263539234}
+{"stage": "extract", "start": "2026-12-01T18:10:04+00:00", "end": "2026-12-01T18:10:33+00:00", "seconds": 29.0, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1086200042"}
+{"stage": "hash", "start": "2026-12-01T18:10:24+00:00", "end": "2026-12-01T18:10:39+00:00", "seconds": 14.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1087720624", "bytes": 3219113609}
+{"stage": "extract", "start": "2026-12-01T18:10:15+00:00", "end": "2026-12-01T18:10:44+00:00", "seconds": 29.36, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1086433081"}
+{"stage": "hash", "start": "2026-12-01T18:10:44+00:00", "end": "2026-12-01T18:10:52+00:00", "seconds": 8.44, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1087993643", "bytes": 2394378869}
+{"stage": "hash", "start": "2026-12-01T18:10:55+00:00", "end": "2026-12-01T18:11:12+00:00", "seconds": 17.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1089296550", "bytes": 4075537740}
+{"stage": "extract", "start": "2026-12-01T18:10:39+00:00", "end": "2026-12-01T18:11:13+00:00", "seconds": 34.34, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1087720624"}
+{"stage": "extract", "start": "2026-12-01T18:10:52+00:00", "end": "2026-12-01T18:11:32+00:00", "seconds": 40.04, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1087993643"}
+{"stage": "hash", "start": "2026-12-01T18:11:24+00:00", "end": "2026-12-01T18:11:39+00:00", "seconds": 15.05, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1090800639", "bytes": 3978276767}
+{"stage": "hash", "start": "2026-12-01T18:11:43+00:00", "end": "2026-12-01T18:11:53+00:00", "seconds": 9.84, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1091039376", "bytes": 2666647317}
+{"stage": "hash", "start": "2026-12-01T18:13:46+00:00", "end": "2026-12-01T18:13:59+00:00", "seconds": 13.21, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1092283837", "bytes": 3818813299}
+{"stage": "extract", "start": "2026-12-01T18:11:53+00:00", "end": "2026-12-01T18:14:05+00:00", "seconds": 132.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1091039376"}
+{"stage": "extract", "start": "2026-12-01T18:11:39+00:00", "end": "2026-12-01T18:14:14+00:00", "seconds": 155.18, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1090800639"}
+{"stage": "hash", "start": "2026-12-01T18:14:18+00:00", "end": "2026-12-01T18:14:33+00:00", "seconds": 14.85, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1093638203", "bytes": 4060201970}
+{"stage": "hash", "start": "2026-12-01T18:14:25+00:00", "end": "2026-12-01T18:14:35+00:00", "seconds": 9.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1093864136", "bytes": 2844585568}
+{"stage": "extract", "start": "2026-12-01T18:13:59+00:00", "end": "2026-12-01T18:14:51+00:00", "seconds": 51.56, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1092283837"}
+{"stage": "hash", "start": "2026-12-01T18:15:03+00:00", "end": "2026-12-01T18:15:17+00:00", "seconds": 14.08, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1095138995", "bytes": 3338275175}
+{"stage": "extract", "start": "2026-12-01T18:14:35+00:00", "end": "2026-12-01T18:15:24+00:00", "seconds": 49.57, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1093864136"}
+{"stage": "hash", "start": "2026-12-01T18:15:36+00:00", "end": "2026-12-01T18:15:52+00:00", "seconds": 15.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1096620314", "bytes": 3661329051}
+{"stage": "extract", "start": "2026-12-01T18:14:33+00:00", "end": "2026-12-01T18:15:53+00:00", "seconds": 80.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1093638203"}
+{"stage": "extract", "start": "2026-12-01T18:15:17+00:00", "end": "2026-12-01T18:16:20+00:00", "seconds": 62.23, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1095138995"}
+{"stage": "hash", "start": "2026-12-01T18:16:06+00:00", "end": "2026-12-01T18:16:21+00:00", "seconds": 14.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1098119201", "bytes": 3440698190}
+{"stage": "hash", "start": "2026-12-01T18:16:32+00:00", "end": "2026-12-01T18:16:41+00:00", "seconds": 9.8, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1099596266", "bytes": 2626966794}
+{"stage": "extract", "start": "2026-12-01T18:15:52+00:00", "end": "2026-12-01T18:16:55+00:00", "seconds": 62.68, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1096620314"}
+{"stage": "hash", "start": "2026-12-01T18:17:07+00:00", "end": "2026-12-01T18:17:17+00:00", "seconds": 10.6, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1101263832", "bytes": 2684465090}
+{"stage": "extract", "start": "2026-12-01T18:16:21+00:00", "end": "2026-12-01T18:17:21+00:00", "seconds": 59.72, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1098119201"}
+{"stage": "extract", "start": "2026-12-01T18:16:41+00:00", "end": "2026-12-01T18:17:32+00:00", "seconds": 50.35, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1099596266"}
+{"stage": "hash", "start": "2026-12-01T18:17:33+00:00", "end": "2026-12-01T18:17:46+00:00", "seconds": 13.82, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1101268690", "bytes": 3840763265}
+{"stage": "hash", "start": "2026-12-01T18:17:42+00:00", "end": "2026-12-01T18:17:54+00:00", "seconds": 11.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1104297538", "bytes": 3130222946}
+{"stage": "extract", "start": "2026-12-01T18:17:17+00:00", "end": "2026-12-01T18:17:57+00:00", "seconds": 39.06, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1101263832"}
+{"stage": "hash", "start": "2026-12-01T18:18:08+00:00", "end": "2026-12-01T18:18:15+00:00", "seconds": 6.93, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1107172157", "bytes": 1945209211}
+{"stage": "extract", "start": "2026-12-01T18:17:46+00:00", "end": "2026-12-01T18:18:51+00:00", "seconds": 64.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1101268690"}
+{"stage": "extract", "start": "2026-12-01T18:18:15+00:00", "end": "2026-12-01T18:18:54+00:00", "seconds": 38.7, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1107172157"}
+{"stage": "hash", "start": "2026-12-01T18:18:46+00:00", "end": "2026-12-01T18:18:57+00:00", "seconds": 10.44, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1108334384", "bytes": 2261770567}
+{"stage": "hash", "start": "2026-12-01T18:19:04+00:00", "end": "2026-12-01T18:19:11+00:00", "seconds": 6.62, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1109680280", "bytes": 1658754098}
+{"stage": "hash", "start": "2026-12-01T18:19:02+00:00", "end": "2026-12-01T18:19:13+00:00", "seconds": 10.67, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1108335514", "bytes": 2662410549}
+{"stage": "extract", "start": "2026-12-01T18:19:11+00:00", "end": "2026-12-01T18:19:28+00:00", "seconds": 17.68, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1109680280"}
+{"stage": "extract", "start": "2026-12-01T18:18:57+00:00", "end": "2026-12-01T18:19:32+00:00", "seconds": 34.78, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1108334384"}
+{"stage": "hash", "start": "2026-12-01T18:19:40+00:00", "end": "2026-12-01T18:19:48+00:00", "seconds": 8.59, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1113957627", "bytes": 2532708012}
+{"stage": "extract", "start": "2026-12-01T18:19:13+00:00", "end": "2026-12-01T18:19:50+00:00", "seconds": 37.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1108335514"}
+{"stage": "extract", "start": "2026-12-01T18:19:48+00:00", "end": "2026-12-01T18:20:21+00:00", "seconds": 32.16, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1113957627"}
+{"stage": "hash", "start": "2026-12-01T18:20:31+00:00", "end": "2026-12-01T18:20:46+00:00", "seconds": 14.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1065449881", "bytes": 3803774188}
+{"stage": "hash", "start": "2026-12-01T18:20:31+00:00", "end": "2026-12-01T18:20:47+00:00", "seconds": 15.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1089296550", "bytes": 4075537740}
+{"stage": "hash", "start": "2026-12-01T18:20:31+00:00", "end": "2026-12-01T18:20:48+00:00", "seconds": 16.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1046166369", "bytes": 4354046401}
+{"stage": "hash", "start": "2026-12-01T18:22:16+00:00", "end": "2026-12-01T18:22:28+00:00", "seconds": 11.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1104297538", "bytes": 3130222946}
+{"stage": "extract", "start": "2026-12-01T18:20:48+00:00", "end": "2026-12-01T18:23:00+00:00", "seconds": 131.87, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1046166369"}
+{"stage": "hash", "start": "2026-12-01T18:22:50+00:00", "end": "2026-12-01T18:23:03+00:00", "seconds": 13.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1111013640", "bytes": 3284658213}
+{"stage": "extract", "start": "2026-12-01T18:22:28+00:00", "end": "2026-12-01T18:23:22+00:00", "seconds": 54.74, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1104297538"}
+{"stage": "hash", "start": "2026-12-01T18:23:12+00:00", "end": "2026-12-01T18:23:25+00:00", "seconds": 12.3, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1112302803", "bytes": 3106170071}
+{"stage": "hash", "start": "2026-12-01T18:23:34+00:00", "end": "2026-12-01T18:23:46+00:00", "seconds": 11.81, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1115086689", "bytes": 3343020899}
+{"stage": "extract", "start": "2026-12-01T18:23:03+00:00", "end": "2026-12-01T18:23:53+00:00", "seconds": 50.2, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1111013640"}
+{"stage": "extract", "start": "2026-12-01T18:23:25+00:00", "end": "2026-12-01T18:24:15+00:00", "seconds": 50.5, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1112302803"}
+{"stage": "hash", "start": "2026-12-01T18:24:06+00:00", "end": "2026-12-01T18:24:17+00:00", "seconds": 11.03, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1115356973", "bytes": 2663253492}
+{"stage": "hash", "start": "2026-12-01T18:24:27+00:00", "end": "2026-12-01T18:24:38+00:00", "seconds": 10.54, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1116941914", "bytes": 2685967289}
+{"stage": "extract", "start": "2026-12-01T18:23:46+00:00", "end": "2026-12-01T18:24:39+00:00", "seconds": 53.57, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1115086689"}
+{"stage": "extract", "start": "2026-12-01T18:24:17+00:00", "end": "2026-12-01T18:25:03+00:00", "seconds": 46.29, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1115356973"}
+{"stage": "hash", "start": "2026-12-01T18:24:51+00:00", "end": "2026-12-01T18:25:04+00:00", "seconds": 13.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1118324999", "bytes": 2959308273}
+{"stage": "extract", "start": "2026-12-01T18:24:38+00:00", "end": "2026-12-01T18:25:22+00:00", "seconds": 44.54, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1116941914"}
+{"stage": "hash", "start": "2026-12-01T18:25:16+00:00", "end": "2026-12-01T18:25:28+00:00", "seconds": 11.86, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1118327332", "bytes": 2664805271}
+{"stage": "hash", "start": "2026-12-01T18:25:36+00:00", "end": "2026-12-01T18:25:51+00:00", "seconds": 14.6, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1119946360", "bytes": 3654581779}
+{"stage": "extract", "start": "2026-12-01T18:25:04+00:00", "end": "2026-12-01T18:25:51+00:00", "seconds": 47.38, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1118324999"}
+{"stage": "extract", "start": "2026-12-01T18:25:28+00:00", "end": "2026-12-01T18:26:10+00:00", "seconds": 42.35, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1118327332"}
+{"stage": "hash", "start": "2026-12-01T18:26:03+00:00", "end": "2026-12-01T18:26:14+00:00", "seconds": 10.66, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1121406444", "bytes": 2475952184}
+{"stage": "hash", "start": "2026-12-01T18:26:23+00:00", "end": "2026-12-01T18:26:34+00:00", "seconds": 10.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1122903357", "bytes": 3083514123}
+{"stage": "extract", "start": "2026-12-01T18:25:51+00:00", "end": "2026-12-01T18:26:50+00:00", "seconds": 59.23, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1119946360"}
+{"stage": "extract", "start": "2026-12-01T18:26:14+00:00", "end": "2026-12-01T18:27:02+00:00", "seconds": 47.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1121406444"}
+{"stage": "hash", "start": "2026-12-01T18:27:02+00:00", "end": "2026-12-01T18:27:13+00:00", "seconds": 10.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1124507277", "bytes": 2648193422}
+{"stage": "extract", "start": "2026-12-01T18:26:34+00:00", "end": "2026-12-01T18:27:20+00:00", "seconds": 45.91, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1122903357"}
+{"stage": "hash", "start": "2026-12-01T18:27:13+00:00", "end": "2026-12-01T18:27:23+00:00", "seconds": 9.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1125713722", "bytes": 2740102827}
+{"stage": "hash", "start": "2026-12-01T18:27:31+00:00", "end": "2026-12-01T18:27:39+00:00", "seconds": 8.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1128520325", "bytes": 2451780388}
+{"stage": "extract", "start": "2026-12-01T18:27:13+00:00", "end": "2026-12-01T18:27:48+00:00", "seconds": 34.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1124507277"}
+{"stage": "extract", "start": "2026-12-01T18:27:23+00:00", "end": "2026-12-01T18:27:58+00:00", "seconds": 34.84, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1125713722"}
+{"stage": "hash", "start": "2026-12-01T18:27:59+00:00", "end": "2026-12-01T18:28:11+00:00", "seconds": 11.74, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1130113579", "bytes": 3217734841}
+{"stage": "extract", "start": "2026-12-01T18:27:39+00:00", "end": "2026-12-01T18:28:17+00:00", "seconds": 37.38, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1128520325"}
+{"stage": "hash", "start": "2026-12-01T18:28:08+00:00", "end": "2026-12-01T18:28:19+00:00", "seconds": 11.15, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1139846596", "bytes": 2690058323}
+{"stage": "extract", "start": "2026-12-01T18:28:11+00:00", "end": "2026-12-01T18:28:50+00:00", "seconds": 38.92, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1130113579"}
+{"stage": "extract", "start": "2026-12-01T18:28:19+00:00", "end": "2026-12-01T18:28:55+00:00", "seconds": 35.43, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1139846596"}
+{"stage": "download_extract", "start": "2026-12-01T17:42:15Z", "end": "2026-12-01T18:28:56Z", "seconds": 2801, "host": "thalamic-bursts-20261201", "status": "ok", "level": "pipeline"}
+{"stage": "hash", "start": "2026-12-01T18:58:48+00:00", "end": "2026-12-01T18:59:01+00:00", "seconds": 13.09, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1065449881", "bytes": 3803774188}
+{"stage": "extract", "start": "2026-12-01T18:59:01+00:00", "end": "2026-12-01T18:59:48+00:00", "seconds": 46.37, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1065449881"}
+{"stage": "hash", "start": "2026-12-01T18:59:58+00:00", "end": "2026-12-01T19:00:14+00:00", "seconds": 16.38, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1089296550", "bytes": 4075537740}
+{"stage": "extract", "start": "2026-12-01T19:00:14+00:00", "end": "2026-12-01T19:01:03+00:00", "seconds": 49.2, "host": "thalamic-bursts-20261201", "status": "ok", "session": "1089296550"}
+{"stage": "returnmap", "start": "2026-12-01T19:18:26+00:00", "end": "2026-12-01T19:18:34+00:00", "seconds": 7.92, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047969464}
+{"stage": "returnmap", "start": "2026-12-01T19:18:26+00:00", "end": "2026-12-01T19:18:35+00:00", "seconds": 8.86, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044597824}
+{"stage": "returnmap", "start": "2026-12-01T19:18:26+00:00", "end": "2026-12-01T19:18:36+00:00", "seconds": 9.49, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1046166369}
+{"stage": "returnmap", "start": "2026-12-01T19:18:26+00:00", "end": "2026-12-01T19:18:36+00:00", "seconds": 9.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044385384}
+{"stage": "returnmap", "start": "2026-12-01T19:18:26+00:00", "end": "2026-12-01T19:18:37+00:00", "seconds": 10.37, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1043752325}
+{"stage": "returnmap", "start": "2026-12-01T19:18:36+00:00", "end": "2026-12-01T19:18:41+00:00", "seconds": 5.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1051155866}
+{"stage": "returnmap", "start": "2026-12-01T19:18:37+00:00", "end": "2026-12-01T19:18:42+00:00", "seconds": 4.94, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052342277}
+{"stage": "returnmap", "start": "2026-12-01T19:18:34+00:00", "end": "2026-12-01T19:18:42+00:00", "seconds": 8.09, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047977240}
+{"stage": "returnmap", "start": "2026-12-01T19:18:35+00:00", "end": "2026-12-01T19:18:43+00:00", "seconds": 7.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1049273528}
+{"stage": "returnmap", "start": "2026-12-01T19:18:36+00:00", "end": "2026-12-01T19:18:45+00:00", "seconds": 9.49, "host": "thalamic-bursts-20261201", "status": "error", "session": 1052331749}
+{"stage": "returnmap", "start": "2026-12-01T19:19:51+00:00", "end": "2026-12-01T19:19:59+00:00", "seconds": 7.81, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047969464}
+{"stage": "returnmap", "start": "2026-12-01T19:19:51+00:00", "end": "2026-12-01T19:20:00+00:00", "seconds": 9.08, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044597824}
+{"stage": "returnmap", "start": "2026-12-01T19:19:51+00:00", "end": "2026-12-01T19:20:01+00:00", "seconds": 10.0, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044385384}
+{"stage": "returnmap", "start": "2026-12-01T19:19:51+00:00", "end": "2026-12-01T19:20:01+00:00", "seconds": 10.08, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1046166369}
+{"stage": "returnmap", "start": "2026-12-01T19:19:51+00:00", "end": "2026-12-01T19:20:01+00:00", "seconds": 10.21, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1043752325}
+{"stage": "returnmap", "start": "2026-12-01T19:20:01+00:00", "end": "2026-12-01T19:20:09+00:00", "seconds": 7.56, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052342277}
+{"stage": "returnmap", "start": "2026-12-01T19:20:01+00:00", "end": "2026-12-01T19:20:09+00:00", "seconds": 8.25, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1051155866}
+{"stage": "returnmap", "start": "2026-12-01T19:19:59+00:00", "end": "2026-12-01T19:20:11+00:00", "seconds": 11.74, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047977240}
+{"stage": "returnmap", "start": "2026-12-01T19:20:00+00:00", "end": "2026-12-01T19:20:11+00:00", "seconds": 10.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1049273528}
+{"stage": "returnmap", "start": "2026-12-01T19:20:01+00:00", "end": "2026-12-01T19:20:15+00:00", "seconds": 13.52, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052331749}
+{"stage": "returnmap", "start": "2026-12-01T19:20:11+00:00", "end": "2026-12-01T19:20:20+00:00", "seconds": 9.87, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055221968}
+{"stage": "returnmap", "start": "2026-12-01T19:20:09+00:00", "end": "2026-12-01T19:20:21+00:00", "seconds": 12.19, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053709239}
+{"stage": "returnmap", "start": "2026-12-01T19:20:11+00:00", "end": "2026-12-01T19:20:22+00:00", "seconds": 10.69, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055240613}
+{"stage": "returnmap", "start": "2026-12-01T19:20:09+00:00", "end": "2026-12-01T19:20:22+00:00", "seconds": 12.61, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053718935}
+{"stage": "returnmap", "start": "2026-12-01T19:20:15+00:00", "end": "2026-12-01T19:20:23+00:00", "seconds": 8.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1059908979}
+{"stage": "returnmap", "start": "2026-12-01T19:20:20+00:00", "end": "2026-12-01T19:20:28+00:00", "seconds": 7.7, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1061238668}
+{"stage": "returnmap", "start": "2026-12-01T19:20:22+00:00", "end": "2026-12-01T19:20:31+00:00", "seconds": 9.32, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064400234}
+{"stage": "returnmap", "start": "2026-12-01T19:20:22+00:00", "end": "2026-12-01T19:20:35+00:00", "seconds": 13.78, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755779}
+{"stage": "returnmap", "start": "2026-12-01T19:20:21+00:00", "end": "2026-12-01T19:20:36+00:00", "seconds": 14.66, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755416}
+{"stage": "returnmap", "start": "2026-12-01T19:20:23+00:00", "end": "2026-12-01T19:20:40+00:00", "seconds": 16.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064639378}
+{"stage": "returnmap", "start": "2026-12-01T19:20:36+00:00", "end": "2026-12-01T19:20:40+00:00", "seconds": 4.48, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067790400}
+{"stage": "returnmap", "start": "2026-12-01T19:20:28+00:00", "end": "2026-12-01T19:20:42+00:00", "seconds": 14.04, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065437523}
+{"stage": "returnmap", "start": "2026-12-01T19:20:31+00:00", "end": "2026-12-01T19:20:43+00:00", "seconds": 11.34, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065449881}
+{"stage": "returnmap", "start": "2026-12-01T19:20:35+00:00", "end": "2026-12-01T19:20:46+00:00", "seconds": 10.88, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067781390}
+{"stage": "returnmap", "start": "2026-12-01T19:20:40+00:00", "end": "2026-12-01T19:20:47+00:00", "seconds": 6.94, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1069192277}
+{"stage": "returnmap", "start": "2026-12-01T19:20:42+00:00", "end": "2026-12-01T19:20:48+00:00", "seconds": 6.18, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1071300149}
+{"stage": "returnmap", "start": "2026-12-01T19:20:40+00:00", "end": "2026-12-01T19:20:52+00:00", "seconds": 11.42, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1070961372}
+{"stage": "returnmap", "start": "2026-12-01T19:20:43+00:00", "end": "2026-12-01T19:20:55+00:00", "seconds": 12.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072341440}
+{"stage": "returnmap", "start": "2026-12-01T19:20:46+00:00", "end": "2026-12-01T19:20:55+00:00", "seconds": 8.86, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072572100}
+{"stage": "returnmap", "start": "2026-12-01T19:20:52+00:00", "end": "2026-12-01T19:20:58+00:00", "seconds": 6.16, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077712208}
+{"stage": "returnmap", "start": "2026-12-01T19:20:47+00:00", "end": "2026-12-01T19:20:59+00:00", "seconds": 12.48, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1076487758}
+{"stage": "returnmap", "start": "2026-12-01T19:20:48+00:00", "end": "2026-12-01T19:21:00+00:00", "seconds": 11.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077711823}
+{"stage": "returnmap", "start": "2026-12-01T19:20:58+00:00", "end": "2026-12-01T19:21:05+00:00", "seconds": 6.97, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081079981}
+{"stage": "returnmap", "start": "2026-12-01T19:20:55+00:00", "end": "2026-12-01T19:21:05+00:00", "seconds": 10.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079018622}
+{"stage": "returnmap", "start": "2026-12-01T19:20:55+00:00", "end": "2026-12-01T19:21:06+00:00", "seconds": 10.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079275221}
+{"stage": "returnmap", "start": "2026-12-01T19:21:05+00:00", "end": "2026-12-01T19:21:10+00:00", "seconds": 4.67, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086200042}
+{"stage": "returnmap", "start": "2026-12-01T19:21:00+00:00", "end": "2026-12-01T19:21:10+00:00", "seconds": 9.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084427055}
+{"stage": "returnmap", "start": "2026-12-01T19:21:05+00:00", "end": "2026-12-01T19:21:13+00:00", "seconds": 8.47, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084939136}
+{"stage": "returnmap", "start": "2026-12-01T19:21:06+00:00", "end": "2026-12-01T19:21:14+00:00", "seconds": 7.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086433081}
+{"stage": "returnmap", "start": "2026-12-01T19:20:59+00:00", "end": "2026-12-01T19:21:14+00:00", "seconds": 15.03, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081090969}
+{"stage": "returnmap", "start": "2026-12-01T19:21:10+00:00", "end": "2026-12-01T19:21:15+00:00", "seconds": 5.21, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087720624}
+{"stage": "returnmap", "start": "2026-12-01T19:21:10+00:00", "end": "2026-12-01T19:21:18+00:00", "seconds": 8.23, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087993643}
+{"stage": "returnmap", "start": "2026-12-01T19:21:13+00:00", "end": "2026-12-01T19:21:21+00:00", "seconds": 8.09, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1089296550}
+{"stage": "returnmap", "start": "2026-12-01T19:21:14+00:00", "end": "2026-12-01T19:21:23+00:00", "seconds": 9.27, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1090800639}
+{"stage": "returnmap", "start": "2026-12-01T19:21:18+00:00", "end": "2026-12-01T19:21:24+00:00", "seconds": 5.94, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093638203}
+{"stage": "returnmap", "start": "2026-12-01T19:21:14+00:00", "end": "2026-12-01T19:21:24+00:00", "seconds": 9.73, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1091039376}
+{"stage": "returnmap", "start": "2026-12-01T19:21:21+00:00", "end": "2026-12-01T19:21:30+00:00", "seconds": 8.45, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093864136}
+{"stage": "returnmap", "start": "2026-12-01T19:21:23+00:00", "end": "2026-12-01T19:21:30+00:00", "seconds": 7.33, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1095138995}
+{"stage": "returnmap", "start": "2026-12-01T19:21:15+00:00", "end": "2026-12-01T19:21:31+00:00", "seconds": 16.6, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1092283837}
+{"stage": "returnmap", "start": "2026-12-01T19:21:30+00:00", "end": "2026-12-01T19:21:36+00:00", "seconds": 6.08, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1099596266}
+{"stage": "returnmap", "start": "2026-12-01T19:21:24+00:00", "end": "2026-12-01T19:21:37+00:00", "seconds": 12.54, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1098119201}
+{"stage": "returnmap", "start": "2026-12-01T19:21:30+00:00", "end": "2026-12-01T19:21:41+00:00", "seconds": 10.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101263832}
+{"stage": "returnmap", "start": "2026-12-01T19:21:24+00:00", "end": "2026-12-01T19:21:42+00:00", "seconds": 18.44, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1096620314}
+{"stage": "returnmap", "start": "2026-12-01T19:21:37+00:00", "end": "2026-12-01T19:21:43+00:00", "seconds": 6.66, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1107172157}
+{"stage": "returnmap", "start": "2026-12-01T19:21:31+00:00", "end": "2026-12-01T19:21:44+00:00", "seconds": 12.04, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101268690}
+{"stage": "returnmap", "start": "2026-12-01T19:21:36+00:00", "end": "2026-12-01T19:21:47+00:00", "seconds": 11.26, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1104297538}
+{"stage": "returnmap", "start": "2026-12-01T19:21:41+00:00", "end": "2026-12-01T19:21:47+00:00", "seconds": 6.47, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108334384}
+{"stage": "returnmap", "start": "2026-12-01T19:21:43+00:00", "end": "2026-12-01T19:21:49+00:00", "seconds": 5.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1109680280}
+{"stage": "returnmap", "start": "2026-12-01T19:21:42+00:00", "end": "2026-12-01T19:21:51+00:00", "seconds": 8.71, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108335514}
+{"stage": "returnmap", "start": "2026-12-01T19:21:44+00:00", "end": "2026-12-01T19:21:52+00:00", "seconds": 8.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1111013640}
+{"stage": "returnmap", "start": "2026-12-01T19:21:47+00:00", "end": "2026-12-01T19:21:56+00:00", "seconds": 8.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1112302803}
+{"stage": "returnmap", "start": "2026-12-01T19:21:47+00:00", "end": "2026-12-01T19:21:57+00:00", "seconds": 9.04, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1113957627}
+{"stage": "returnmap", "start": "2026-12-01T19:21:52+00:00", "end": "2026-12-01T19:21:57+00:00", "seconds": 4.25, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1116941914}
+{"stage": "returnmap", "start": "2026-12-01T19:21:49+00:00", "end": "2026-12-01T19:21:57+00:00", "seconds": 7.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115086689}
+{"stage": "returnmap", "start": "2026-12-01T19:21:56+00:00", "end": "2026-12-01T19:22:03+00:00", "seconds": 6.95, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118324999}
+{"stage": "returnmap", "start": "2026-12-01T19:21:57+00:00", "end": "2026-12-01T19:22:04+00:00", "seconds": 7.47, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118327332}
+{"stage": "returnmap", "start": "2026-12-01T19:21:51+00:00", "end": "2026-12-01T19:22:05+00:00", "seconds": 13.53, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115356973}
+{"stage": "returnmap", "start": "2026-12-01T19:21:57+00:00", "end": "2026-12-01T19:22:06+00:00", "seconds": 8.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1121406444}
+{"stage": "returnmap", "start": "2026-12-01T19:22:05+00:00", "end": "2026-12-01T19:22:09+00:00", "seconds": 4.6, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1125713722}
+{"stage": "returnmap", "start": "2026-12-01T19:22:04+00:00", "end": "2026-12-01T19:22:11+00:00", "seconds": 6.85, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1124507277}
+{"stage": "returnmap", "start": "2026-12-01T19:22:06+00:00", "end": "2026-12-01T19:22:12+00:00", "seconds": 5.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1128520325}
+{"stage": "returnmap", "start": "2026-12-01T19:22:03+00:00", "end": "2026-12-01T19:22:12+00:00", "seconds": 9.18, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1122903357}
+{"stage": "returnmap", "start": "2026-12-01T19:21:57+00:00", "end": "2026-12-01T19:22:13+00:00", "seconds": 15.79, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1119946360}
+{"stage": "returnmap", "start": "2026-12-01T19:22:11+00:00", "end": "2026-12-01T19:22:17+00:00", "seconds": 5.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1139846596}
+{"stage": "returnmap", "start": "2026-12-01T19:22:09+00:00", "end": "2026-12-01T19:22:18+00:00", "seconds": 8.55, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1130113579}
+{"stage": "thresholds", "start": "2026-12-01T19:22:18+00:00", "end": "2026-12-01T19:22:19+00:00", "seconds": 1.34, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "events", "start": "2026-12-01T19:22:19+00:00", "end": "2026-12-01T19:22:33+00:00", "seconds": 13.81, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1046166369}
+{"stage": "events", "start": "2026-12-01T19:22:19+00:00", "end": "2026-12-01T19:22:34+00:00", "seconds": 14.53, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047969464}
+{"stage": "events", "start": "2026-12-01T19:22:19+00:00", "end": "2026-12-01T19:22:34+00:00", "seconds": 14.82, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044597824}
+{"stage": "events", "start": "2026-12-01T19:22:19+00:00", "end": "2026-12-01T19:22:37+00:00", "seconds": 17.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044385384}
+{"stage": "events", "start": "2026-12-01T19:22:19+00:00", "end": "2026-12-01T19:22:38+00:00", "seconds": 18.88, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1043752325}
+{"stage": "events", "start": "2026-12-01T19:22:38+00:00", "end": "2026-12-01T19:22:48+00:00", "seconds": 9.59, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052342277}
+{"stage": "events", "start": "2026-12-01T19:22:34+00:00", "end": "2026-12-01T19:22:48+00:00", "seconds": 14.2, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1049273528}
+{"stage": "events", "start": "2026-12-01T19:22:34+00:00", "end": "2026-12-01T19:22:50+00:00", "seconds": 15.64, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1051155866}
+{"stage": "events", "start": "2026-12-01T19:22:33+00:00", "end": "2026-12-01T19:22:56+00:00", "seconds": 22.61, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047977240}
+{"stage": "events", "start": "2026-12-01T19:22:37+00:00", "end": "2026-12-01T19:23:06+00:00", "seconds": 28.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052331749}
+{"stage": "events", "start": "2026-12-01T19:22:50+00:00", "end": "2026-12-01T19:23:09+00:00", "seconds": 19.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055221968}
+{"stage": "events", "start": "2026-12-01T19:22:56+00:00", "end": "2026-12-01T19:23:10+00:00", "seconds": 13.91, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055240613}
+{"stage": "events", "start": "2026-12-01T19:22:48+00:00", "end": "2026-12-01T19:23:12+00:00", "seconds": 24.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053709239}
+{"stage": "events", "start": "2026-12-01T19:22:48+00:00", "end": "2026-12-01T19:23:12+00:00", "seconds": 23.94, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053718935}
+{"stage": "events", "start": "2026-12-01T19:23:09+00:00", "end": "2026-12-01T19:23:19+00:00", "seconds": 10.41, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1061238668}
+{"stage": "events", "start": "2026-12-01T19:23:06+00:00", "end": "2026-12-01T19:23:21+00:00", "seconds": 14.55, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1059908979}
+{"stage": "events", "start": "2026-12-01T19:23:12+00:00", "end": "2026-12-01T19:23:28+00:00", "seconds": 16.44, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064400234}
+{"stage": "events", "start": "2026-12-01T19:23:10+00:00", "end": "2026-12-01T19:23:34+00:00", "seconds": 24.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755416}
+{"stage": "events", "start": "2026-12-01T19:23:12+00:00", "end": "2026-12-01T19:23:38+00:00", "seconds": 26.37, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755779}
+{"stage": "events", "start": "2026-12-01T19:23:38+00:00", "end": "2026-12-01T19:23:49+00:00", "seconds": 11.06, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067790400}
+{"stage": "events", "start": "2026-12-01T19:23:21+00:00", "end": "2026-12-01T19:23:50+00:00", "seconds": 29.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065437523}
+{"stage": "events", "start": "2026-12-01T19:23:19+00:00", "end": "2026-12-01T19:23:52+00:00", "seconds": 33.18, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064639378}
+{"stage": "events", "start": "2026-12-01T19:23:28+00:00", "end": "2026-12-01T19:23:53+00:00", "seconds": 24.59, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065449881}
+{"stage": "events", "start": "2026-12-01T19:23:34+00:00", "end": "2026-12-01T19:23:55+00:00", "seconds": 20.73, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067781390}
+{"stage": "events", "start": "2026-12-01T19:23:52+00:00", "end": "2026-12-01T19:24:02+00:00", "seconds": 9.91, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1071300149}
+{"stage": "events", "start": "2026-12-01T19:23:49+00:00", "end": "2026-12-01T19:24:04+00:00", "seconds": 15.05, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1069192277}
+{"stage": "events", "start": "2026-12-01T19:23:50+00:00", "end": "2026-12-01T19:24:10+00:00", "seconds": 20.0, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1070961372}
+{"stage": "events", "start": "2026-12-01T19:23:55+00:00", "end": "2026-12-01T19:24:17+00:00", "seconds": 21.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072572100}
+{"stage": "events", "start": "2026-12-01T19:24:10+00:00", "end": "2026-12-01T19:24:20+00:00", "seconds": 9.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077712208}
+{"stage": "events", "start": "2026-12-01T19:23:53+00:00", "end": "2026-12-01T19:24:24+00:00", "seconds": 30.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072341440}
+{"stage": "events", "start": "2026-12-01T19:24:04+00:00", "end": "2026-12-01T19:24:24+00:00", "seconds": 20.2, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077711823}
+{"stage": "events", "start": "2026-12-01T19:24:24+00:00", "end": "2026-12-01T19:24:33+00:00", "seconds": 9.26, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081079981}
+{"stage": "events", "start": "2026-12-01T19:24:02+00:00", "end": "2026-12-01T19:24:35+00:00", "seconds": 32.64, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1076487758}
+{"stage": "events", "start": "2026-12-01T19:24:17+00:00", "end": "2026-12-01T19:24:41+00:00", "seconds": 24.39, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079018622}
+{"stage": "events", "start": "2026-12-01T19:24:20+00:00", "end": "2026-12-01T19:24:44+00:00", "seconds": 24.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079275221}
+{"stage": "events", "start": "2026-12-01T19:24:24+00:00", "end": "2026-12-01T19:24:48+00:00", "seconds": 23.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081090969}
+{"stage": "events", "start": "2026-12-01T19:24:41+00:00", "end": "2026-12-01T19:24:48+00:00", "seconds": 7.35, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086200042}
+{"stage": "events", "start": "2026-12-01T19:24:33+00:00", "end": "2026-12-01T19:24:51+00:00", "seconds": 17.42, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084427055}
+{"stage": "events", "start": "2026-12-01T19:24:35+00:00", "end": "2026-12-01T19:24:54+00:00", "seconds": 18.63, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084939136}
+{"stage": "events", "start": "2026-12-01T19:24:44+00:00", "end": "2026-12-01T19:24:57+00:00", "seconds": 12.6, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086433081}
+{"stage": "events", "start": "2026-12-01T19:24:48+00:00", "end": "2026-12-01T19:24:57+00:00", "seconds": 9.3, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087720624}
+{"stage": "events", "start": "2026-12-01T19:24:51+00:00", "end": "2026-12-01T19:25:03+00:00", "seconds": 12.61, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1089296550}
+{"stage": "events", "start": "2026-12-01T19:24:48+00:00", "end": "2026-12-01T19:25:04+00:00", "seconds": 15.63, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087993643}
+{"stage": "events", "start": "2026-12-01T19:25:03+00:00", "end": "2026-12-01T19:25:15+00:00", "seconds": 11.26, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093638203}
+{"stage": "events", "start": "2026-12-01T19:24:54+00:00", "end": "2026-12-01T19:25:18+00:00", "seconds": 24.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1090800639}
+{"stage": "events", "start": "2026-12-01T19:25:04+00:00", "end": "2026-12-01T19:25:22+00:00", "seconds": 17.5, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093864136}
+{"stage": "events", "start": "2026-12-01T19:24:57+00:00", "end": "2026-12-01T19:25:22+00:00", "seconds": 24.88, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1091039376}
+{"stage": "events", "start": "2026-12-01T19:25:15+00:00", "end": "2026-12-01T19:25:31+00:00", "seconds": 16.36, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1095138995}
+{"stage": "events", "start": "2026-12-01T19:26:58+00:00", "end": "2026-12-01T19:27:24+00:00", "seconds": 26.02, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1098119201}
+{"stage": "events", "start": "2026-12-01T19:26:58+00:00", "end": "2026-12-01T19:27:33+00:00", "seconds": 34.97, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1092283837}
+{"stage": "events", "start": "2026-12-01T19:26:58+00:00", "end": "2026-12-01T19:27:36+00:00", "seconds": 37.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1096620314}
+{"stage": "events", "start": "2026-12-01T19:27:24+00:00", "end": "2026-12-01T19:27:40+00:00", "seconds": 16.15, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1099596266}
+{"stage": "events", "start": "2026-12-01T19:27:33+00:00", "end": "2026-12-01T19:27:59+00:00", "seconds": 26.02, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101263832}
+{"stage": "events", "start": "2026-12-01T19:27:40+00:00", "end": "2026-12-01T19:27:59+00:00", "seconds": 18.94, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1104297538}
+{"stage": "events", "start": "2026-12-01T19:27:36+00:00", "end": "2026-12-01T19:27:59+00:00", "seconds": 23.39, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101268690}
+{"stage": "events", "start": "2026-12-01T19:27:59+00:00", "end": "2026-12-01T19:28:14+00:00", "seconds": 14.33, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108334384}
+{"stage": "events", "start": "2026-12-01T19:27:59+00:00", "end": "2026-12-01T19:28:15+00:00", "seconds": 15.82, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108335514}
+{"stage": "events", "start": "2026-12-01T19:27:59+00:00", "end": "2026-12-01T19:28:16+00:00", "seconds": 16.7, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1107172157}
+{"stage": "events", "start": "2026-12-01T19:28:14+00:00", "end": "2026-12-01T19:28:23+00:00", "seconds": 9.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1109680280}
+{"stage": "events", "start": "2026-12-01T19:28:16+00:00", "end": "2026-12-01T19:28:32+00:00", "seconds": 16.5, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1112302803}
+{"stage": "events", "start": "2026-12-01T19:28:15+00:00", "end": "2026-12-01T19:28:33+00:00", "seconds": 17.86, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1111013640}
+{"stage": "events", "start": "2026-12-01T19:28:23+00:00", "end": "2026-12-01T19:28:39+00:00", "seconds": 15.8, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1113957627}
+{"stage": "events", "start": "2026-12-01T19:28:39+00:00", "end": "2026-12-01T19:28:45+00:00", "seconds": 5.51, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1116941914}
+{"stage": "events", "start": "2026-12-01T19:28:32+00:00", "end": "2026-12-01T19:28:45+00:00", "seconds": 12.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115086689}
+{"stage": "events", "start": "2026-12-01T19:28:45+00:00", "end": "2026-12-01T19:28:55+00:00", "seconds": 10.41, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118324999}
+{"stage": "events", "start": "2026-12-01T19:28:33+00:00", "end": "2026-12-01T19:28:57+00:00", "seconds": 23.86, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115356973}
+{"stage": "events", "start": "2026-12-01T19:28:45+00:00", "end": "2026-12-01T19:28:58+00:00", "seconds": 12.48, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118327332}
+{"stage": "events", "start": "2026-12-01T19:28:57+00:00", "end": "2026-12-01T19:29:08+00:00", "seconds": 11.5, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1121406444}
+{"stage": "events", "start": "2026-12-01T19:28:58+00:00", "end": "2026-12-01T19:29:12+00:00", "seconds": 14.16, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1122903357}
+{"stage": "events", "start": "2026-12-01T19:29:08+00:00", "end": "2026-12-01T19:29:20+00:00", "seconds": 11.11, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1124507277}
+{"stage": "events", "start": "2026-12-01T19:29:12+00:00", "end": "2026-12-01T19:29:20+00:00", "seconds": 8.2, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1125713722}
+{"stage": "events", "start": "2026-12-01T19:28:55+00:00", "end": "2026-12-01T19:29:22+00:00", "seconds": 26.64, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1119946360}
+{"stage": "events", "start": "2026-12-01T19:29:20+00:00", "end": "2026-12-01T19:29:30+00:00", "seconds": 10.73, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1128520325}
+{"stage": "events", "start": "2026-12-01T19:29:22+00:00", "end": "2026-12-01T19:29:34+00:00", "seconds": 12.47, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1139846596}
+{"stage": "events", "start": "2026-12-01T19:29:20+00:00", "end": "2026-12-01T19:29:35+00:00", "seconds": 14.86, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1130113579}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:30+00:00", "end": "2026-12-01T19:30:36+00:00", "seconds": 5.71, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1051155866}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:30+00:00", "end": "2026-12-01T19:30:37+00:00", "seconds": 6.52, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1059908979}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:30+00:00", "end": "2026-12-01T19:30:39+00:00", "seconds": 8.89, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1043752325}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:37+00:00", "end": "2026-12-01T19:30:43+00:00", "seconds": 6.32, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1061238668}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:36+00:00", "end": "2026-12-01T19:30:45+00:00", "seconds": 8.57, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052331749}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:39+00:00", "end": "2026-12-01T19:30:48+00:00", "seconds": 8.51, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044385384}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:45+00:00", "end": "2026-12-01T19:30:50+00:00", "seconds": 5.17, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052342277}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:48+00:00", "end": "2026-12-01T19:30:55+00:00", "seconds": 6.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044597824}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:43+00:00", "end": "2026-12-01T19:30:55+00:00", "seconds": 11.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755416}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:50+00:00", "end": "2026-12-01T19:30:59+00:00", "seconds": 9.09, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053709239}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:55+00:00", "end": "2026-12-01T19:31:03+00:00", "seconds": 8.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1046166369}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:55+00:00", "end": "2026-12-01T19:31:07+00:00", "seconds": 11.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755779}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:30:59+00:00", "end": "2026-12-01T19:31:10+00:00", "seconds": 11.39, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053718935}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:03+00:00", "end": "2026-12-01T19:31:12+00:00", "seconds": 8.11, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047969464}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:07+00:00", "end": "2026-12-01T19:31:14+00:00", "seconds": 7.86, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064400234}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:10+00:00", "end": "2026-12-01T19:31:17+00:00", "seconds": 7.0, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055221968}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:12+00:00", "end": "2026-12-01T19:31:19+00:00", "seconds": 7.81, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047977240}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:17+00:00", "end": "2026-12-01T19:31:25+00:00", "seconds": 7.22, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055240613}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:19+00:00", "end": "2026-12-01T19:31:26+00:00", "seconds": 6.52, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1049273528}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:14+00:00", "end": "2026-12-01T19:31:26+00:00", "seconds": 11.93, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064639378}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:26+00:00", "end": "2026-12-01T19:31:33+00:00", "seconds": 6.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072572100}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:25+00:00", "end": "2026-12-01T19:31:33+00:00", "seconds": 8.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065449881}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:26+00:00", "end": "2026-12-01T19:31:36+00:00", "seconds": 9.98, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065437523}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:33+00:00", "end": "2026-12-01T19:31:40+00:00", "seconds": 7.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067781390}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:33+00:00", "end": "2026-12-01T19:31:42+00:00", "seconds": 9.18, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1076487758}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:40+00:00", "end": "2026-12-01T19:31:44+00:00", "seconds": 3.24, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067790400}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:36+00:00", "end": "2026-12-01T19:31:46+00:00", "seconds": 9.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081090969}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:44+00:00", "end": "2026-12-01T19:31:49+00:00", "seconds": 5.19, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1069192277}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:42+00:00", "end": "2026-12-01T19:31:50+00:00", "seconds": 8.0, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077711823}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:46+00:00", "end": "2026-12-01T19:31:52+00:00", "seconds": 5.91, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084427055}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:50+00:00", "end": "2026-12-01T19:31:54+00:00", "seconds": 4.42, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077712208}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:49+00:00", "end": "2026-12-01T19:31:56+00:00", "seconds": 7.53, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1070961372}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:52+00:00", "end": "2026-12-01T19:31:58+00:00", "seconds": 6.1, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084939136}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:56+00:00", "end": "2026-12-01T19:32:01+00:00", "seconds": 4.25, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1071300149}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:58+00:00", "end": "2026-12-01T19:32:02+00:00", "seconds": 3.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086200042}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:31:54+00:00", "end": "2026-12-01T19:32:02+00:00", "seconds": 7.36, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079018622}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:02+00:00", "end": "2026-12-01T19:32:08+00:00", "seconds": 6.55, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086433081}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:02+00:00", "end": "2026-12-01T19:32:10+00:00", "seconds": 8.42, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079275221}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:01+00:00", "end": "2026-12-01T19:32:11+00:00", "seconds": 10.05, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072341440}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:08+00:00", "end": "2026-12-01T19:32:12+00:00", "seconds": 4.15, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087720624}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:10+00:00", "end": "2026-12-01T19:32:15+00:00", "seconds": 4.53, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081079981}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:11+00:00", "end": "2026-12-01T19:32:17+00:00", "seconds": 6.11, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1089296550}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:12+00:00", "end": "2026-12-01T19:32:18+00:00", "seconds": 5.84, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087993643}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:18+00:00", "end": "2026-12-01T19:32:24+00:00", "seconds": 5.8, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108334384}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:17+00:00", "end": "2026-12-01T19:32:24+00:00", "seconds": 7.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1090800639}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:15+00:00", "end": "2026-12-01T19:32:29+00:00", "seconds": 13.93, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1096620314}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:24+00:00", "end": "2026-12-01T19:32:31+00:00", "seconds": 6.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108335514}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:24+00:00", "end": "2026-12-01T19:32:32+00:00", "seconds": 7.15, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1091039376}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:31+00:00", "end": "2026-12-01T19:32:35+00:00", "seconds": 4.29, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1109680280}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:29+00:00", "end": "2026-12-01T19:32:38+00:00", "seconds": 8.97, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1098119201}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:35+00:00", "end": "2026-12-01T19:32:42+00:00", "seconds": 7.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1111013640}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:38+00:00", "end": "2026-12-01T19:32:43+00:00", "seconds": 5.54, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1099596266}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:32+00:00", "end": "2026-12-01T19:32:43+00:00", "seconds": 11.68, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1092283837}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:43+00:00", "end": "2026-12-01T19:32:48+00:00", "seconds": 4.68, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093638203}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:42+00:00", "end": "2026-12-01T19:32:49+00:00", "seconds": 6.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1112302803}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:43+00:00", "end": "2026-12-01T19:32:52+00:00", "seconds": 8.6, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101263832}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:48+00:00", "end": "2026-12-01T19:32:55+00:00", "seconds": 6.84, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093864136}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:49+00:00", "end": "2026-12-01T19:32:56+00:00", "seconds": 7.26, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1113957627}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:55+00:00", "end": "2026-12-01T19:33:03+00:00", "seconds": 8.23, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1095138995}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:52+00:00", "end": "2026-12-01T19:33:03+00:00", "seconds": 11.48, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101268690}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:32:56+00:00", "end": "2026-12-01T19:33:05+00:00", "seconds": 8.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115086689}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:05+00:00", "end": "2026-12-01T19:33:12+00:00", "seconds": 6.74, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1124507277}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:03+00:00", "end": "2026-12-01T19:33:14+00:00", "seconds": 10.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1104297538}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:03+00:00", "end": "2026-12-01T19:33:15+00:00", "seconds": 11.76, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115356973}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:12+00:00", "end": "2026-12-01T19:33:16+00:00", "seconds": 4.33, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1125713722}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:15+00:00", "end": "2026-12-01T19:33:19+00:00", "seconds": 3.96, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1116941914}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:14+00:00", "end": "2026-12-01T19:33:20+00:00", "seconds": 5.66, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1107172157}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:16+00:00", "end": "2026-12-01T19:33:21+00:00", "seconds": 5.11, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1128520325}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:19+00:00", "end": "2026-12-01T19:33:24+00:00", "seconds": 5.58, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118324999}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:21+00:00", "end": "2026-12-01T19:33:29+00:00", "seconds": 7.75, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1130113579}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:24+00:00", "end": "2026-12-01T19:33:30+00:00", "seconds": 5.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118327332}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:29+00:00", "end": "2026-12-01T19:33:35+00:00", "seconds": 6.63, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1139846596}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:30+00:00", "end": "2026-12-01T19:33:42+00:00", "seconds": 11.97, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1119946360}
+{"stage": "cluster_sample", "start": "2026-12-01T19:32:49+00:00", "end": "2026-12-01T19:33:42+00:00", "seconds": 53.78, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:42+00:00", "end": "2026-12-01T19:33:47+00:00", "seconds": 5.15, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1121406444}
+{"stage": "detect_checks_session", "start": "2026-12-01T19:33:47+00:00", "end": "2026-12-01T19:33:53+00:00", "seconds": 5.74, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1122903357}
+{"stage": "detect_checks", "start": "2026-12-01T19:30:14+00:00", "end": "2026-12-01T19:33:54+00:00", "seconds": 220.11, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_kmeans", "start": "2026-12-01T19:48:17+00:00", "end": "2026-12-01T19:52:19+00:00", "seconds": 242.23, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_gmm", "start": "2026-12-01T19:52:19+00:00", "end": "2026-12-01T19:58:14+00:00", "seconds": 355.35, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "synthetic", "start": "2026-12-01T20:02:23+00:00", "end": "2026-12-01T20:11:07+00:00", "seconds": 524.51, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "synthetic", "start": "2026-12-01T20:11:56+00:00", "end": "2026-12-01T20:20:51+00:00", "seconds": 535.54, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_leiden", "start": "2026-12-01T19:58:14+00:00", "end": "2026-12-01T20:56:18+00:00", "seconds": 3484.07, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_hdbscan", "start": "2026-12-01T20:56:18+00:00", "end": "2026-12-01T21:01:51+00:00", "seconds": 332.75, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_autoencoder", "start": "2026-12-01T21:01:51+00:00", "end": "2026-12-01T21:05:15+00:00", "seconds": 203.32, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_fit", "start": "2026-12-01T19:48:15+00:00", "end": "2026-12-01T21:05:15+00:00", "seconds": 4620.01, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:05:49+00:00", "end": "2026-12-01T21:06:04+00:00", "seconds": 14.65, "host": "thalamic-bursts-20261201", "status": "ok", "method": "kmeans", "split": 0}
+{"stage": "cluster_consensus", "start": "2026-12-01T21:05:34+00:00", "end": "2026-12-01T21:06:21+00:00", "seconds": 47.52, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:06:04+00:00", "end": "2026-12-01T21:06:24+00:00", "seconds": 19.78, "host": "thalamic-bursts-20261201", "status": "ok", "method": "gmm", "split": 0}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:06:24+00:00", "end": "2026-12-01T21:08:25+00:00", "seconds": 121.55, "host": "thalamic-bursts-20261201", "status": "ok", "method": "leiden", "split": 0}
+{"stage": "cluster_consensus", "start": "2026-12-01T21:07:46+00:00", "end": "2026-12-01T21:08:34+00:00", "seconds": 47.55, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:08:25+00:00", "end": "2026-12-01T21:09:19+00:00", "seconds": 53.48, "host": "thalamic-bursts-20261201", "status": "ok", "method": "hdbscan", "split": 0}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:09:19+00:00", "end": "2026-12-01T21:10:25+00:00", "seconds": 65.66, "host": "thalamic-bursts-20261201", "status": "ok", "method": "ae", "split": 0}
+{"stage": "label_session", "start": "2026-12-01T21:09:00+00:00", "end": "2026-12-01T21:10:29+00:00", "seconds": 89.72, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044597824}
+{"stage": "label_session", "start": "2026-12-01T21:09:00+00:00", "end": "2026-12-01T21:10:37+00:00", "seconds": 97.09, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1044385384}
+{"stage": "synthetic_real_types", "start": "2026-12-01T21:10:34+00:00", "end": "2026-12-01T21:10:39+00:00", "seconds": 4.98, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:10:25+00:00", "end": "2026-12-01T21:10:44+00:00", "seconds": 18.85, "host": "thalamic-bursts-20261201", "status": "ok", "method": "kmeans", "split": 1}
+{"stage": "label_session", "start": "2026-12-01T21:09:00+00:00", "end": "2026-12-01T21:11:00+00:00", "seconds": 120.2, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1043752325}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:10:44+00:00", "end": "2026-12-01T21:11:12+00:00", "seconds": 28.29, "host": "thalamic-bursts-20261201", "status": "ok", "method": "gmm", "split": 1}
+{"stage": "label_session", "start": "2026-12-01T21:10:29+00:00", "end": "2026-12-01T21:11:38+00:00", "seconds": 68.14, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1046166369}
+{"stage": "label_session", "start": "2026-12-01T21:10:37+00:00", "end": "2026-12-01T21:11:47+00:00", "seconds": 69.72, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047969464}
+{"stage": "label_session", "start": "2026-12-01T21:11:38+00:00", "end": "2026-12-01T21:12:56+00:00", "seconds": 77.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1049273528}
+{"stage": "label_session", "start": "2026-12-01T21:11:47+00:00", "end": "2026-12-01T21:13:08+00:00", "seconds": 81.02, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1051155866}
+{"stage": "label_session", "start": "2026-12-01T21:11:00+00:00", "end": "2026-12-01T21:13:13+00:00", "seconds": 132.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1047977240}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:11:12+00:00", "end": "2026-12-01T21:13:19+00:00", "seconds": 126.55, "host": "thalamic-bursts-20261201", "status": "ok", "method": "leiden", "split": 1}
+{"stage": "label_session", "start": "2026-12-01T21:13:08+00:00", "end": "2026-12-01T21:13:46+00:00", "seconds": 38.15, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052342277}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:13:19+00:00", "end": "2026-12-01T21:14:15+00:00", "seconds": 55.89, "host": "thalamic-bursts-20261201", "status": "ok", "method": "hdbscan", "split": 1}
+{"stage": "label_session", "start": "2026-12-01T21:13:13+00:00", "end": "2026-12-01T21:14:58+00:00", "seconds": 105.14, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053709239}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:14:15+00:00", "end": "2026-12-01T21:15:18+00:00", "seconds": 63.46, "host": "thalamic-bursts-20261201", "status": "ok", "method": "ae", "split": 1}
+{"stage": "label_session", "start": "2026-12-01T21:12:56+00:00", "end": "2026-12-01T21:15:20+00:00", "seconds": 144.46, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1052331749}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:15:18+00:00", "end": "2026-12-01T21:15:36+00:00", "seconds": 17.54, "host": "thalamic-bursts-20261201", "status": "ok", "method": "kmeans", "split": 2}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:15:36+00:00", "end": "2026-12-01T21:16:04+00:00", "seconds": 27.86, "host": "thalamic-bursts-20261201", "status": "ok", "method": "gmm", "split": 2}
+{"stage": "label_session", "start": "2026-12-01T21:13:46+00:00", "end": "2026-12-01T21:16:08+00:00", "seconds": 142.64, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1053718935}
+{"stage": "label_session", "start": "2026-12-01T21:14:58+00:00", "end": "2026-12-01T21:16:15+00:00", "seconds": 77.38, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055221968}
+{"stage": "label_session", "start": "2026-12-01T21:15:20+00:00", "end": "2026-12-01T21:16:29+00:00", "seconds": 68.45, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1055240613}
+{"stage": "label_session", "start": "2026-12-01T21:16:08+00:00", "end": "2026-12-01T21:17:08+00:00", "seconds": 59.8, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1059908979}
+{"stage": "label_session", "start": "2026-12-01T21:16:15+00:00", "end": "2026-12-01T21:17:09+00:00", "seconds": 53.29, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1061238668}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:16:04+00:00", "end": "2026-12-01T21:18:13+00:00", "seconds": 129.67, "host": "thalamic-bursts-20261201", "status": "ok", "method": "leiden", "split": 2}
+{"stage": "label_session", "start": "2026-12-01T21:17:09+00:00", "end": "2026-12-01T21:18:26+00:00", "seconds": 76.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064400234}
+{"stage": "label_session", "start": "2026-12-01T21:16:29+00:00", "end": "2026-12-01T21:18:38+00:00", "seconds": 129.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755416}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:18:13+00:00", "end": "2026-12-01T21:19:12+00:00", "seconds": 58.34, "host": "thalamic-bursts-20261201", "status": "ok", "method": "hdbscan", "split": 2}
+{"stage": "label_session", "start": "2026-12-01T21:17:08+00:00", "end": "2026-12-01T21:19:26+00:00", "seconds": 137.48, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1062755779}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:19:12+00:00", "end": "2026-12-01T21:20:17+00:00", "seconds": 65.04, "host": "thalamic-bursts-20261201", "status": "ok", "method": "ae", "split": 2}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:20:17+00:00", "end": "2026-12-01T21:20:35+00:00", "seconds": 18.59, "host": "thalamic-bursts-20261201", "status": "ok", "method": "kmeans", "split": 3}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:20:35+00:00", "end": "2026-12-01T21:21:03+00:00", "seconds": 27.88, "host": "thalamic-bursts-20261201", "status": "ok", "method": "gmm", "split": 3}
+{"stage": "label_session", "start": "2026-12-01T21:18:38+00:00", "end": "2026-12-01T21:21:18+00:00", "seconds": 160.63, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065437523}
+{"stage": "label_session", "start": "2026-12-01T21:18:26+00:00", "end": "2026-12-01T21:21:25+00:00", "seconds": 179.31, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1064639378}
+{"stage": "label_session", "start": "2026-12-01T21:19:26+00:00", "end": "2026-12-01T21:21:45+00:00", "seconds": 139.33, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1065449881}
+{"stage": "label_session", "start": "2026-12-01T21:21:25+00:00", "end": "2026-12-01T21:22:07+00:00", "seconds": 41.71, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067790400}
+{"stage": "label_session", "start": "2026-12-01T21:21:45+00:00", "end": "2026-12-01T21:22:51+00:00", "seconds": 66.43, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1069192277}
+{"stage": "label_session", "start": "2026-12-01T21:21:18+00:00", "end": "2026-12-01T21:23:14+00:00", "seconds": 115.53, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1067781390}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:21:03+00:00", "end": "2026-12-01T21:23:16+00:00", "seconds": 132.83, "host": "thalamic-bursts-20261201", "status": "ok", "method": "leiden", "split": 3}
+{"stage": "label_session", "start": "2026-12-01T21:22:51+00:00", "end": "2026-12-01T21:23:27+00:00", "seconds": 35.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1071300149}
+{"stage": "label_session", "start": "2026-12-01T21:22:07+00:00", "end": "2026-12-01T21:23:39+00:00", "seconds": 92.2, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1070961372}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:23:16+00:00", "end": "2026-12-01T21:24:16+00:00", "seconds": 59.29, "host": "thalamic-bursts-20261201", "status": "ok", "method": "hdbscan", "split": 3}
+{"stage": "label_session", "start": "2026-12-01T21:23:27+00:00", "end": "2026-12-01T21:24:59+00:00", "seconds": 92.24, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072572100}
+{"stage": "label_session", "start": "2026-12-01T21:23:14+00:00", "end": "2026-12-01T21:25:19+00:00", "seconds": 125.26, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1072341440}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:24:16+00:00", "end": "2026-12-01T21:25:22+00:00", "seconds": 66.26, "host": "thalamic-bursts-20261201", "status": "ok", "method": "ae", "split": 3}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:25:22+00:00", "end": "2026-12-01T21:25:41+00:00", "seconds": 19.4, "host": "thalamic-bursts-20261201", "status": "ok", "method": "kmeans", "split": 4}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:25:41+00:00", "end": "2026-12-01T21:26:12+00:00", "seconds": 30.95, "host": "thalamic-bursts-20261201", "status": "ok", "method": "gmm", "split": 4}
+{"stage": "label_session", "start": "2026-12-01T21:23:39+00:00", "end": "2026-12-01T21:26:15+00:00", "seconds": 156.39, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1076487758}
+{"stage": "label_session", "start": "2026-12-01T21:25:19+00:00", "end": "2026-12-01T21:26:25+00:00", "seconds": 65.77, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077712208}
+{"stage": "label_session", "start": "2026-12-01T21:24:59+00:00", "end": "2026-12-01T21:26:38+00:00", "seconds": 99.17, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1077711823}
+{"stage": "label_session", "start": "2026-12-01T21:26:38+00:00", "end": "2026-12-01T21:27:08+00:00", "seconds": 29.69, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081079981}
+{"stage": "label_session", "start": "2026-12-01T21:26:25+00:00", "end": "2026-12-01T21:28:01+00:00", "seconds": 95.94, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079275221}
+{"stage": "label_session", "start": "2026-12-01T21:26:15+00:00", "end": "2026-12-01T21:28:04+00:00", "seconds": 109.26, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1079018622}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:26:12+00:00", "end": "2026-12-01T21:28:24+00:00", "seconds": 132.01, "host": "thalamic-bursts-20261201", "status": "ok", "method": "leiden", "split": 4}
+{"stage": "label_session", "start": "2026-12-01T21:27:08+00:00", "end": "2026-12-01T21:29:00+00:00", "seconds": 111.9, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1081090969}
+{"stage": "label_session", "start": "2026-12-01T21:28:01+00:00", "end": "2026-12-01T21:29:14+00:00", "seconds": 73.24, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084427055}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:28:24+00:00", "end": "2026-12-01T21:29:23+00:00", "seconds": 58.27, "host": "thalamic-bursts-20261201", "status": "ok", "method": "hdbscan", "split": 4}
+{"stage": "label_session", "start": "2026-12-01T21:28:04+00:00", "end": "2026-12-01T21:29:24+00:00", "seconds": 79.29, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1084939136}
+{"stage": "label_session", "start": "2026-12-01T21:29:00+00:00", "end": "2026-12-01T21:29:31+00:00", "seconds": 31.28, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086200042}
+{"stage": "label_session", "start": "2026-12-01T21:29:14+00:00", "end": "2026-12-01T21:30:16+00:00", "seconds": 62.04, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1086433081}
+{"stage": "label_session", "start": "2026-12-01T21:29:24+00:00", "end": "2026-12-01T21:30:22+00:00", "seconds": 58.7, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087720624}
+{"stage": "cluster_crossmouse", "start": "2026-12-01T21:29:23+00:00", "end": "2026-12-01T21:30:29+00:00", "seconds": 66.25, "host": "thalamic-bursts-20261201", "status": "ok", "method": "ae", "split": 4}
+{"stage": "cluster_stability", "start": "2026-12-01T21:05:44+00:00", "end": "2026-12-01T21:30:34+00:00", "seconds": 1490.56, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "label_session", "start": "2026-12-01T21:29:31+00:00", "end": "2026-12-01T21:30:51+00:00", "seconds": 79.65, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1087993643}
+{"stage": "label_session", "start": "2026-12-01T21:30:16+00:00", "end": "2026-12-01T21:30:57+00:00", "seconds": 40.87, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1089296550}
+{"stage": "cluster_featureset", "start": "2026-12-01T21:30:38+00:00", "end": "2026-12-01T21:31:41+00:00", "seconds": 63.61, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "label_session", "start": "2026-12-01T21:30:22+00:00", "end": "2026-12-01T21:32:11+00:00", "seconds": 109.05, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1090800639}
+{"stage": "label_session", "start": "2026-12-01T21:32:11+00:00", "end": "2026-12-01T21:32:34+00:00", "seconds": 22.44, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093638203}
+{"stage": "label_session", "start": "2026-12-01T21:30:51+00:00", "end": "2026-12-01T21:32:44+00:00", "seconds": 113.85, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1091039376}
+{"stage": "label_session", "start": "2026-12-01T21:32:34+00:00", "end": "2026-12-01T21:33:20+00:00", "seconds": 46.13, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1093864136}
+{"stage": "label_session", "start": "2026-12-01T21:32:44+00:00", "end": "2026-12-01T21:33:42+00:00", "seconds": 57.37, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1095138995}
+{"stage": "label_session", "start": "2026-12-01T21:30:57+00:00", "end": "2026-12-01T21:33:48+00:00", "seconds": 170.79, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1092283837}
+{"stage": "label_session", "start": "2026-12-01T21:33:48+00:00", "end": "2026-12-01T21:34:49+00:00", "seconds": 60.64, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1099596266}
+{"stage": "label_session", "start": "2026-12-01T21:33:42+00:00", "end": "2026-12-01T21:35:41+00:00", "seconds": 119.05, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1098119201}
+{"stage": "label_session", "start": "2026-12-01T21:33:20+00:00", "end": "2026-12-01T21:36:30+00:00", "seconds": 189.99, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1096620314}
+{"stage": "label_session", "start": "2026-12-01T21:34:49+00:00", "end": "2026-12-01T21:37:30+00:00", "seconds": 161.36, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101263832}
+{"stage": "label_session", "start": "2026-12-01T21:35:41+00:00", "end": "2026-12-01T21:38:14+00:00", "seconds": 153.15, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1101268690}
+{"stage": "label_session", "start": "2026-12-01T21:36:30+00:00", "end": "2026-12-01T21:38:16+00:00", "seconds": 106.05, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1104297538}
+{"stage": "label_session", "start": "2026-12-01T21:37:30+00:00", "end": "2026-12-01T21:38:39+00:00", "seconds": 69.52, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1107172157}
+{"stage": "label_session", "start": "2026-12-01T21:38:14+00:00", "end": "2026-12-01T21:39:28+00:00", "seconds": 73.69, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108334384}
+{"stage": "label_session", "start": "2026-12-01T21:38:16+00:00", "end": "2026-12-01T21:39:31+00:00", "seconds": 75.34, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1108335514}
+{"stage": "label_session", "start": "2026-12-01T21:38:39+00:00", "end": "2026-12-01T21:39:32+00:00", "seconds": 52.6, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1109680280}
+{"stage": "label_session", "start": "2026-12-01T21:39:31+00:00", "end": "2026-12-01T21:41:04+00:00", "seconds": 92.63, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1112302803}
+{"stage": "label_session", "start": "2026-12-01T21:39:28+00:00", "end": "2026-12-01T21:41:08+00:00", "seconds": 100.01, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1111013640}
+{"stage": "label_session", "start": "2026-12-01T21:39:32+00:00", "end": "2026-12-01T21:41:22+00:00", "seconds": 109.76, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1113957627}
+{"stage": "label_session", "start": "2026-12-01T21:41:22+00:00", "end": "2026-12-01T21:41:32+00:00", "seconds": 10.0, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1116941914}
+{"stage": "label_session", "start": "2026-12-01T21:41:04+00:00", "end": "2026-12-01T21:41:56+00:00", "seconds": 52.04, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115086689}
+{"stage": "label_session", "start": "2026-12-01T21:41:32+00:00", "end": "2026-12-01T21:42:08+00:00", "seconds": 36.3, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118324999}
+{"stage": "label_session", "start": "2026-12-01T21:41:56+00:00", "end": "2026-12-01T21:42:51+00:00", "seconds": 54.8, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1118327332}
+{"stage": "label_session", "start": "2026-12-01T21:41:08+00:00", "end": "2026-12-01T21:43:49+00:00", "seconds": 161.34, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1115356973}
+{"stage": "label_session", "start": "2026-12-01T21:42:51+00:00", "end": "2026-12-01T21:43:52+00:00", "seconds": 61.4, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1121406444}
+{"stage": "label_session", "start": "2026-12-01T21:42:08+00:00", "end": "2026-12-01T21:44:41+00:00", "seconds": 152.76, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1119946360}
+{"stage": "label_session", "start": "2026-12-01T21:43:52+00:00", "end": "2026-12-01T21:44:53+00:00", "seconds": 60.28, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1124507277}
+{"stage": "label_session", "start": "2026-12-01T21:43:49+00:00", "end": "2026-12-01T21:45:05+00:00", "seconds": 75.81, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1122903357}
+{"stage": "label_session", "start": "2026-12-01T21:44:41+00:00", "end": "2026-12-01T21:45:18+00:00", "seconds": 36.87, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1125713722}
+{"stage": "label_session", "start": "2026-12-01T21:44:53+00:00", "end": "2026-12-01T21:45:58+00:00", "seconds": 65.79, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1128520325}
+{"stage": "label_session", "start": "2026-12-01T21:45:18+00:00", "end": "2026-12-01T21:46:08+00:00", "seconds": 49.95, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1139846596}
+{"stage": "label_session", "start": "2026-12-01T21:45:05+00:00", "end": "2026-12-01T21:46:30+00:00", "seconds": 84.73, "host": "thalamic-bursts-20261201", "status": "ok", "session": 1130113579}
+{"stage": "label_events", "start": "2026-12-01T21:09:00+00:00", "end": "2026-12-01T21:46:30+00:00", "seconds": 2249.92, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "burst_table", "start": "2026-12-01T21:46:30+00:00", "end": "2026-12-01T21:48:13+00:00", "seconds": 103.47, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "behaviour", "start": "2026-12-01T21:48:29+00:00", "end": "2026-12-01T22:00:15+00:00", "seconds": 705.49, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "summaries", "start": "2026-12-01T22:00:16+00:00", "end": "2026-12-01T22:00:24+00:00", "seconds": 7.75, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "report", "start": "2026-12-01T22:02:09+00:00", "end": "2026-12-01T22:02:10+00:00", "seconds": 0.78, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "report", "start": "2026-12-01T22:02:29+00:00", "end": "2026-12-01T22:02:29+00:00", "seconds": 0.81, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "figures", "start": "2026-12-01T22:03:06+00:00", "end": "2026-12-01T22:03:29+00:00", "seconds": 22.83, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "report", "start": "2026-12-01T22:03:30+00:00", "end": "2026-12-01T22:03:31+00:00", "seconds": 0.76, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "report", "start": "2026-12-01T22:03:54+00:00", "end": "2026-12-01T22:03:54+00:00", "seconds": 0.7, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "report", "start": "2026-12-01T22:04:27+00:00", "end": "2026-12-01T22:04:28+00:00", "seconds": 0.74, "host": "thalamic-bursts-20261201", "status": "ok"}
+{"stage": "pull_results", "start": "2026-12-01T22:07:00+00:00", "end": "2026-12-01T22:40:14+00:00", "seconds": 1994.0, "host": "parachutte", "status": "ok", "bytes": 1289417087, "note": "report, code, figs, results, per-burst table and logs; several dropped connections, resumed with rsync --append-verify"}
+{"stage": "teardown", "start": "2026-12-01T22:40:32Z", "end": "2026-12-01T22:40:34Z", "seconds": 2.0, "host": "parachutte", "status": "ok", "note": "doctl --context atrin compute droplet delete 625324876"}
+{"stage": "report", "start": "2026-12-01T22:41:33+00:00", "end": "2026-12-01T22:41:33+00:00", "seconds": 0.64, "host": "parachutte", "status": "ok"}

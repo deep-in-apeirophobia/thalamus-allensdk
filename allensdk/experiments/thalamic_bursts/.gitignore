@@ -1,0 +1,5 @@
+droplet_work/
+droplet_pull/
+__pycache__/
+# laptop-only safety timers for the droplets (local paths, deleted droplets' IPs)
+droplet/guard*.sh

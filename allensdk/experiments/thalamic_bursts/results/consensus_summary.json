@@ -1,0 +1,31 @@
+{
+ "k": 7,
+ "rule": "majority vote: average-linkage cut at co-association 0.5, clusters < 1% merged",
+ "longest_lived_k": 2,
+ "voters": [
+  "kmeans",
+  "gmm",
+  "leiden",
+  "ae"
+ ],
+ "lifetime": 0.12728921188607678,
+ "knn_cv_accuracy": 0.9248333333333333,
+ "knn_cv_sd": 0.007034636530135115,
+ "n_eac": 12000,
+ "sizes": [
+  57005,
+  45166,
+  17708,
+  12104,
+  9474,
+  3972,
+  2784
+ ],
+ "ari_with_methods": {
+  "kmeans": 0.7613882824984515,
+  "gmm": 0.2113777234790007,
+  "leiden": 0.27742529411243755,
+  "hdbscan": 0.1836173767832644,
+  "ae": 0.2717166394525875
+ }
+}

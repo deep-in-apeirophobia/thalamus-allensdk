@@ -1,0 +1,5 @@
+kind,n,detected,exact_n,lts_label,truncated
+lts_burst,9503,1.0,0.8824581711038619,1.0,0.11754182889613807
+lts_doublet,6000,1.0,1.0,1.0,0.0
+tonic_burst,16534,1.0,1.0,0.2751300350792307,0.0
+tonic_chance,27727,,,0.1343816496555704,
