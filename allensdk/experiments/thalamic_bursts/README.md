@@ -105,7 +105,8 @@ Every stage appends a timing record to the log. Run commands from this folder.
 ```bash
 python code/select_sessions.py <vbn_metadata_dir> <manifest.json>    # laptop, metadata only
 aria2c -i droplet/download.txt -j 6 -x 8                             # target dirs are /data/vbn/nwb/<sid>
-python code/extract_pool.py /data/vbn/nwb $VBN_COMPACT droplet/hashes.json 3   # allensdk env
+python code/extract_pool.py /data/vbn/nwb $VBN_COMPACT droplet/hashes.json 2   # allensdk env
+python code/extract_pool.py /data/vbn/nwb $VBN_COMPACT droplet/hashes.json 1   # sessions too large to share memory
 python code/detect.py --all            # return maps, thresholds, events
 python code/detect_checks.py           # counts, QC vs fail, amplitude decrement
 python code/cluster.py                 # sample, fit, stability, consensus

@@ -36,7 +36,7 @@ from timing import log_timing  # noqa: E402
 
 WORK = Path(os.environ.get("BURST_WORK", str(HERE.parent / "work")))
 RESULTS = Path(os.environ.get("BURST_RESULTS", str(HERE.parent / "results")))
-N_PROC = int(os.environ.get("N_PROC", "6"))
+N_PROC = int(os.environ.get("N_PROC", "3"))  # 5 workers ran out of memory on 16 GB
 
 LOG_EDGES = np.linspace(-3.5, 1.5, 101)  # log10 seconds, 0.32 ms to 32 s
 CLASSIC_SILENCE, CLASSIC_ISI = 0.100, 0.004
